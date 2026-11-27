@@ -122,11 +122,10 @@
                         "id": ""
                     },
                     "choices": {
-                        "facebook": "Facebook",
                         "instagram": "Instagram",
-                        "linkedin": "LinkedIn",
-                        "youtube": "YouTube",
-                        "x-twitter": "X"
+                        "tiktok": "TikTok",
+                        "facebook": "Facebook",
+                        "youtube": "YouTube"
                     },
                     "default_value": false,
                     "return_format": "array",
@@ -343,27 +342,17 @@
                     "parent_repeater": "field_899f54846c254",
                     "choices": {
                         "<i class=\"fa-solid fa-arrow-right\"></i>": "Pijl naar rechts",
-                        "<i class=\"fa-solid fa-phone\"></i>": "Telefoon",
-                        "<i class=\"fa-solid fa-envelope\"></i>": "E-mail",
-                        "<i class=\"fa-solid fa-location-dot\"></i>": "Locatie / adres",
-                        "<i class=\"fa-solid fa-heart-pulse\"></i>": "Hart met hartslag",
-                        "<i class=\"fa-solid fa-heart-circle-bolt\"></i>": "Hart met bliksem",
-                        "<i class=\"fa-solid fa-bolt\"></i>": "Bliksem (elektroden/batterij)",
-                        "<i class=\"fa-solid fa-suitcase-medical\"></i>": "EHBO-koffer",
-                        "<i class=\"fa-solid fa-shield-halved\"></i>": "Schild (zekerheid)",
-                        "<i class=\"fa-solid fa-wrench\"></i>": "Moersleutel (onderhoud)",
-                        "<i class=\"fa-solid fa-building\"></i>": "Gebouw (bedrijven)",
-                        "<i class=\"fa-solid fa-cube\"></i>": "Doos (kast/accessoire)",
-                        "<i class=\"fa-solid fa-truck-moving\"></i>": "Vrachtwagen (levering)",
-                        "<i class=\"fa-solid fa-check\"></i>": "Vinkje",
-                        "<i class=\"fa-solid fa-circle-check\"></i>": "Vinkje in cirkel",
+                        "<i class=\"fa-solid fa-cookie-bite\"></i>": "Cookie",
+                        "<i class=\"fa-solid fa-truck\"></i>": "Bezorgwagen",
+                        "<i class=\"fa-solid fa-leaf\"></i>": "Blad (ingrediënten)",
+                        "<i class=\"fa-solid fa-heart\"></i>": "Hart",
                         "<i class=\"fa-solid fa-star\"></i>": "Ster",
                         "<i class=\"fa-solid fa-clock\"></i>": "Klok",
-                        "<i class=\"fa-solid fa-comments\"></i>": "Gesprek (advies)",
-                        "<i class=\"fa-solid fa-award\"></i>": "Onderscheiding",
-                        "<i class=\"fa-solid fa-thumbs-up\"></i>": "Duim omhoog",
-                        "<i class=\"fa-solid fa-hand-holding-heart\"></i>": "Hand met hart (zorg)",
-                        "<i class=\"fa-solid fa-battery-full\"></i>": "Batterij"
+                        "<i class=\"fa-solid fa-gift\"></i>": "Cadeau",
+                        "<i class=\"fa-solid fa-envelope\"></i>": "E-mail",
+                        "<i class=\"fa-solid fa-phone\"></i>": "Telefoon",
+                        "<i class=\"fa-solid fa-location-dot\"></i>": "Locatie / adres",
+                        "<i class=\"fa-solid fa-check\"></i>": "Vinkje"
                     },
                     "allow_null": 1,
                     "multiple": 0,
@@ -510,5 +499,5 @@
     "display_title": "",
     "allow_ai_access": false,
     "ai_description": "",
-    "modified": 1795772053
+    "modified": 1795777184
 }

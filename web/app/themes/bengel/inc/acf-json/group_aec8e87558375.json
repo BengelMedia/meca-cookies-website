@@ -17,14 +17,14 @@
                 "id": ""
             },
             "layouts": {
-                "layout_783e52d74cd1f": {
-                    "key": "layout_783e52d74cd1f",
+                "layout_f1b4afcc1e1d6": {
+                    "key": "layout_f1b4afcc1e1d6",
                     "name": "hero",
                     "label": "Hero",
                     "display": "block",
                     "sub_fields": [
                         {
-                            "key": "field_ae1178952fcdd",
+                            "key": "field_f465c6c85fd92",
                             "label": "Knoppen",
                             "name": "button",
                             "aria-label": "",
@@ -45,7 +45,7 @@
                             "rows_per_page": 20,
                             "sub_fields": [
                                 {
-                                    "key": "field_b46ccbf734b53",
+                                    "key": "field_b01af8367902d",
                                     "label": "Tekst",
                                     "name": "button_tekst",
                                     "aria-label": "",
@@ -60,14 +60,13 @@
                                     },
                                     "default_value": "",
                                     "maxlength": "",
-                                    "allow_in_bindings": 0,
                                     "placeholder": "",
                                     "prepend": "",
                                     "append": "",
-                                    "parent_repeater": "field_ae1178952fcdd"
+                                    "parent_repeater": "field_f465c6c85fd92"
                                 },
                                 {
-                                    "key": "field_d9622e230c4a7",
+                                    "key": "field_7e5aaa2562804",
                                     "label": "Icoon",
                                     "name": "button_icoon",
                                     "aria-label": "",
@@ -80,68 +79,55 @@
                                         "class": "",
                                         "id": ""
                                     },
-                                    "default_value": false,
-                                    "allow_in_bindings": 0,
-                                    "placeholder": "Geen icoon",
-                                    "parent_repeater": "field_ae1178952fcdd",
                                     "choices": {
                                         "<i class=\"fa-solid fa-arrow-right\"></i>": "Pijl naar rechts",
-                                        "<i class=\"fa-solid fa-phone\"></i>": "Telefoon",
-                                        "<i class=\"fa-solid fa-envelope\"></i>": "E-mail",
-                                        "<i class=\"fa-solid fa-location-dot\"></i>": "Locatie / adres",
-                                        "<i class=\"fa-solid fa-heart-pulse\"></i>": "Hart met hartslag",
-                                        "<i class=\"fa-solid fa-heart-circle-bolt\"></i>": "Hart met bliksem",
-                                        "<i class=\"fa-solid fa-bolt\"></i>": "Bliksem (elektroden/batterij)",
-                                        "<i class=\"fa-solid fa-suitcase-medical\"></i>": "EHBO-koffer",
-                                        "<i class=\"fa-solid fa-shield-halved\"></i>": "Schild (zekerheid)",
-                                        "<i class=\"fa-solid fa-wrench\"></i>": "Moersleutel (onderhoud)",
-                                        "<i class=\"fa-solid fa-building\"></i>": "Gebouw (bedrijven)",
-                                        "<i class=\"fa-solid fa-cube\"></i>": "Doos (kast/accessoire)",
-                                        "<i class=\"fa-solid fa-truck-moving\"></i>": "Vrachtwagen (levering)",
-                                        "<i class=\"fa-solid fa-check\"></i>": "Vinkje",
-                                        "<i class=\"fa-solid fa-circle-check\"></i>": "Vinkje in cirkel",
+                                        "<i class=\"fa-solid fa-cookie-bite\"></i>": "Cookie",
+                                        "<i class=\"fa-solid fa-truck\"></i>": "Bezorgwagen",
+                                        "<i class=\"fa-solid fa-leaf\"></i>": "Blad (ingrediënten)",
+                                        "<i class=\"fa-solid fa-heart\"></i>": "Hart",
                                         "<i class=\"fa-solid fa-star\"></i>": "Ster",
                                         "<i class=\"fa-solid fa-clock\"></i>": "Klok",
-                                        "<i class=\"fa-solid fa-comments\"></i>": "Gesprek (advies)",
-                                        "<i class=\"fa-solid fa-award\"></i>": "Onderscheiding",
-                                        "<i class=\"fa-solid fa-thumbs-up\"></i>": "Duim omhoog",
-                                        "<i class=\"fa-solid fa-hand-holding-heart\"></i>": "Hand met hart (zorg)",
-                                        "<i class=\"fa-solid fa-battery-full\"></i>": "Batterij"
+                                        "<i class=\"fa-solid fa-gift\"></i>": "Cadeau",
+                                        "<i class=\"fa-solid fa-envelope\"></i>": "E-mail",
+                                        "<i class=\"fa-solid fa-phone\"></i>": "Telefoon",
+                                        "<i class=\"fa-solid fa-location-dot\"></i>": "Locatie / adres",
+                                        "<i class=\"fa-solid fa-check\"></i>": "Vinkje"
                                     },
-                                    "allow_null": 1,
+                                    "default_value": false,
+                                    "return_format": "value",
                                     "multiple": 0,
+                                    "allow_null": 1,
                                     "ui": 1,
                                     "ajax": 0,
-                                    "return_format": "value",
-                                    "create_options": 0,
-                                    "save_options": 0
+                                    "placeholder": "Geen icoon",
+                                    "parent_repeater": "field_f465c6c85fd92"
                                 },
                                 {
-                                    "key": "field_bc71c61bd6338",
+                                    "key": "field_014c088af2486",
                                     "label": "Link",
                                     "name": "button_link",
                                     "aria-label": "",
                                     "type": "link",
                                     "instructions": "",
-                                    "required": false,
-                                    "conditional_logic": false,
+                                    "required": 0,
+                                    "conditional_logic": 0,
                                     "wrapper": {
                                         "width": "",
                                         "class": "",
                                         "id": ""
                                     },
                                     "return_format": "array",
-                                    "parent_repeater": "field_ae1178952fcdd"
+                                    "parent_repeater": "field_f465c6c85fd92"
                                 }
                             ]
                         },
                         {
-                            "key": "field_d839e8f861775",
-                            "label": "Kaartjes op de foto",
-                            "name": "afbeelding_hover",
+                            "key": "field_599c12d0ac228",
+                            "label": "Kenmerken",
+                            "name": "kenmerken",
                             "aria-label": "",
                             "type": "repeater",
-                            "instructions": "",
+                            "instructions": "Kleuren wisselen automatisch: geel, roze, groen",
                             "required": 0,
                             "conditional_logic": 0,
                             "wrapper": {
@@ -157,51 +143,7 @@
                             "rows_per_page": 20,
                             "sub_fields": [
                                 {
-                                    "key": "field_f44ee220167f2",
-                                    "label": "Titel",
-                                    "name": "titel",
-                                    "aria-label": "",
-                                    "type": "text",
-                                    "instructions": "",
-                                    "required": 0,
-                                    "conditional_logic": 0,
-                                    "wrapper": {
-                                        "width": "",
-                                        "class": "",
-                                        "id": ""
-                                    },
-                                    "default_value": "",
-                                    "maxlength": "",
-                                    "allow_in_bindings": 0,
-                                    "placeholder": "",
-                                    "prepend": "",
-                                    "append": "",
-                                    "parent_repeater": "field_d839e8f861775"
-                                },
-                                {
-                                    "key": "field_0e1661592f5c6",
-                                    "label": "Tekst",
-                                    "name": "content",
-                                    "aria-label": "",
-                                    "type": "text",
-                                    "instructions": "",
-                                    "required": 0,
-                                    "conditional_logic": 0,
-                                    "wrapper": {
-                                        "width": "",
-                                        "class": "",
-                                        "id": ""
-                                    },
-                                    "default_value": "",
-                                    "maxlength": "",
-                                    "allow_in_bindings": 0,
-                                    "placeholder": "",
-                                    "prepend": "",
-                                    "append": "",
-                                    "parent_repeater": "field_d839e8f861775"
-                                },
-                                {
-                                    "key": "field_1e7d884faf961",
+                                    "key": "field_e084ed6ac51bc",
                                     "label": "Icoon",
                                     "name": "icoon",
                                     "aria-label": "",
@@ -214,43 +156,91 @@
                                         "class": "",
                                         "id": ""
                                     },
-                                    "default_value": false,
-                                    "allow_in_bindings": 0,
-                                    "placeholder": "Geen icoon",
-                                    "parent_repeater": "field_d839e8f861775",
                                     "choices": {
                                         "<i class=\"fa-solid fa-arrow-right\"></i>": "Pijl naar rechts",
-                                        "<i class=\"fa-solid fa-phone\"></i>": "Telefoon",
-                                        "<i class=\"fa-solid fa-envelope\"></i>": "E-mail",
-                                        "<i class=\"fa-solid fa-location-dot\"></i>": "Locatie / adres",
-                                        "<i class=\"fa-solid fa-heart-pulse\"></i>": "Hart met hartslag",
-                                        "<i class=\"fa-solid fa-heart-circle-bolt\"></i>": "Hart met bliksem",
-                                        "<i class=\"fa-solid fa-bolt\"></i>": "Bliksem (elektroden/batterij)",
-                                        "<i class=\"fa-solid fa-suitcase-medical\"></i>": "EHBO-koffer",
-                                        "<i class=\"fa-solid fa-shield-halved\"></i>": "Schild (zekerheid)",
-                                        "<i class=\"fa-solid fa-wrench\"></i>": "Moersleutel (onderhoud)",
-                                        "<i class=\"fa-solid fa-building\"></i>": "Gebouw (bedrijven)",
-                                        "<i class=\"fa-solid fa-cube\"></i>": "Doos (kast/accessoire)",
-                                        "<i class=\"fa-solid fa-truck-moving\"></i>": "Vrachtwagen (levering)",
-                                        "<i class=\"fa-solid fa-check\"></i>": "Vinkje",
-                                        "<i class=\"fa-solid fa-circle-check\"></i>": "Vinkje in cirkel",
+                                        "<i class=\"fa-solid fa-cookie-bite\"></i>": "Cookie",
+                                        "<i class=\"fa-solid fa-truck\"></i>": "Bezorgwagen",
+                                        "<i class=\"fa-solid fa-leaf\"></i>": "Blad (ingrediënten)",
+                                        "<i class=\"fa-solid fa-heart\"></i>": "Hart",
                                         "<i class=\"fa-solid fa-star\"></i>": "Ster",
                                         "<i class=\"fa-solid fa-clock\"></i>": "Klok",
-                                        "<i class=\"fa-solid fa-comments\"></i>": "Gesprek (advies)",
-                                        "<i class=\"fa-solid fa-award\"></i>": "Onderscheiding",
-                                        "<i class=\"fa-solid fa-thumbs-up\"></i>": "Duim omhoog",
-                                        "<i class=\"fa-solid fa-hand-holding-heart\"></i>": "Hand met hart (zorg)",
-                                        "<i class=\"fa-solid fa-battery-full\"></i>": "Batterij"
+                                        "<i class=\"fa-solid fa-gift\"></i>": "Cadeau",
+                                        "<i class=\"fa-solid fa-envelope\"></i>": "E-mail",
+                                        "<i class=\"fa-solid fa-phone\"></i>": "Telefoon",
+                                        "<i class=\"fa-solid fa-location-dot\"></i>": "Locatie / adres",
+                                        "<i class=\"fa-solid fa-check\"></i>": "Vinkje"
                                     },
-                                    "allow_null": 1,
+                                    "default_value": false,
+                                    "return_format": "value",
                                     "multiple": 0,
+                                    "allow_null": 1,
                                     "ui": 1,
                                     "ajax": 0,
-                                    "return_format": "value",
-                                    "create_options": 0,
-                                    "save_options": 0
+                                    "placeholder": "",
+                                    "parent_repeater": "field_599c12d0ac228"
+                                },
+                                {
+                                    "key": "field_f4543f99ab6ef",
+                                    "label": "Tekst",
+                                    "name": "tekst",
+                                    "aria-label": "",
+                                    "type": "text",
+                                    "instructions": "",
+                                    "required": 0,
+                                    "conditional_logic": 0,
+                                    "wrapper": {
+                                        "width": "",
+                                        "class": "",
+                                        "id": ""
+                                    },
+                                    "default_value": "",
+                                    "maxlength": "",
+                                    "placeholder": "",
+                                    "prepend": "",
+                                    "append": "",
+                                    "parent_repeater": "field_599c12d0ac228"
                                 }
                             ]
+                        },
+                        {
+                            "key": "field_c634cd9ab09c0",
+                            "label": "Sticker",
+                            "name": "sticker",
+                            "aria-label": "",
+                            "type": "text",
+                            "instructions": "Ronde roze sticker op de afbeelding. Gebruik een | voor een nieuwe regel",
+                            "required": 0,
+                            "conditional_logic": 0,
+                            "wrapper": {
+                                "width": "",
+                                "class": "",
+                                "id": ""
+                            },
+                            "default_value": "",
+                            "maxlength": "",
+                            "placeholder": "",
+                            "prepend": "",
+                            "append": ""
+                        },
+                        {
+                            "key": "field_4cbcfade92b6b",
+                            "label": "Prijslabel",
+                            "name": "prijslabel",
+                            "aria-label": "",
+                            "type": "text",
+                            "instructions": "Wit label linksonder op de afbeelding",
+                            "required": 0,
+                            "conditional_logic": 0,
+                            "wrapper": {
+                                "width": "",
+                                "class": "",
+                                "id": ""
+                            },
+                            "default_value": "",
+                            "maxlength": "",
+                            "placeholder": "",
+                            "prepend": "",
+                            "append": ""
                         }
                     ],
                     "min": "",
@@ -283,5 +273,5 @@
     "display_title": "",
     "allow_ai_access": false,
     "ai_description": "",
-    "modified": 1795772053
+    "modified": 1795777688
 }

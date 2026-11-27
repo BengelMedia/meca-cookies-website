@@ -30,22 +30,38 @@ module.exports = {
             fontFamily: {
                 'primary': ['var(--font-primary)', 'sans-serif'],
                 'header': ['var(--font-header)', 'sans-serif'],
+                'hand': ['var(--font-hand)', 'cursive'],
+            },
+            borderWidth: {
+                '2.5': '2.5px',
+                '3': '3px',
             },
             colors: {
                 primary: {
-                    150: '#EBF8EE',
-                    200: '#E4F3E7',
-                    900: '#013E1F',
-                    DEFAULT: '#006B2E',
+                    200: '#FFD3DD',
+                    300: '#FF8FA7',
+                    400: '#FF6B8B',
+                    900: '#B0284F',
+                    950: '#8E1F43',
+                    DEFAULT: '#D6335E',
                 },
                 secondary: {
-                    900: '#A80F17',
-                    DEFAULT: '#D2141D',
+                    200: '#FFE3A3',
+                    DEFAULT: '#FFC857',
                 },
-                dark: '#191F26',
-                muted: '#5B6168',
-                light: '#F5F7F6',
-                line: '#DEE3DE',
+                mint: {
+                    400: '#A7E0C2',
+                    DEFAULT: '#CDEFDC',
+                },
+                sky: {
+                    400: '#5BC0F8',
+                    900: '#1F5E85',
+                    DEFAULT: '#D7F1FF',
+                },
+                dark: '#3C1F14',
+                muted: '#6B4A3C',
+                light: '#FFF7ED',
+                line: '#3C1F14',
             },
         },
         screens: {
@@ -64,18 +80,14 @@ module.exports = {
             addComponents({
                 '.container': {
                     width: '100%',
-                    maxWidth: '80rem',
+                    maxWidth: '80.5rem',
                     marginLeft: 'auto',
                     marginRight: 'auto',
-                    paddingLeft: '1.125rem',
-                    paddingRight: '1.125rem',
+                    paddingLeft: '1rem',
+                    paddingRight: '1rem',
                     [`@media (min-width: ${theme('screens.sm')})`]: {
                         paddingLeft: '1.5rem',
                         paddingRight: '1.5rem',
-                    },
-                    [`@media (min-width: ${theme('screens.lg')})`]: {
-                        paddingLeft: '2.5rem',
-                        paddingRight: '2.5rem',
                     },
                 },
             });

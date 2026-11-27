@@ -8,7 +8,7 @@ body {
   overflow-x: hidden;
   min-height: 100vh;
   @apply flex flex-col;
-  @apply font-primary;
+  @apply font-primary bg-light text-dark;
   scroll-behavior: smooth;
   scroll-padding-top: 30vh;
 
@@ -27,10 +27,40 @@ body {
   @apply sr-only;
 }
 
+a:hover {
+  @apply text-primary-900;
+}
+
 a .fa-arrow-right {
   @apply transition-transform duration-200;
 }
 
 a:hover .fa-arrow-right {
   @apply translate-x-1;
+}
+
+@layer components {
+  .knop {
+    @apply inline-flex items-center gap-2.5 min-h-14 px-7 rounded-full bg-primary text-white font-header text-xl font-bold leading-none transition-transform;
+
+    &:hover {
+      @apply -translate-y-0.5 text-white;
+    }
+  }
+
+  .knop-wit {
+    @apply bg-white text-dark border-2.5 border-line;
+
+    &:hover {
+      @apply text-dark;
+    }
+  }
+
+  .knop-donker {
+    @apply bg-dark text-light min-h-12 px-6 text-lg;
+
+    &:hover {
+      @apply text-light;
+    }
+  }
 }

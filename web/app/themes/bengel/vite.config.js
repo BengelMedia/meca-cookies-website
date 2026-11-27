@@ -20,7 +20,7 @@ export default defineConfig(({mode}) => {
                     './**/*.php',
                     './*.php'
                 ],
-                valetTls: 'bengel-theme-dev.test',
+                valetTls: 'meca-cookies.test',
             }),
             SassGlobImport(),
             GlobPlugin()
