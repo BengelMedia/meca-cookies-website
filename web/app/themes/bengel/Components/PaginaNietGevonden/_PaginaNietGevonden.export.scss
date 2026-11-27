@@ -1,0 +1,23 @@
+.PaginaNietGevonden {
+  @apply flex items-center justify-center min-h-screen px-4 text-center text-dark;
+
+  .pagina-niet-gevonden-code {
+    @apply font-header text-5xl font-extrabold;
+  }
+
+  .pagina-niet-gevonden-titel {
+    @apply mt-4 font-header text-2xl font-extrabold;
+  }
+
+  .pagina-niet-gevonden-tekst {
+    @apply mt-2 text-sm text-muted;
+  }
+
+  .pagina-niet-gevonden-knop {
+    @apply inline-flex items-center justify-center h-9 mt-6 px-4 rounded bg-primary text-white text-sm font-medium transition-colors;
+
+    &:hover {
+      @apply bg-primary-900;
+    }
+  }
+}

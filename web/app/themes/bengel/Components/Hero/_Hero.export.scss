@@ -1,0 +1,81 @@
+.Hero {
+  @apply bg-light text-dark overflow-hidden;
+
+  .hero-inner {
+    @apply container relative flex flex-col lg:justify-center lg:min-h-hero py-10 lg:py-16;
+  }
+
+  .hero-image {
+    @apply lg:absolute lg:inset-y-0 lg:left-1/2 lg:w-screen lg:-translate-x-1/2;
+
+    img {
+      @apply w-full h-auto lg:h-full object-cover object-hero rounded-md lg:rounded-none;
+    }
+  }
+
+  .hero-copy {
+    @apply relative z-10 order-first lg:order-none max-w-md mb-8 lg:mb-0;
+  }
+
+  .hero-eyebrow {
+    @apply mb-4 text-xs font-bold uppercase tracking-widest text-primary;
+  }
+
+  .hero-content {
+    h1 {
+      @apply mb-5 text-4xl lg:text-5xl font-extrabold leading-tight lg:leading-tight;
+
+      strong {
+        @apply font-extrabold text-primary;
+      }
+    }
+
+    p {
+      @apply text-base leading-relaxed;
+
+      br {
+        @apply hidden sm:inline;
+      }
+    }
+  }
+
+  .hero-buttons {
+    @apply flex flex-wrap gap-3 mt-7;
+  }
+
+  .hero-button {
+    @apply inline-flex items-center gap-2 h-12 px-6 rounded bg-primary text-white text-sm font-medium shadow-md transition-colors;
+
+    &:is(a):hover {
+      @apply bg-primary-900;
+    }
+
+    &:nth-child(2) {
+      @apply bg-secondary;
+
+      &:is(a):hover {
+        @apply bg-secondary-900;
+      }
+    }
+  }
+
+  .hero-hover {
+    @apply relative z-10 mt-4 lg:mt-0 lg:absolute lg:right-16 lg:bottom-7;
+  }
+
+  .hero-hover-item {
+    @apply flex w-fit items-center gap-3 px-5 py-3.5 rounded bg-white shadow-lg text-xs;
+  }
+
+  .hero-hover-icoon {
+    @apply text-3xl text-primary;
+  }
+
+  .hero-hover-titel {
+    @apply font-primary font-normal;
+  }
+
+  .hero-hover-content {
+    @apply font-bold;
+  }
+}

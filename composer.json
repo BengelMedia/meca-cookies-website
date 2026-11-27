@@ -77,7 +77,8 @@
     "wordpress-plugin/gravity-forms": ">=2.9",
     "wordpress-plugin/gravity-smtp": ">=1.8",
     "wordpress-plugin/gravity-forms-recaptcha-add-on": "*",
-    "wp-cli/wp-cli-bundle": "^2.11"
+    "wp-cli/wp-cli-bundle": "^2.11",
+    "wpackagist-plugin/woocommerce": "^11.1"
   },
   "require-dev": {
     "roave/security-advisories": "dev-latest",

@@ -1,0 +1,19 @@
+.PaginaKop {
+  @apply text-dark;
+
+  .paginakop-eyebrow {
+    @apply mb-4 text-xs font-bold uppercase tracking-widest text-primary;
+  }
+
+  .paginakop-titel {
+    @apply font-header text-3xl sm:text-4xl font-extrabold leading-tight;
+  }
+
+  .paginakop-inleiding p {
+    @apply my-5 text-lg leading-relaxed text-muted;
+  }
+
+  .paginakop-afbeelding img {
+    @apply w-full h-56 sm:h-72 object-cover rounded;
+  }
+}

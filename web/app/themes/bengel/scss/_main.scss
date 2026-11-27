@@ -1,6 +1,4 @@
 @use 'utils/text';
-@import "pages/index";
-@import "variables/index";
 
 body {
   margin: 0;
@@ -14,8 +12,7 @@ body {
   scroll-behavior: smooth;
   scroll-padding-top: 30vh;
 
-  font-size: 16px;
-  line-height: 1.5;
+  @apply text-base;
 
   > main {
     flex: 1;
@@ -24,4 +21,16 @@ body {
   @include text.headers {
     @apply font-header;
   }
+}
+
+.screen-reader-text {
+  @apply sr-only;
+}
+
+a .fa-arrow-right {
+  @apply transition-transform duration-200;
+}
+
+a:hover .fa-arrow-right {
+  @apply translate-x-1;
 }

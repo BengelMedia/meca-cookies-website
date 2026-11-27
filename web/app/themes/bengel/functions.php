@@ -1,26 +1,30 @@
 <?php
 
-// Exit if accessed directly
 if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
-
 include_once "inc/inc.php";
+include_once "inc/helpers.php";
+include_once "inc/formulieren.php";
 
-// PHP Console log function
-function console_log( ...$data ): void {
-	echo "<script>console.log(" . json_encode( $data ) . ");</script>";
-}
-
-// Remove default Gravity Forms styling
-add_filter( 'gform_disable_form_theme_css', '__return_true' );
 add_theme_support( 'title-tag' );
 
+add_filter( 'acf/update_value/type=link', function ( $value ) {
+	if ( is_array( $value ) && ! empty( $value['url'] ) ) {
+		$value['url'] = meca_relatieve_url( $value['url'] );
+	}
+
+	return $value;
+} );
+
+add_filter( 'acf/update_value/type=wysiwyg', 'meca_relatieve_urls' );
+
+add_filter( 'content_save_pre', 'meca_relatieve_urls' );
 
 \Freekattema\Wp\ThemeSetup\Theme::init( [
 	'hide_admin_posts'                 => true,
 	'hide_admin_comments'              => true,
-	'hide_admin_tools'                 => true,
+	'hide_admin_tools'                 => false,
 	'remove_default_wordpress_styling' => true,
 	'remove_wordpress_jquery'          => false,
 	'hide_must_use_plugins'            => true,
@@ -34,10 +38,16 @@ add_theme_support( 'title-tag' );
 	],
 ] );
 
-
 function get_vite_files() {
 	return [
 		'inc/scripts/theme.ts',
 		'inc/styling/theme.scss'
 	];
 }
+
+function mytheme_add_woocommerce_support(): void
+{
+    add_theme_support('woocommerce');
+}
+
+add_action('after_setup_theme', 'mytheme_add_woocommerce_support');

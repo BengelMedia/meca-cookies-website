@@ -1,0 +1,287 @@
+{
+    "key": "group_aec8e87558375",
+    "title": "Content",
+    "fields": [
+        {
+            "key": "field_f6404854451ff",
+            "label": "Content",
+            "name": "content",
+            "aria-label": "",
+            "type": "flexible_content",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "layouts": {
+                "layout_783e52d74cd1f": {
+                    "key": "layout_783e52d74cd1f",
+                    "name": "hero",
+                    "label": "Hero",
+                    "display": "block",
+                    "sub_fields": [
+                        {
+                            "key": "field_ae1178952fcdd",
+                            "label": "Knoppen",
+                            "name": "button",
+                            "aria-label": "",
+                            "type": "repeater",
+                            "instructions": "",
+                            "required": 0,
+                            "conditional_logic": 0,
+                            "wrapper": {
+                                "width": "",
+                                "class": "",
+                                "id": ""
+                            },
+                            "layout": "table",
+                            "min": 0,
+                            "max": 0,
+                            "collapsed": "",
+                            "button_label": "Nieuwe rij",
+                            "rows_per_page": 20,
+                            "sub_fields": [
+                                {
+                                    "key": "field_b46ccbf734b53",
+                                    "label": "Tekst",
+                                    "name": "button_tekst",
+                                    "aria-label": "",
+                                    "type": "text",
+                                    "instructions": "",
+                                    "required": 0,
+                                    "conditional_logic": 0,
+                                    "wrapper": {
+                                        "width": "",
+                                        "class": "",
+                                        "id": ""
+                                    },
+                                    "default_value": "",
+                                    "maxlength": "",
+                                    "allow_in_bindings": 0,
+                                    "placeholder": "",
+                                    "prepend": "",
+                                    "append": "",
+                                    "parent_repeater": "field_ae1178952fcdd"
+                                },
+                                {
+                                    "key": "field_d9622e230c4a7",
+                                    "label": "Icoon",
+                                    "name": "button_icoon",
+                                    "aria-label": "",
+                                    "type": "select",
+                                    "instructions": "",
+                                    "required": 0,
+                                    "conditional_logic": 0,
+                                    "wrapper": {
+                                        "width": "",
+                                        "class": "",
+                                        "id": ""
+                                    },
+                                    "default_value": false,
+                                    "allow_in_bindings": 0,
+                                    "placeholder": "Geen icoon",
+                                    "parent_repeater": "field_ae1178952fcdd",
+                                    "choices": {
+                                        "<i class=\"fa-solid fa-arrow-right\"></i>": "Pijl naar rechts",
+                                        "<i class=\"fa-solid fa-phone\"></i>": "Telefoon",
+                                        "<i class=\"fa-solid fa-envelope\"></i>": "E-mail",
+                                        "<i class=\"fa-solid fa-location-dot\"></i>": "Locatie / adres",
+                                        "<i class=\"fa-solid fa-heart-pulse\"></i>": "Hart met hartslag",
+                                        "<i class=\"fa-solid fa-heart-circle-bolt\"></i>": "Hart met bliksem",
+                                        "<i class=\"fa-solid fa-bolt\"></i>": "Bliksem (elektroden/batterij)",
+                                        "<i class=\"fa-solid fa-suitcase-medical\"></i>": "EHBO-koffer",
+                                        "<i class=\"fa-solid fa-shield-halved\"></i>": "Schild (zekerheid)",
+                                        "<i class=\"fa-solid fa-wrench\"></i>": "Moersleutel (onderhoud)",
+                                        "<i class=\"fa-solid fa-building\"></i>": "Gebouw (bedrijven)",
+                                        "<i class=\"fa-solid fa-cube\"></i>": "Doos (kast/accessoire)",
+                                        "<i class=\"fa-solid fa-truck-moving\"></i>": "Vrachtwagen (levering)",
+                                        "<i class=\"fa-solid fa-check\"></i>": "Vinkje",
+                                        "<i class=\"fa-solid fa-circle-check\"></i>": "Vinkje in cirkel",
+                                        "<i class=\"fa-solid fa-star\"></i>": "Ster",
+                                        "<i class=\"fa-solid fa-clock\"></i>": "Klok",
+                                        "<i class=\"fa-solid fa-comments\"></i>": "Gesprek (advies)",
+                                        "<i class=\"fa-solid fa-award\"></i>": "Onderscheiding",
+                                        "<i class=\"fa-solid fa-thumbs-up\"></i>": "Duim omhoog",
+                                        "<i class=\"fa-solid fa-hand-holding-heart\"></i>": "Hand met hart (zorg)",
+                                        "<i class=\"fa-solid fa-battery-full\"></i>": "Batterij"
+                                    },
+                                    "allow_null": 1,
+                                    "multiple": 0,
+                                    "ui": 1,
+                                    "ajax": 0,
+                                    "return_format": "value",
+                                    "create_options": 0,
+                                    "save_options": 0
+                                },
+                                {
+                                    "key": "field_bc71c61bd6338",
+                                    "label": "Link",
+                                    "name": "button_link",
+                                    "aria-label": "",
+                                    "type": "link",
+                                    "instructions": "",
+                                    "required": false,
+                                    "conditional_logic": false,
+                                    "wrapper": {
+                                        "width": "",
+                                        "class": "",
+                                        "id": ""
+                                    },
+                                    "return_format": "array",
+                                    "parent_repeater": "field_ae1178952fcdd"
+                                }
+                            ]
+                        },
+                        {
+                            "key": "field_d839e8f861775",
+                            "label": "Kaartjes op de foto",
+                            "name": "afbeelding_hover",
+                            "aria-label": "",
+                            "type": "repeater",
+                            "instructions": "",
+                            "required": 0,
+                            "conditional_logic": 0,
+                            "wrapper": {
+                                "width": "",
+                                "class": "",
+                                "id": ""
+                            },
+                            "layout": "table",
+                            "min": 0,
+                            "max": 0,
+                            "collapsed": "",
+                            "button_label": "Nieuwe rij",
+                            "rows_per_page": 20,
+                            "sub_fields": [
+                                {
+                                    "key": "field_f44ee220167f2",
+                                    "label": "Titel",
+                                    "name": "titel",
+                                    "aria-label": "",
+                                    "type": "text",
+                                    "instructions": "",
+                                    "required": 0,
+                                    "conditional_logic": 0,
+                                    "wrapper": {
+                                        "width": "",
+                                        "class": "",
+                                        "id": ""
+                                    },
+                                    "default_value": "",
+                                    "maxlength": "",
+                                    "allow_in_bindings": 0,
+                                    "placeholder": "",
+                                    "prepend": "",
+                                    "append": "",
+                                    "parent_repeater": "field_d839e8f861775"
+                                },
+                                {
+                                    "key": "field_0e1661592f5c6",
+                                    "label": "Tekst",
+                                    "name": "content",
+                                    "aria-label": "",
+                                    "type": "text",
+                                    "instructions": "",
+                                    "required": 0,
+                                    "conditional_logic": 0,
+                                    "wrapper": {
+                                        "width": "",
+                                        "class": "",
+                                        "id": ""
+                                    },
+                                    "default_value": "",
+                                    "maxlength": "",
+                                    "allow_in_bindings": 0,
+                                    "placeholder": "",
+                                    "prepend": "",
+                                    "append": "",
+                                    "parent_repeater": "field_d839e8f861775"
+                                },
+                                {
+                                    "key": "field_1e7d884faf961",
+                                    "label": "Icoon",
+                                    "name": "icoon",
+                                    "aria-label": "",
+                                    "type": "select",
+                                    "instructions": "",
+                                    "required": 0,
+                                    "conditional_logic": 0,
+                                    "wrapper": {
+                                        "width": "",
+                                        "class": "",
+                                        "id": ""
+                                    },
+                                    "default_value": false,
+                                    "allow_in_bindings": 0,
+                                    "placeholder": "Geen icoon",
+                                    "parent_repeater": "field_d839e8f861775",
+                                    "choices": {
+                                        "<i class=\"fa-solid fa-arrow-right\"></i>": "Pijl naar rechts",
+                                        "<i class=\"fa-solid fa-phone\"></i>": "Telefoon",
+                                        "<i class=\"fa-solid fa-envelope\"></i>": "E-mail",
+                                        "<i class=\"fa-solid fa-location-dot\"></i>": "Locatie / adres",
+                                        "<i class=\"fa-solid fa-heart-pulse\"></i>": "Hart met hartslag",
+                                        "<i class=\"fa-solid fa-heart-circle-bolt\"></i>": "Hart met bliksem",
+                                        "<i class=\"fa-solid fa-bolt\"></i>": "Bliksem (elektroden/batterij)",
+                                        "<i class=\"fa-solid fa-suitcase-medical\"></i>": "EHBO-koffer",
+                                        "<i class=\"fa-solid fa-shield-halved\"></i>": "Schild (zekerheid)",
+                                        "<i class=\"fa-solid fa-wrench\"></i>": "Moersleutel (onderhoud)",
+                                        "<i class=\"fa-solid fa-building\"></i>": "Gebouw (bedrijven)",
+                                        "<i class=\"fa-solid fa-cube\"></i>": "Doos (kast/accessoire)",
+                                        "<i class=\"fa-solid fa-truck-moving\"></i>": "Vrachtwagen (levering)",
+                                        "<i class=\"fa-solid fa-check\"></i>": "Vinkje",
+                                        "<i class=\"fa-solid fa-circle-check\"></i>": "Vinkje in cirkel",
+                                        "<i class=\"fa-solid fa-star\"></i>": "Ster",
+                                        "<i class=\"fa-solid fa-clock\"></i>": "Klok",
+                                        "<i class=\"fa-solid fa-comments\"></i>": "Gesprek (advies)",
+                                        "<i class=\"fa-solid fa-award\"></i>": "Onderscheiding",
+                                        "<i class=\"fa-solid fa-thumbs-up\"></i>": "Duim omhoog",
+                                        "<i class=\"fa-solid fa-hand-holding-heart\"></i>": "Hand met hart (zorg)",
+                                        "<i class=\"fa-solid fa-battery-full\"></i>": "Batterij"
+                                    },
+                                    "allow_null": 1,
+                                    "multiple": 0,
+                                    "ui": 1,
+                                    "ajax": 0,
+                                    "return_format": "value",
+                                    "create_options": 0,
+                                    "save_options": 0
+                                }
+                            ]
+                        }
+                    ],
+                    "min": "",
+                    "max": ""
+                }
+            },
+            "min": "",
+            "max": "",
+            "button_label": "Nieuwe rij"
+        }
+    ],
+    "location": [
+        [
+            {
+                "param": "post_type",
+                "operator": "==",
+                "value": "page"
+            }
+        ]
+    ],
+    "menu_order": 0,
+    "position": "normal",
+    "style": "default",
+    "label_placement": "top",
+    "instruction_placement": "label",
+    "hide_on_screen": "",
+    "active": true,
+    "description": "",
+    "show_in_rest": 0,
+    "display_title": "",
+    "allow_ai_access": false,
+    "ai_description": "",
+    "modified": 1795772053
+}

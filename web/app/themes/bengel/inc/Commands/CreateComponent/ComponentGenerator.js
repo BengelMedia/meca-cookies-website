@@ -13,16 +13,13 @@ class ComponentGenerator {
     }
 
     generate() {
-        // check if component already exists
         if (this.componentExists()) {
             console.log(`Component ${this.componentName} already exists`);
             return;
         }
         console.log(`Generating component ${this.componentName}...`);
         console.log(`Component path: ${this.componentPath}`);
-        // create component directory
         fs.mkdirsSync(this.componentPath);
-        // create component files
         if (this.options.scss) {
             this.generateScss();
         }
@@ -33,11 +30,8 @@ class ComponentGenerator {
     }
 
     formatComponentName(componentName) {
-        // split by non-alphanumeric characters
         const words = componentName.split(/[^a-zA-Z0-9]/);
-        // capitalize first letter of each word
         const capitalizedWords = words.map(word => word.charAt(0).toUpperCase() + word.slice(1));
-        // join words
         return capitalizedWords.join('');
     }
 

@@ -1,3 +1,102 @@
 .FooterComponent {
-  @apply text-white bg-primary;
+  @apply bg-light border-t border-line text-dark pt-9;
+
+  .footer-inner {
+    @apply container;
+  }
+
+  .footer-columns {
+    @apply grid grid-cols-2 gap-x-5 gap-y-8 pb-8;
+    @apply sm:grid-cols-3 sm:gap-x-6 lg:grid-cols-footer lg:gap-10;
+
+    > div:first-child {
+      @apply col-span-2 sm:col-span-3 lg:col-span-1;
+    }
+
+    > div:last-child {
+      @apply col-span-2 sm:col-span-1;
+    }
+  }
+
+  .footer-logo {
+    @apply inline-block transition-opacity;
+
+    &:hover {
+      @apply opacity-80;
+    }
+
+    img {
+      @apply h-8 w-auto;
+    }
+  }
+
+  .footer-tekst {
+    @apply mt-5 max-w-xs sm:max-w-md lg:max-w-xs text-xs leading-relaxed text-muted;
+  }
+
+  .footer-socials {
+    @apply flex flex-wrap gap-2 mt-5;
+  }
+
+  .footer-social {
+    @apply flex items-center justify-center size-9 rounded-full border border-line bg-white text-sm text-dark transition-colors;
+
+    &:hover {
+      @apply border-primary bg-primary text-white;
+    }
+  }
+
+  .footer-titel {
+    @apply mb-3 lg:mb-4 text-sm font-bold;
+  }
+
+  .footer-menu {
+    ul {
+      @apply m-0 p-0 list-none;
+    }
+
+    a {
+      @apply flex py-1 lg:py-0 lg:mb-2 text-xs text-muted transition-colors;
+
+      &:hover {
+        @apply text-primary;
+      }
+    }
+  }
+
+  .footer-contact-list {
+    @apply m-0 p-0 list-none;
+  }
+
+  .footer-contact-item {
+    @apply flex items-start gap-2 py-1 lg:py-0 lg:mb-2 text-xs text-muted;
+  }
+
+  .footer-contact-icoon {
+    @apply flex-none w-4 text-center;
+  }
+
+  .footer-bottom {
+    @apply flex flex-wrap sm:flex-nowrap justify-between gap-2 sm:gap-5 py-4 border-t border-line text-xs text-muted;
+
+    > span {
+      @apply w-full sm:w-auto;
+    }
+
+    a:hover {
+      @apply text-primary;
+    }
+  }
+
+  .footer-maker {
+    @apply flex items-center gap-2 sm:ml-auto transition-opacity;
+
+    &:is(a):hover {
+      @apply opacity-80;
+    }
+  }
+
+  .footer-maker-logo {
+    @apply w-auto h-8;
+  }
 }

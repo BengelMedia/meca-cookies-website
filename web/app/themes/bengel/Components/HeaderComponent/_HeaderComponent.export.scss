@@ -1,3 +1,127 @@
 .HeaderComponent {
-  @apply text-white bg-primary;
+  @apply sticky top-0 z-30 bg-white border-b border-line text-dark transition-shadow duration-300;
+
+  &.is-scrolled {
+    @apply border-transparent shadow-md;
+  }
+
+  .header-inner {
+    @apply container flex items-center justify-between gap-3 sm:gap-6 h-20;
+  }
+
+  .header-logo {
+    @apply min-w-0 flex-initial transition-opacity;
+
+    &:hover {
+      @apply opacity-80;
+    }
+
+    img {
+      @apply h-auto max-h-9 sm:max-h-12 w-auto max-w-full;
+    }
+  }
+
+  .header-menu {
+    @apply ml-auto;
+
+    ul {
+      @apply flex items-center gap-3.5 xl:gap-6 m-0 p-0 list-none;
+    }
+
+    a {
+      @apply text-xs font-semibold whitespace-nowrap transition-colors;
+
+      &:hover {
+        @apply text-primary;
+      }
+    }
+
+    .current-menu-item > a {
+      @apply text-primary;
+    }
+  }
+
+  .header-actions {
+    @apply flex flex-none items-center gap-0.5 sm:gap-2;
+
+    @media (max-width: 575px) {
+      &:has(.header-search.is-open) {
+        @apply pl-10;
+      }
+    }
+  }
+
+  .header-icon-btn {
+    @apply relative inline-flex items-center justify-center w-9 h-9 rounded-md text-sm text-dark transition-colors;
+
+    &:hover {
+      @apply bg-primary-200 text-primary;
+    }
+  }
+
+  .header-search {
+    @apply flex items-center;
+
+    input[type="search"] {
+      @apply w-0 p-0 border-0 opacity-0 text-sm outline-none transition-all duration-200;
+    }
+
+    &.is-open input[type="search"] {
+      @apply w-40 px-3 py-1.5 mr-1 opacity-100 border border-line rounded-md;
+
+      &:focus {
+        @apply border-primary;
+      }
+    }
+
+    @media (max-width: 575px) {
+      &.is-open {
+        @apply absolute top-full left-0 right-0 px-4 py-3 bg-white border-b border-line;
+
+        input[type="search"] {
+          @apply flex-1 w-auto;
+        }
+      }
+    }
+  }
+
+  .header-toggle {
+    @apply lg:hidden;
+
+    .header-toggle-close {
+      @apply hidden;
+    }
+  }
+
+  @media (max-width: 991px) {
+    .header-menu {
+      @apply absolute top-full left-0 right-0 hidden bg-white border-b border-line;
+
+      ul {
+        @apply container flex-col items-stretch gap-0 py-4;
+      }
+
+      li + li {
+        @apply border-t border-line;
+      }
+
+      a {
+        @apply flex justify-between py-2.5 text-sm;
+      }
+    }
+
+    &.is-open {
+      .header-menu {
+        @apply block;
+      }
+
+      .header-toggle-open {
+        @apply hidden;
+      }
+
+      .header-toggle-close {
+        @apply inline;
+      }
+    }
+  }
 }

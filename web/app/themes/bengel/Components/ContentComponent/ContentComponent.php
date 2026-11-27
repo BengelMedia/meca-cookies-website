@@ -27,8 +27,7 @@ final class ContentComponent extends Component {
 
 	private static function render_component( string $layout_name ) {
 		$component = match ( $layout_name ) {
-			// Example component declaration
-			//'text_layout' => TextLayoutComponent::class,
+			'hero' => Hero::class,
 			default => null,
 		};
 

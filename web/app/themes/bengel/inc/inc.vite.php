@@ -1,28 +1,16 @@
 <?php
 
-// Exit if accessed directly
 if (!defined('ABSPATH'))
 	exit;
 
-
-/*
- * VITE & Tailwind JIT development
- * Inspired by https://github.com/andrefelipe/vite-php-setup
- *
- */
-
-// dist subfolder - defined in vite.config.json
 define('DIST_DEF', 'dist');
 
-// defining some base urls and paths
 define('DIST_URI', get_template_directory_uri() . '/' . DIST_DEF);
 define('DIST_PATH', get_template_directory() . '/' . DIST_DEF);
 
-// js enqueue settings
-define('JS_DEPENDENCY', []); // array('jquery') as example
-define('JS_LOAD_IN_FOOTER', true); // load scripts in footer?
+define('JS_DEPENDENCY', []);
+define('JS_LOAD_IN_FOOTER', true);
 
-// enqueue hook
 add_action('wp_enqueue_scripts', function () {
 
     $is_hot_path = __DIR__ . "/../vite/hot";
@@ -32,8 +20,6 @@ add_action('wp_enqueue_scripts', function () {
     } else {
         theme_vite_load_prod();
     }
-
-
 
 });
 
@@ -47,13 +33,12 @@ function theme_vite_load_dev(string $hot_url) {
         null,
     );
 
-
     foreach ($files_to_load as $file) {
         $file_path = $hot_url . '/' . $file;
         $path_parts = pathinfo($file);
 
         if ($path_parts['extension'] === 'js' || $path_parts['extension'] === 'ts') {
-            wp_enqueue_script_module('main', $file_path, JS_DEPENDENCY, null, JS_LOAD_IN_FOOTER);
+            wp_enqueue_script_module('main', $file_path, JS_DEPENDENCY, null, [JS_LOAD_IN_FOOTER]);
         } elseif ($path_parts['extension'] === 'scss' || $path_parts['extension'] === 'css') {
             wp_enqueue_style('main', $file_path, [], null);
         }
@@ -76,9 +61,7 @@ function theme_vite_load_prod() {
                 continue;
             }
 
-
             $base_path = DIST_URI;
-
 
             $js_file = $value->file;
             if (!empty($js_file)) {
