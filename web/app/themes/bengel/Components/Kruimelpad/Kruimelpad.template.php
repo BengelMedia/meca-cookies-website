@@ -9,7 +9,7 @@ if (!function_exists('woocommerce_breadcrumb')) {
         <?php woocommerce_breadcrumb([
             'wrap_before' => '<nav class="kruimelpad" aria-label="Kruimelpad">',
             'wrap_after' => '</nav>',
-            'delimiter' => '<i class="fa-solid fa-chevron-right" aria-hidden="true"></i>',
+            'delimiter' => '<span aria-hidden="true">/</span>',
         ]); ?>
     </div>
 </div>

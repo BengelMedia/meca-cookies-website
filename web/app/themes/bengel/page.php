@@ -3,14 +3,18 @@
 <main>
 	<?php
 	$layouts = get_post_meta(get_the_ID(), 'content', true) ?: [];
-	if (($layouts[0] ?? '') !== 'hero') {
-		Kruimelpad::display();
-	}
-
-	if ($layouts) {
-		ContentComponent::display();
+	if (is_cart() || is_checkout()) {
+		Bestelpagina::display();
 	} else {
-		Inhoud::display();
+		if (($layouts[0] ?? '') !== 'hero') {
+			Kruimelpad::display();
+		}
+
+		if ($layouts) {
+			ContentComponent::display();
+		} else {
+			Inhoud::display();
+		}
 	}
 	?>
 </main>

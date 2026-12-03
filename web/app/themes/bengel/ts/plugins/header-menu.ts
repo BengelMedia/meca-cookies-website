@@ -28,27 +28,9 @@ document.addEventListener('DOMContentLoaded', () => {
         link.addEventListener('click', closeMenu);
     });
 
-    const search = header.querySelector<HTMLFormElement>('.header-search');
-    const searchInput = search?.querySelector<HTMLInputElement>('input[type="search"]');
-
-    search?.addEventListener('submit', (event) => {
-        if (!search.classList.contains('is-open') || !searchInput?.value.trim()) {
-            event.preventDefault();
-            search.classList.add('is-open');
-            searchInput?.focus();
-        }
-    });
-
-    document.addEventListener('click', (event) => {
-        if (search && !search.contains(event.target as Node) && !searchInput?.value.trim()) {
-            search.classList.remove('is-open');
-        }
-    });
-
     document.addEventListener('keydown', (event) => {
         if (event.key === 'Escape') {
             closeMenu();
-            search?.classList.remove('is-open');
         }
     });
 });

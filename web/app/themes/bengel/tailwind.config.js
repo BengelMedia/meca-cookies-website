@@ -10,7 +10,7 @@ module.exports = {
     theme: {
         extend: {
             gridTemplateColumns: {
-                'footer': '1.6fr 1fr 1.25fr',
+                'footer': '1.6fr 1fr 1fr 1.25fr',
             },
             maxWidth: {
                 'artikel': '52.5rem',

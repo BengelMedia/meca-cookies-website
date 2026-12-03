@@ -245,6 +245,704 @@
                     ],
                     "min": "",
                     "max": ""
+                },
+                "layout_0a776676019cf": {
+                    "key": "layout_0a776676019cf",
+                    "name": "producten",
+                    "label": "Producten",
+                    "display": "block",
+                    "sub_fields": [
+                        {
+                            "key": "field_730e5f539f141",
+                            "label": "Eyebrow",
+                            "name": "eyebrow",
+                            "aria-label": "",
+                            "type": "text",
+                            "instructions": "Handgeschreven tekst boven de titel, bijv. \"6 overheerlijke American cookies\"",
+                            "required": 0,
+                            "conditional_logic": 0,
+                            "wrapper": {
+                                "width": "",
+                                "class": "",
+                                "id": ""
+                            },
+                            "default_value": "",
+                            "maxlength": "",
+                            "placeholder": "",
+                            "prepend": "",
+                            "append": "",
+                            "parent_layout": "layout_0a776676019cf"
+                        },
+                        {
+                            "key": "field_301b23392f3e0",
+                            "label": "Titel",
+                            "name": "titel",
+                            "aria-label": "",
+                            "type": "text",
+                            "instructions": "",
+                            "required": 0,
+                            "conditional_logic": 0,
+                            "wrapper": {
+                                "width": "",
+                                "class": "",
+                                "id": ""
+                            },
+                            "default_value": "",
+                            "maxlength": "",
+                            "placeholder": "",
+                            "prepend": "",
+                            "append": "",
+                            "parent_layout": "layout_0a776676019cf"
+                        },
+                        {
+                            "key": "field_32b81297e49b6",
+                            "label": "Link",
+                            "name": "link",
+                            "aria-label": "",
+                            "type": "link",
+                            "instructions": "Bijv. \"Bekijk alle cookies\" naar de shop",
+                            "required": 0,
+                            "conditional_logic": 0,
+                            "wrapper": {
+                                "width": "",
+                                "class": "",
+                                "id": ""
+                            },
+                            "return_format": "array",
+                            "parent_layout": "layout_0a776676019cf"
+                        },
+                        {
+                            "key": "field_f78fbdc06bd8a",
+                            "label": "Producten",
+                            "name": "producten",
+                            "aria-label": "",
+                            "type": "relationship",
+                            "instructions": "Kies de producten en sleep ze in de gewenste volgorde",
+                            "required": 0,
+                            "conditional_logic": 0,
+                            "wrapper": {
+                                "width": "",
+                                "class": "",
+                                "id": ""
+                            },
+                            "post_type": [
+                                "product"
+                            ],
+                            "post_status": [
+                                "publish"
+                            ],
+                            "filters": [
+                                "search",
+                                "taxonomy"
+                            ],
+                            "elements": [
+                                "featured_image"
+                            ],
+                            "return_format": "object",
+                            "taxonomy": [],
+                            "min": 0,
+                            "max": 0,
+                            "bidirectional_target": [],
+                            "parent_layout": "layout_0a776676019cf"
+                        }
+                    ],
+                    "min": "",
+                    "max": ""
+                },
+                "layout_1c5546ecbd3c7": {
+                    "key": "layout_1c5546ecbd3c7",
+                    "name": "aanbod",
+                    "label": "Aanbod (Mystery & boxen)",
+                    "display": "block",
+                    "sub_fields": [
+                        {
+                            "key": "field_ff1e0ce3c4984",
+                            "label": "Uitgelicht product",
+                            "name": "uitgelicht",
+                            "aria-label": "",
+                            "type": "group",
+                            "instructions": "Roze blok links",
+                            "required": 0,
+                            "conditional_logic": 0,
+                            "wrapper": {
+                                "width": "",
+                                "class": "",
+                                "id": ""
+                            },
+                            "layout": "block",
+                            "sub_fields": [
+                                {
+                                    "key": "field_b727f563df38d",
+                                    "label": "Label",
+                                    "name": "label",
+                                    "aria-label": "",
+                                    "type": "text",
+                                    "instructions": "Bijv. \"Ook leuk!\"",
+                                    "required": 0,
+                                    "conditional_logic": 0,
+                                    "wrapper": {
+                                        "width": "",
+                                        "class": "",
+                                        "id": ""
+                                    },
+                                    "default_value": "",
+                                    "maxlength": "",
+                                    "placeholder": "",
+                                    "prepend": "",
+                                    "append": ""
+                                },
+                                {
+                                    "key": "field_3f94c18834f8f",
+                                    "label": "Product",
+                                    "name": "product",
+                                    "aria-label": "",
+                                    "type": "post_object",
+                                    "instructions": "Foto, naam en prijs komen van dit product",
+                                    "required": 0,
+                                    "conditional_logic": 0,
+                                    "wrapper": {
+                                        "width": "",
+                                        "class": "",
+                                        "id": ""
+                                    },
+                                    "post_type": [
+                                        "product"
+                                    ],
+                                    "post_status": [
+                                        "publish"
+                                    ],
+                                    "taxonomy": "",
+                                    "return_format": "object",
+                                    "multiple": 0,
+                                    "allow_null": 1,
+                                    "bidirectional": 0,
+                                    "ui": 1,
+                                    "bidirectional_target": []
+                                },
+                                {
+                                    "key": "field_90733b8ded028",
+                                    "label": "Titel",
+                                    "name": "titel",
+                                    "aria-label": "",
+                                    "type": "text",
+                                    "instructions": "Laat leeg voor de productnaam",
+                                    "required": 0,
+                                    "conditional_logic": 0,
+                                    "wrapper": {
+                                        "width": "",
+                                        "class": "",
+                                        "id": ""
+                                    },
+                                    "default_value": "",
+                                    "maxlength": "",
+                                    "placeholder": "",
+                                    "prepend": "",
+                                    "append": ""
+                                },
+                                {
+                                    "key": "field_90fef8bf81aad",
+                                    "label": "Tekst vóór de prijs",
+                                    "name": "prijs_tekst",
+                                    "aria-label": "",
+                                    "type": "text",
+                                    "instructions": "Bijv. \"2 voor\"",
+                                    "required": 0,
+                                    "conditional_logic": 0,
+                                    "wrapper": {
+                                        "width": "",
+                                        "class": "",
+                                        "id": ""
+                                    },
+                                    "default_value": "",
+                                    "maxlength": "",
+                                    "placeholder": "",
+                                    "prepend": "",
+                                    "append": ""
+                                },
+                                {
+                                    "key": "field_032baff7e486a",
+                                    "label": "Tekst na de prijs",
+                                    "name": "tekst",
+                                    "aria-label": "",
+                                    "type": "text",
+                                    "instructions": "Bijv. \"Laat je verrassen!\"",
+                                    "required": 0,
+                                    "conditional_logic": 0,
+                                    "wrapper": {
+                                        "width": "",
+                                        "class": "",
+                                        "id": ""
+                                    },
+                                    "default_value": "",
+                                    "maxlength": "",
+                                    "placeholder": "",
+                                    "prepend": "",
+                                    "append": ""
+                                },
+                                {
+                                    "key": "field_d519432afb9e1",
+                                    "label": "Knop",
+                                    "name": "link",
+                                    "aria-label": "",
+                                    "type": "link",
+                                    "instructions": "",
+                                    "required": 0,
+                                    "conditional_logic": 0,
+                                    "wrapper": {
+                                        "width": "",
+                                        "class": "",
+                                        "id": ""
+                                    },
+                                    "return_format": "array"
+                                }
+                            ],
+                            "parent_layout": "layout_1c5546ecbd3c7"
+                        },
+                        {
+                            "key": "field_dde3ee9bd7ac6",
+                            "label": "Boxen",
+                            "name": "boxen",
+                            "aria-label": "",
+                            "type": "group",
+                            "instructions": "Geel blok rechts",
+                            "required": 0,
+                            "conditional_logic": 0,
+                            "wrapper": {
+                                "width": "",
+                                "class": "",
+                                "id": ""
+                            },
+                            "layout": "block",
+                            "sub_fields": [
+                                {
+                                    "key": "field_175e28e411bc2",
+                                    "label": "Titel",
+                                    "name": "titel",
+                                    "aria-label": "",
+                                    "type": "text",
+                                    "instructions": "",
+                                    "required": 0,
+                                    "conditional_logic": 0,
+                                    "wrapper": {
+                                        "width": "",
+                                        "class": "",
+                                        "id": ""
+                                    },
+                                    "default_value": "",
+                                    "maxlength": "",
+                                    "placeholder": "",
+                                    "prepend": "",
+                                    "append": ""
+                                },
+                                {
+                                    "key": "field_f269da13db74a",
+                                    "label": "Producten",
+                                    "name": "producten",
+                                    "aria-label": "",
+                                    "type": "relationship",
+                                    "instructions": "Naam en prijs komen van het product",
+                                    "required": 0,
+                                    "conditional_logic": 0,
+                                    "wrapper": {
+                                        "width": "",
+                                        "class": "",
+                                        "id": ""
+                                    },
+                                    "post_type": [
+                                        "product"
+                                    ],
+                                    "post_status": [
+                                        "publish"
+                                    ],
+                                    "taxonomy": [],
+                                    "filters": [
+                                        "search",
+                                        "taxonomy"
+                                    ],
+                                    "elements": [
+                                        "featured_image"
+                                    ],
+                                    "return_format": "object",
+                                    "min": 0,
+                                    "max": 0,
+                                    "bidirectional_target": []
+                                },
+                                {
+                                    "key": "field_bf2bdc2256687",
+                                    "label": "Knop",
+                                    "name": "link",
+                                    "aria-label": "",
+                                    "type": "link",
+                                    "instructions": "",
+                                    "required": 0,
+                                    "conditional_logic": 0,
+                                    "wrapper": {
+                                        "width": "",
+                                        "class": "",
+                                        "id": ""
+                                    },
+                                    "return_format": "array"
+                                }
+                            ],
+                            "parent_layout": "layout_1c5546ecbd3c7"
+                        }
+                    ],
+                    "min": "",
+                    "max": ""
+                },
+                "layout_7b740c608c1ae": {
+                    "key": "layout_7b740c608c1ae",
+                    "name": "stappen",
+                    "label": "Stappen (Zo werkt het)",
+                    "display": "block",
+                    "sub_fields": [
+                        {
+                            "key": "field_0c161480b131a",
+                            "label": "Anker",
+                            "name": "anker",
+                            "aria-label": "",
+                            "type": "text",
+                            "instructions": "Id voor links in het menu, bijv. \"bestellen\" voor /#bestellen",
+                            "required": 0,
+                            "conditional_logic": 0,
+                            "wrapper": {
+                                "width": "",
+                                "class": "",
+                                "id": ""
+                            },
+                            "default_value": "",
+                            "maxlength": "",
+                            "placeholder": "",
+                            "prepend": "",
+                            "append": "",
+                            "parent_layout": "layout_7b740c608c1ae"
+                        },
+                        {
+                            "key": "field_0973f25bcf09c",
+                            "label": "Eyebrow",
+                            "name": "eyebrow",
+                            "aria-label": "",
+                            "type": "text",
+                            "instructions": "Handgeschreven tekst boven de titel",
+                            "required": 0,
+                            "conditional_logic": 0,
+                            "wrapper": {
+                                "width": "",
+                                "class": "",
+                                "id": ""
+                            },
+                            "default_value": "",
+                            "maxlength": "",
+                            "placeholder": "",
+                            "prepend": "",
+                            "append": "",
+                            "parent_layout": "layout_7b740c608c1ae"
+                        },
+                        {
+                            "key": "field_b560028dadb49",
+                            "label": "Titel",
+                            "name": "titel",
+                            "aria-label": "",
+                            "type": "text",
+                            "instructions": "",
+                            "required": 0,
+                            "conditional_logic": 0,
+                            "wrapper": {
+                                "width": "",
+                                "class": "",
+                                "id": ""
+                            },
+                            "default_value": "",
+                            "maxlength": "",
+                            "placeholder": "",
+                            "prepend": "",
+                            "append": "",
+                            "parent_layout": "layout_7b740c608c1ae"
+                        },
+                        {
+                            "key": "field_b3ee063f37101",
+                            "label": "Stappen",
+                            "name": "stappen",
+                            "aria-label": "",
+                            "type": "repeater",
+                            "instructions": "",
+                            "required": 0,
+                            "conditional_logic": 0,
+                            "wrapper": {
+                                "width": "",
+                                "class": "",
+                                "id": ""
+                            },
+                            "layout": "block",
+                            "pagination": 0,
+                            "min": 0,
+                            "max": 0,
+                            "collapsed": "",
+                            "button_label": "Stap toevoegen",
+                            "rows_per_page": 20,
+                            "sub_fields": [
+                                {
+                                    "key": "field_ef837db0b5454",
+                                    "label": "Titel",
+                                    "name": "titel",
+                                    "aria-label": "",
+                                    "type": "text",
+                                    "instructions": "",
+                                    "required": 0,
+                                    "conditional_logic": 0,
+                                    "wrapper": {
+                                        "width": "",
+                                        "class": "",
+                                        "id": ""
+                                    },
+                                    "default_value": "",
+                                    "maxlength": "",
+                                    "placeholder": "",
+                                    "prepend": "",
+                                    "append": "",
+                                    "parent_repeater": "field_b3ee063f37101"
+                                },
+                                {
+                                    "key": "field_d16f1bc4f1c56",
+                                    "label": "Tekst",
+                                    "name": "tekst",
+                                    "aria-label": "",
+                                    "type": "textarea",
+                                    "instructions": "",
+                                    "required": 0,
+                                    "conditional_logic": 0,
+                                    "wrapper": {
+                                        "width": "",
+                                        "class": "",
+                                        "id": ""
+                                    },
+                                    "default_value": "",
+                                    "maxlength": "",
+                                    "rows": 2,
+                                    "placeholder": "",
+                                    "new_lines": "",
+                                    "parent_repeater": "field_b3ee063f37101"
+                                }
+                            ],
+                            "parent_layout": "layout_7b740c608c1ae"
+                        }
+                    ],
+                    "min": "",
+                    "max": ""
+                },
+                "layout_23606105ff264": {
+                    "key": "layout_23606105ff264",
+                    "name": "tekst_afbeelding",
+                    "label": "Tekst met afbeelding",
+                    "display": "block",
+                    "sub_fields": [
+                        {
+                            "key": "field_add9ef6683d39",
+                            "label": "Anker",
+                            "name": "anker",
+                            "aria-label": "",
+                            "type": "text",
+                            "instructions": "Id voor links in het menu, bijv. \"bestellen\" voor /#bestellen",
+                            "required": 0,
+                            "conditional_logic": 0,
+                            "wrapper": {
+                                "width": "",
+                                "class": "",
+                                "id": ""
+                            },
+                            "default_value": "",
+                            "maxlength": "",
+                            "placeholder": "",
+                            "prepend": "",
+                            "append": "",
+                            "parent_layout": "layout_23606105ff264"
+                        },
+                        {
+                            "key": "field_eed3b12c420a6",
+                            "label": "Afbeelding",
+                            "name": "afbeelding",
+                            "aria-label": "",
+                            "type": "image",
+                            "instructions": "",
+                            "required": 0,
+                            "conditional_logic": 0,
+                            "wrapper": {
+                                "width": "",
+                                "class": "",
+                                "id": ""
+                            },
+                            "return_format": "array",
+                            "library": "all",
+                            "preview_size": "medium",
+                            "min_width": "",
+                            "min_height": "",
+                            "min_size": "",
+                            "max_width": "",
+                            "max_height": "",
+                            "max_size": "",
+                            "mime_types": "",
+                            "parent_layout": "layout_23606105ff264"
+                        },
+                        {
+                            "key": "field_5d12cee8de3f6",
+                            "label": "Eyebrow",
+                            "name": "eyebrow",
+                            "aria-label": "",
+                            "type": "text",
+                            "instructions": "",
+                            "required": 0,
+                            "conditional_logic": 0,
+                            "wrapper": {
+                                "width": "",
+                                "class": "",
+                                "id": ""
+                            },
+                            "default_value": "",
+                            "maxlength": "",
+                            "placeholder": "",
+                            "prepend": "",
+                            "append": "",
+                            "parent_layout": "layout_23606105ff264"
+                        },
+                        {
+                            "key": "field_5cb9b1743f1ae",
+                            "label": "Titel",
+                            "name": "titel",
+                            "aria-label": "",
+                            "type": "text",
+                            "instructions": "",
+                            "required": 0,
+                            "conditional_logic": 0,
+                            "wrapper": {
+                                "width": "",
+                                "class": "",
+                                "id": ""
+                            },
+                            "default_value": "",
+                            "maxlength": "",
+                            "placeholder": "",
+                            "prepend": "",
+                            "append": "",
+                            "parent_layout": "layout_23606105ff264"
+                        },
+                        {
+                            "key": "field_9f8a965bcb6d2",
+                            "label": "Tekst",
+                            "name": "tekst",
+                            "aria-label": "",
+                            "type": "wysiwyg",
+                            "instructions": "",
+                            "required": 0,
+                            "conditional_logic": 0,
+                            "wrapper": {
+                                "width": "",
+                                "class": "",
+                                "id": ""
+                            },
+                            "default_value": "",
+                            "tabs": "all",
+                            "toolbar": "basic",
+                            "media_upload": 0,
+                            "delay": 0,
+                            "parent_layout": "layout_23606105ff264"
+                        },
+                        {
+                            "key": "field_5a4b7e1dd700c",
+                            "label": "Quote",
+                            "name": "quote",
+                            "aria-label": "",
+                            "type": "text",
+                            "instructions": "Handgeschreven quote onder de tekst",
+                            "required": 0,
+                            "conditional_logic": 0,
+                            "wrapper": {
+                                "width": "",
+                                "class": "",
+                                "id": ""
+                            },
+                            "default_value": "",
+                            "maxlength": "",
+                            "placeholder": "",
+                            "prepend": "",
+                            "append": "",
+                            "parent_layout": "layout_23606105ff264"
+                        },
+                        {
+                            "key": "field_82417d4a6ce1e",
+                            "label": "Quote auteur",
+                            "name": "quote_auteur",
+                            "aria-label": "",
+                            "type": "text",
+                            "instructions": "Bijv. \"Mees & Cato\"",
+                            "required": 0,
+                            "conditional_logic": 0,
+                            "wrapper": {
+                                "width": "",
+                                "class": "",
+                                "id": ""
+                            },
+                            "default_value": "",
+                            "maxlength": "",
+                            "placeholder": "",
+                            "prepend": "",
+                            "append": "",
+                            "parent_layout": "layout_23606105ff264"
+                        }
+                    ],
+                    "min": "",
+                    "max": ""
+                },
+                "layout_1a4329887ffff": {
+                    "key": "layout_1a4329887ffff",
+                    "name": "volg_ons",
+                    "label": "Volg ons",
+                    "display": "block",
+                    "sub_fields": [
+                        {
+                            "key": "field_6d8bd66b8cb57",
+                            "label": "Titel",
+                            "name": "titel",
+                            "aria-label": "",
+                            "type": "text",
+                            "instructions": "Bijv. \"Volg ons! @mecacookies\"",
+                            "required": 0,
+                            "conditional_logic": 0,
+                            "wrapper": {
+                                "width": "",
+                                "class": "",
+                                "id": ""
+                            },
+                            "default_value": "",
+                            "maxlength": "",
+                            "placeholder": "",
+                            "prepend": "",
+                            "append": "",
+                            "parent_layout": "layout_1a4329887ffff"
+                        },
+                        {
+                            "key": "field_5d9280df485cc",
+                            "label": "Tekst",
+                            "name": "tekst",
+                            "aria-label": "",
+                            "type": "text",
+                            "instructions": "",
+                            "required": 0,
+                            "conditional_logic": 0,
+                            "wrapper": {
+                                "width": "",
+                                "class": "",
+                                "id": ""
+                            },
+                            "default_value": "",
+                            "maxlength": "",
+                            "placeholder": "",
+                            "prepend": "",
+                            "append": "",
+                            "parent_layout": "layout_1a4329887ffff"
+                        }
+                    ],
+                    "min": "",
+                    "max": ""
                 }
             },
             "min": "",
@@ -273,5 +971,5 @@
     "display_title": "",
     "allow_ai_access": false,
     "ai_description": "",
-    "modified": 1795777688
+    "modified": 1796285885
 }

@@ -19,3 +19,18 @@ function meca_relatieve_urls( $tekst ) {
 
 	return str_replace( [ '="' . $home . '/', "='" . $home . '/', '="' . $home . '"' ], [ '="/', "='/", '="/"' ], $tekst );
 }
+
+function meca_winkelmand_aantal( int $aantal ): string {
+	$label = '<span class="sr-only">Winkelmand, ' . sprintf( _n( '%d cookie', '%d cookies', $aantal ), $aantal ) . '</span>';
+	$badge = $aantal ? '<span class="header-winkelmand-aantal" aria-hidden="true">' . $aantal . '</span>' : '';
+
+	return '<span class="header-winkelmand-label">' . $label . $badge . '</span>';
+}
+
+add_filter( 'nav_menu_css_class', function ( array $classes, $item ): array {
+	if ( str_contains( $item->url, '#' ) ) {
+		$classes = array_diff( $classes, [ 'current-menu-item', 'current_page_item' ] );
+	}
+
+	return $classes;
+}, 10, 2 );

@@ -1,13 +1,9 @@
 .Kruimelpad {
   .kruimelpad-inner {
-    @apply container pt-6;
+    @apply container pt-4;
   }
 
   .kruimelpad {
-    @apply flex flex-wrap items-center gap-1.5 sm:gap-2.5 text-xs text-muted;
-
-    a:hover {
-      @apply text-primary;
-    }
+    @apply flex flex-wrap items-center gap-1 text-[0.8125rem] lg:text-sm font-bold text-dark;
   }
 }

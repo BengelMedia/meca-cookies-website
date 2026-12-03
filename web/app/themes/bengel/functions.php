@@ -6,6 +6,12 @@ if ( ! defined( 'ABSPATH' ) ) {
 include_once "inc/inc.php";
 include_once "inc/helpers.php";
 include_once "inc/formulieren.php";
+include_once "inc/woocommerce/algemeen.php";
+include_once "inc/woocommerce/productkaart.php";
+include_once "inc/woocommerce/shop.php";
+include_once "inc/woocommerce/product.php";
+include_once "inc/woocommerce/winkelmand.php";
+include_once "inc/woocommerce/afrekenen.php";
 
 add_theme_support( 'title-tag' );
 
@@ -33,8 +39,9 @@ add_filter( 'content_save_pre', 'meca_relatieve_urls' );
 	'admin_bar_cleanup'                => true,
 	'hide_admin_dashboard_widgets'     => true,
 	'register_nav_menus'               => [
-		'main-menu'   => 'Main Menu',
-		'footer-menu' => 'Footer Menu',
+		'main-menu'     => 'Main Menu',
+		'footer-menu'   => 'Footer Menu 1',
+		'footer-menu-2' => 'Footer Menu 2',
 	],
 ] );
 

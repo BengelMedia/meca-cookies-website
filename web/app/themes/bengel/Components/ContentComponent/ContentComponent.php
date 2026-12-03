@@ -28,6 +28,11 @@ final class ContentComponent extends Component {
 	private static function render_component( string $layout_name ) {
 		$component = match ( $layout_name ) {
 			'hero' => Hero::class,
+			'producten' => Producten::class,
+			'aanbod' => Aanbod::class,
+			'stappen' => Stappen::class,
+			'tekst_afbeelding' => TekstAfbeelding::class,
+			'volg_ons' => VolgOns::class,
 			default => null,
 		};
 

@@ -1,88 +1,74 @@
+.header-aankondiging {
+  @apply flex flex-wrap justify-center gap-x-8 gap-y-2 px-4 py-2 lg:py-2.5 bg-dark text-light text-[0.8125rem] lg:text-[0.9375rem] font-bold text-center;
+
+  .is-uitgelicht {
+    @apply text-secondary;
+  }
+
+  span + span {
+    @apply hidden sm:inline;
+  }
+}
+
 .HeaderComponent {
-  @apply sticky top-0 z-30 bg-white border-b border-line text-dark transition-shadow duration-300;
+  @apply sticky top-0 z-30 bg-light text-dark transition-shadow duration-300;
 
   &.is-scrolled {
-    @apply border-transparent shadow-md;
+    @apply shadow-md;
   }
 
   .header-inner {
-    @apply container flex items-center justify-between gap-3 sm:gap-6 h-20;
+    @apply container flex items-center justify-between gap-4 py-2.5 lg:py-4;
   }
 
   .header-logo {
-    @apply min-w-0 flex-initial transition-opacity;
+    @apply flex-none transition-opacity;
 
     &:hover {
       @apply opacity-80;
     }
 
     img {
-      @apply h-auto max-h-9 sm:max-h-12 w-auto max-w-full;
+      @apply h-12 lg:h-16 w-auto;
     }
   }
 
   .header-menu {
-    @apply ml-auto;
-
     ul {
-      @apply flex items-center gap-3.5 xl:gap-6 m-0 p-0 list-none;
+      @apply flex flex-wrap items-center gap-x-7 gap-y-2 m-0 p-0 list-none;
     }
 
     a {
-      @apply text-xs font-semibold whitespace-nowrap transition-colors;
+      @apply block px-1 py-2.5 border-b-3 border-transparent text-[1.0625rem] font-bold whitespace-nowrap transition-colors;
 
       &:hover {
-        @apply text-primary;
+        @apply border-primary-400 text-dark;
       }
     }
 
     .current-menu-item > a {
-      @apply text-primary;
+      @apply border-primary-400;
     }
   }
 
-  .header-actions {
-    @apply flex flex-none items-center gap-0.5 sm:gap-2;
-
-    @media (max-width: 575px) {
-      &:has(.header-search.is-open) {
-        @apply pl-10;
-      }
-    }
+  .header-acties {
+    @apply flex flex-none items-center gap-3;
   }
 
-  .header-icon-btn {
-    @apply relative inline-flex items-center justify-center w-9 h-9 rounded-md text-sm text-dark transition-colors;
+  .header-rond {
+    @apply relative flex items-center justify-center size-11 lg:size-12 rounded-full border-2 border-line bg-white text-lg text-dark;
 
     &:hover {
-      @apply bg-primary-200 text-primary;
+      @apply text-dark;
     }
   }
 
-  .header-search {
-    @apply flex items-center;
+  .header-winkelmand-aantal {
+    @apply absolute -top-1.5 -right-1.5 flex items-center justify-center min-w-[1.375rem] h-[1.375rem] px-1.5 rounded-full bg-primary text-white text-[0.8125rem] font-extrabold leading-none;
+  }
 
-    input[type="search"] {
-      @apply w-0 p-0 border-0 opacity-0 text-sm outline-none transition-all duration-200;
-    }
-
-    &.is-open input[type="search"] {
-      @apply w-40 px-3 py-1.5 mr-1 opacity-100 border border-line rounded-md;
-
-      &:focus {
-        @apply border-primary;
-      }
-    }
-
-    @media (max-width: 575px) {
-      &.is-open {
-        @apply absolute top-full left-0 right-0 px-4 py-3 bg-white border-b border-line;
-
-        input[type="search"] {
-          @apply flex-1 w-auto;
-        }
-      }
-    }
+  .header-knop {
+    @apply knop hidden lg:inline-flex min-h-12 px-6 text-lg;
   }
 
   .header-toggle {
@@ -95,18 +81,22 @@
 
   @media (max-width: 991px) {
     .header-menu {
-      @apply absolute top-full left-0 right-0 hidden bg-white border-b border-line;
+      @apply absolute top-full left-0 right-0 hidden bg-light border-b-3 border-line;
 
       ul {
-        @apply container flex-col items-stretch gap-0 py-4;
+        @apply container flex-col items-stretch gap-0 py-2 pb-6;
       }
 
       li + li {
-        @apply border-t border-line;
+        @apply border-t-2 border-dashed border-line;
       }
 
       a {
-        @apply flex justify-between py-2.5 text-sm;
+        @apply py-2.5 px-0 border-0 font-header text-2xl;
+      }
+
+      .current-menu-item > a {
+        @apply text-primary;
       }
     }
 

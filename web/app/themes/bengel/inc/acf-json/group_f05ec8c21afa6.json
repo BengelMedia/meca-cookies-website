@@ -47,6 +47,105 @@
             "preview_size": "medium"
         },
         {
+            "key": "field_c0b4ae4527bdf",
+            "label": "Header",
+            "name": "",
+            "aria-label": "",
+            "type": "tab",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "placement": "top",
+            "endpoint": 0
+        },
+        {
+            "key": "field_c63fa2a590a34",
+            "label": "Aankondigingen",
+            "name": "aankondigingen",
+            "aria-label": "",
+            "type": "repeater",
+            "instructions": "Donkere balk boven de header. Op mobiel wordt alleen de eerste getoond.",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "layout": "table",
+            "pagination": 0,
+            "min": 0,
+            "max": 0,
+            "collapsed": "",
+            "button_label": "Aankondiging toevoegen",
+            "rows_per_page": 20,
+            "sub_fields": [
+                {
+                    "key": "field_5f5b769caa176",
+                    "label": "Tekst",
+                    "name": "tekst",
+                    "aria-label": "",
+                    "type": "text",
+                    "instructions": "",
+                    "required": 0,
+                    "conditional_logic": 0,
+                    "wrapper": {
+                        "width": "",
+                        "class": "",
+                        "id": ""
+                    },
+                    "default_value": "",
+                    "maxlength": "",
+                    "placeholder": "",
+                    "prepend": "",
+                    "append": "",
+                    "parent_repeater": "field_c63fa2a590a34"
+                },
+                {
+                    "key": "field_9bd30cd35d7f8",
+                    "label": "Uitgelicht",
+                    "name": "uitgelicht",
+                    "aria-label": "",
+                    "type": "true_false",
+                    "instructions": "Gele tekst",
+                    "required": 0,
+                    "conditional_logic": 0,
+                    "wrapper": {
+                        "width": "",
+                        "class": "",
+                        "id": ""
+                    },
+                    "message": "",
+                    "default_value": 0,
+                    "ui": 1,
+                    "ui_on_text": "",
+                    "ui_off_text": "",
+                    "parent_repeater": "field_c63fa2a590a34"
+                }
+            ]
+        },
+        {
+            "key": "field_664108ff1e8c3",
+            "label": "Knop",
+            "name": "header_knop",
+            "aria-label": "",
+            "type": "link",
+            "instructions": "Bijv. \"Bestel nu\" naar de shop",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "return_format": "array"
+        },
+        {
             "key": "field_7c091523a34fb",
             "label": "Footer",
             "name": "",
@@ -70,7 +169,7 @@
             "name": "footer_tekst",
             "aria-label": "",
             "type": "textarea",
-            "instructions": "",
+            "instructions": "Handgeschreven tekst onder de naam",
             "required": 0,
             "conditional_logic": 0,
             "wrapper": {
@@ -181,13 +280,53 @@
         },
         {
             "key": "field_f0f3c909cd059",
-            "label": "Titel footermenu",
+            "label": "Titel menu 1",
             "name": "footer_titel_menu",
             "aria-label": "",
             "type": "text",
             "instructions": "",
             "required": false,
             "conditional_logic": false,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "",
+            "maxlength": "",
+            "placeholder": "",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_ffe4e012dca9a",
+            "label": "Titel menu 2",
+            "name": "footer_titel_menu_2",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "",
+            "maxlength": "",
+            "placeholder": "",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_438e65b724239",
+            "label": "Slogan",
+            "name": "footer_slogan",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "Rechts onderin de footer",
+            "required": 0,
+            "conditional_logic": 0,
             "wrapper": {
                 "width": "",
                 "class": "",
@@ -476,6 +615,514 @@
                     "return_format": "array"
                 }
             ]
+        },
+        {
+            "key": "field_22973c850b466",
+            "label": "Shop",
+            "name": "",
+            "aria-label": "",
+            "type": "tab",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "placement": "top",
+            "endpoint": 0,
+            "selected": 0
+        },
+        {
+            "key": "field_f41302d760530",
+            "label": "Shop",
+            "name": "shop",
+            "aria-label": "",
+            "type": "group",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "layout": "block",
+            "sub_fields": [
+                {
+                    "key": "field_1db1280c2eaf6",
+                    "label": "Tip titel",
+                    "name": "tip_titel",
+                    "aria-label": "",
+                    "type": "text",
+                    "instructions": "Handgeschreven titel, bijv. \"Voordeeltip!\"",
+                    "required": 0,
+                    "conditional_logic": 0,
+                    "wrapper": {
+                        "width": "",
+                        "class": "",
+                        "id": ""
+                    },
+                    "default_value": "",
+                    "maxlength": "",
+                    "placeholder": "",
+                    "prepend": "",
+                    "append": ""
+                },
+                {
+                    "key": "field_0061d5aed25fe",
+                    "label": "Tip tekst",
+                    "name": "tip_tekst",
+                    "aria-label": "",
+                    "type": "textarea",
+                    "instructions": "",
+                    "required": 0,
+                    "conditional_logic": 0,
+                    "wrapper": {
+                        "width": "",
+                        "class": "",
+                        "id": ""
+                    },
+                    "default_value": "",
+                    "maxlength": "",
+                    "rows": 3,
+                    "placeholder": "",
+                    "new_lines": ""
+                }
+            ]
+        },
+        {
+            "key": "field_dda5961a5c0d9",
+            "label": "Productpagina",
+            "name": "",
+            "aria-label": "",
+            "type": "tab",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "placement": "top",
+            "endpoint": 0,
+            "selected": 0
+        },
+        {
+            "key": "field_6432f50e8810c",
+            "label": "Productpagina",
+            "name": "productpagina",
+            "aria-label": "",
+            "type": "group",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "layout": "block",
+            "sub_fields": [
+                {
+                    "key": "field_45575dcec80ff",
+                    "label": "Voordelen",
+                    "name": "voordelen",
+                    "aria-label": "",
+                    "type": "repeater",
+                    "instructions": "Lijstje met vinkjes onder de bestelknop",
+                    "required": 0,
+                    "conditional_logic": 0,
+                    "wrapper": {
+                        "width": "",
+                        "class": "",
+                        "id": ""
+                    },
+                    "layout": "block",
+                    "min": 0,
+                    "max": 0,
+                    "collapsed": "",
+                    "button_label": "Voordeel toevoegen",
+                    "rows_per_page": 20,
+                    "sub_fields": [
+                        {
+                            "key": "field_9d6ea3aaf96f6",
+                            "label": "Tekst",
+                            "name": "tekst",
+                            "aria-label": "",
+                            "type": "text",
+                            "instructions": "",
+                            "required": 0,
+                            "conditional_logic": 0,
+                            "wrapper": {
+                                "width": "",
+                                "class": "",
+                                "id": ""
+                            },
+                            "default_value": "",
+                            "maxlength": "",
+                            "placeholder": "",
+                            "prepend": "",
+                            "append": "",
+                            "parent_repeater": "field_45575dcec80ff"
+                        }
+                    ]
+                },
+                {
+                    "key": "field_041f515535934",
+                    "label": "Bezorging",
+                    "name": "bezorging",
+                    "aria-label": "",
+                    "type": "textarea",
+                    "instructions": "Tekst in het tabblad \"Bezorging\"",
+                    "required": 0,
+                    "conditional_logic": 0,
+                    "wrapper": {
+                        "width": "",
+                        "class": "",
+                        "id": ""
+                    },
+                    "default_value": "",
+                    "maxlength": "",
+                    "rows": 3,
+                    "placeholder": "",
+                    "new_lines": ""
+                }
+            ]
+        },
+        {
+            "key": "field_2307e5bc84d28",
+            "label": "Winkelmand",
+            "name": "",
+            "aria-label": "",
+            "type": "tab",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "placement": "top",
+            "endpoint": 0
+        },
+        {
+            "key": "field_6ba89baf43c12",
+            "label": "Winkelmand",
+            "name": "winkelmand",
+            "aria-label": "",
+            "type": "group",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "layout": "block",
+            "sub_fields": [
+                {
+                    "key": "field_7cee78f468eb7",
+                    "label": "Bezorging label",
+                    "name": "bezorging_label",
+                    "aria-label": "",
+                    "type": "text",
+                    "instructions": "Regel in het overzicht, bijv. \"Bezorging in Ede\"",
+                    "required": 0,
+                    "conditional_logic": 0,
+                    "wrapper": {
+                        "width": "",
+                        "class": "",
+                        "id": ""
+                    },
+                    "default_value": "",
+                    "maxlength": "",
+                    "placeholder": "",
+                    "prepend": "",
+                    "append": ""
+                },
+                {
+                    "key": "field_7eaf4cb68055b",
+                    "label": "Bezorging prijs",
+                    "name": "bezorging_prijs",
+                    "aria-label": "",
+                    "type": "text",
+                    "instructions": "Bijv. \"Gratis\"",
+                    "required": 0,
+                    "conditional_logic": 0,
+                    "wrapper": {
+                        "width": "",
+                        "class": "",
+                        "id": ""
+                    },
+                    "default_value": "",
+                    "maxlength": "",
+                    "placeholder": "",
+                    "prepend": "",
+                    "append": ""
+                },
+                {
+                    "key": "field_39202d4528399",
+                    "label": "Notitie",
+                    "name": "notitie",
+                    "aria-label": "",
+                    "type": "text",
+                    "instructions": "Groene balk onder de producten",
+                    "required": 0,
+                    "conditional_logic": 0,
+                    "wrapper": {
+                        "width": "",
+                        "class": "",
+                        "id": ""
+                    },
+                    "default_value": "",
+                    "maxlength": "",
+                    "placeholder": "",
+                    "prepend": "",
+                    "append": ""
+                },
+                {
+                    "key": "field_274ba9c34ff27",
+                    "label": "Betalen",
+                    "name": "betalen",
+                    "aria-label": "",
+                    "type": "text",
+                    "instructions": "Kleine tekst onder de knop",
+                    "required": 0,
+                    "conditional_logic": 0,
+                    "wrapper": {
+                        "width": "",
+                        "class": "",
+                        "id": ""
+                    },
+                    "default_value": "",
+                    "maxlength": "",
+                    "placeholder": "",
+                    "prepend": "",
+                    "append": ""
+                },
+                {
+                    "key": "field_250df53576b40",
+                    "label": "Leeg: titel",
+                    "name": "leeg_titel",
+                    "aria-label": "",
+                    "type": "text",
+                    "instructions": "Bijv. \"Oei, je mandje is leeg!\"",
+                    "required": 0,
+                    "conditional_logic": 0,
+                    "wrapper": {
+                        "width": "",
+                        "class": "",
+                        "id": ""
+                    },
+                    "default_value": "",
+                    "maxlength": "",
+                    "placeholder": "",
+                    "prepend": "",
+                    "append": ""
+                },
+                {
+                    "key": "field_dd2f9e8c74335",
+                    "label": "Leeg: knop",
+                    "name": "leeg_knop",
+                    "aria-label": "",
+                    "type": "text",
+                    "instructions": "Bijv. \"Kies je cookies\"",
+                    "required": 0,
+                    "conditional_logic": 0,
+                    "wrapper": {
+                        "width": "",
+                        "class": "",
+                        "id": ""
+                    },
+                    "default_value": "",
+                    "maxlength": "",
+                    "placeholder": "",
+                    "prepend": "",
+                    "append": ""
+                }
+            ]
+        },
+        {
+            "key": "field_748e51b3149a9",
+            "label": "Afrekenen",
+            "name": "",
+            "aria-label": "",
+            "type": "tab",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "placement": "top",
+            "endpoint": 0,
+            "selected": 0
+        },
+        {
+            "key": "field_51da1da68468c",
+            "label": "Afrekenen",
+            "name": "afrekenen",
+            "aria-label": "",
+            "type": "group",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "layout": "block",
+            "sub_fields": [
+                {
+                    "key": "field_b9631c92e62dd",
+                    "label": "Bezorging",
+                    "name": "bezorging",
+                    "aria-label": "",
+                    "type": "text",
+                    "instructions": "Vak boven de bestelknop, bijv. \"Bezorging: zaterdag, in Ede\"",
+                    "required": 0,
+                    "conditional_logic": 0,
+                    "wrapper": {
+                        "width": "",
+                        "class": "",
+                        "id": ""
+                    },
+                    "default_value": "",
+                    "maxlength": "",
+                    "placeholder": "",
+                    "prepend": "",
+                    "append": ""
+                },
+                {
+                    "key": "field_6c4dfc77a0180",
+                    "label": "Buiten Ede",
+                    "name": "buiten_ede",
+                    "aria-label": "",
+                    "type": "textarea",
+                    "instructions": "Melding als het adres buiten het bezorggebied ligt",
+                    "required": 0,
+                    "conditional_logic": 0,
+                    "wrapper": {
+                        "width": "",
+                        "class": "",
+                        "id": ""
+                    },
+                    "default_value": "",
+                    "maxlength": "",
+                    "rows": 3,
+                    "placeholder": "",
+                    "new_lines": ""
+                },
+                {
+                    "key": "field_3ceb5121a8ab5",
+                    "label": "Bedankt label",
+                    "name": "bedankt_label",
+                    "aria-label": "",
+                    "type": "text",
+                    "instructions": "Handgeschreven tekst boven de titel, bijv. \"Yay, gelukt!\"",
+                    "required": 0,
+                    "conditional_logic": 0,
+                    "wrapper": {
+                        "width": "",
+                        "class": "",
+                        "id": ""
+                    },
+                    "default_value": "",
+                    "maxlength": "",
+                    "placeholder": "",
+                    "prepend": "",
+                    "append": ""
+                },
+                {
+                    "key": "field_436f01279de14",
+                    "label": "Bedankt titel",
+                    "name": "bedankt_titel",
+                    "aria-label": "",
+                    "type": "text",
+                    "instructions": "",
+                    "required": 0,
+                    "conditional_logic": 0,
+                    "wrapper": {
+                        "width": "",
+                        "class": "",
+                        "id": ""
+                    },
+                    "default_value": "",
+                    "maxlength": "",
+                    "placeholder": "",
+                    "prepend": "",
+                    "append": ""
+                },
+                {
+                    "key": "field_2bb99e6c5e795",
+                    "label": "Bedankt tekst",
+                    "name": "bedankt_tekst",
+                    "aria-label": "",
+                    "type": "textarea",
+                    "instructions": "",
+                    "required": 0,
+                    "conditional_logic": 0,
+                    "wrapper": {
+                        "width": "",
+                        "class": "",
+                        "id": ""
+                    },
+                    "default_value": "",
+                    "maxlength": "",
+                    "rows": 3,
+                    "placeholder": "",
+                    "new_lines": ""
+                },
+                {
+                    "key": "field_36ad8482ad801",
+                    "label": "Bedankt afbeelding",
+                    "name": "bedankt_afbeelding",
+                    "aria-label": "",
+                    "type": "image",
+                    "instructions": "Ronde afbeelding bovenin",
+                    "required": 0,
+                    "conditional_logic": 0,
+                    "wrapper": {
+                        "width": "",
+                        "class": "",
+                        "id": ""
+                    },
+                    "return_format": "id",
+                    "library": "all",
+                    "min_width": "",
+                    "min_height": "",
+                    "min_size": "",
+                    "max_width": "",
+                    "max_height": "",
+                    "max_size": "",
+                    "mime_types": "",
+                    "preview_size": "medium"
+                },
+                {
+                    "key": "field_6a02c448f45d8",
+                    "label": "Bedankt knop",
+                    "name": "bedankt_knop",
+                    "aria-label": "",
+                    "type": "link",
+                    "instructions": "",
+                    "required": 0,
+                    "conditional_logic": 0,
+                    "wrapper": {
+                        "width": "",
+                        "class": "",
+                        "id": ""
+                    },
+                    "return_format": "array"
+                }
+            ]
         }
     ],
     "location": [
@@ -499,5 +1146,5 @@
     "display_title": "",
     "allow_ai_access": false,
     "ai_description": "",
-    "modified": 1795777184
+    "modified": 1796297109
 }
