@@ -43,7 +43,7 @@ module.exports = {
                     400: '#FF6B8B',
                     900: '#B0284F',
                     950: '#8E1F43',
-                    DEFAULT: 'var(--color-primary)',
+                    DEFAULT: '#D6335E',
                 },
                 secondary: {
                     200: '#FFE3A3',

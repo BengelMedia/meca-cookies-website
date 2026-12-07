@@ -24,25 +24,7 @@ body {
 }
 
 :root {
-  --color-primary: #D6335E;
   --kleur: theme('colors.primary.200');
-}
-
-@property --primary-hue {
-  syntax: '<angle>';
-  inherits: true;
-  initial-value: 0deg;
-}
-
-.is-env-development {
-  --color-primary: oklch(from #D6335E l c calc(h + var(--primary-hue)));
-  animation: primary-hue 100min linear infinite;
-}
-
-@keyframes primary-hue {
-  to {
-    --primary-hue: 360deg;
-  }
 }
 
 .is-roze {

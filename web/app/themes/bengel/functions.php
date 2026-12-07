@@ -16,8 +16,6 @@ include_once "inc/woocommerce/box.php";
 
 add_theme_support('title-tag');
 
-add_filter('body_class', fn($classes) => [...$classes, 'is-env-' . WP_ENV]);
-
 add_filter('acf/update_value/type=link', function ($value) {
     if (is_array($value) && !empty($value['url'])) {
         $value['url'] = meca_relatieve_url($value['url']);
