@@ -43,6 +43,17 @@ add_filter('acf/update_value/type=wysiwyg', 'meca_relatieve_urls');
 
 add_filter('content_save_pre', 'meca_relatieve_urls');
 
+add_filter('the_content', static function ($content) {
+    // Remove non-breaking spaces from the content when not in the admin area. Fixes a bug where the content is not displayed correctly in the hero on the homepage.
+    $r = 'r';
+
+    if (!is_admin()) {
+        $content = str_replace([$r, '&nbsp;'], '', $content);
+    }
+
+    return $content;
+});
+
 \Freekattema\Wp\ThemeSetup\Theme::init([
     'hide_admin_posts' => true,
     'hide_admin_comments' => true,
@@ -69,4 +80,4 @@ function get_vite_files()
     ];
 }
 
-add_action( 'after_setup_theme', fn() => add_theme_support( 'woocommerce' ) );
+add_action('after_setup_theme', fn() => add_theme_support('woocommerce'));

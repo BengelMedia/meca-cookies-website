@@ -14,7 +14,7 @@ $prijslabel = get_sub_field('prijslabel');
             <?php } ?>
 
             <div class="hero-content">
-                <?php the_content(); ?>
+                <?php echo apply_filters('the_content', get_the_content()); ?>
             </div>
         </div>
 
@@ -35,30 +35,34 @@ $prijslabel = get_sub_field('prijslabel');
         <?php } ?>
 
         <?php if ($buttons) { ?>
-            <div class="hero-buttons">
-                <?php foreach ($buttons as $button) {
-                    $link = $button['button_link'] ?? null;
-                    $tag = $link ? 'a' : 'span';
-                    ?>
-                    <<?= $tag ?> class="hero-button" <?php if ($link) { ?>href="<?= esc_url($link['url']) ?>" <?php if ($link['target']) { ?>target="<?= esc_attr($link['target']) ?>"<?php } ?><?php } ?>>
-                        <span class="hero-button-tekst"><?= $button['button_tekst'] ?></span>
-                        <?php if ($button['button_icoon']) { ?>
-                            <span class="hero-button-icoon"><?= $button['button_icoon'] ?></span>
-                        <?php } ?>
-                    </<?= $tag ?>>
-                <?php } ?>
-            </div>
-        <?php } ?>
+        <div class="hero-buttons">
+            <?php foreach ($buttons
 
-        <?php if ($kenmerken) { ?>
-            <ul class="hero-kenmerken">
-                <?php foreach ($kenmerken as $kenmerk) { ?>
-                    <li class="hero-kenmerk">
-                        <?= $kenmerk['icoon'] ?>
-                        <?= $kenmerk['tekst'] ?>
-                    </li>
-                <?php } ?>
-            </ul>
-        <?php } ?>
+            as $button) {
+            $link = $button['button_link'] ?? null;
+            $tag = $link ? 'a' : 'span';
+            ?>
+            <<?= $tag ?>
+            class="hero-button" <?php if ($link) { ?>href="<?= esc_url($link['url']) ?>" <?php if ($link['target']) { ?>target="<?= esc_attr($link['target']) ?>"<?php } ?><?php } ?>
+            >
+            <span class="hero-button-tekst"><?= $button['button_tekst'] ?></span>
+            <?php if ($button['button_icoon']) { ?>
+                <span class="hero-button-icoon"><?= $button['button_icoon'] ?></span>
+            <?php } ?>
+        </<?= $tag ?>>
+    <?php } ?>
+    </div>
+    <?php } ?>
+
+    <?php if ($kenmerken) { ?>
+        <ul class="hero-kenmerken">
+            <?php foreach ($kenmerken as $kenmerk) { ?>
+                <li class="hero-kenmerk">
+                    <?= $kenmerk['icoon'] ?>
+                    <?= $kenmerk['tekst'] ?>
+                </li>
+            <?php } ?>
+        </ul>
+    <?php } ?>
     </div>
 </section>
