@@ -1,0 +1,43 @@
+.Bedankt {
+  @apply flex flex-col items-center gap-3 lg:gap-4 max-w-[45rem] mx-auto lg:mt-6 px-5 py-8 lg:px-9 lg:py-12 rounded-[2rem] lg:rounded-[2.5rem] border-2.5 lg:border-3 border-line bg-primary-200 text-center;
+
+  .bedankt-afbeelding {
+    @apply size-[7.5rem] lg:size-[9.375rem] rounded-full border-2.5 lg:border-3 border-line object-cover -rotate-[8deg];
+  }
+
+  .bedankt-label {
+    @apply font-hand text-[1.625rem] lg:text-[1.875rem] text-primary-950;
+  }
+
+  .bedankt-titel {
+    @apply font-header text-[2rem] lg:text-[3.375rem] font-extrabold leading-[1.05] lg:leading-none;
+  }
+
+  .bedankt-tekst {
+    @apply max-w-[32.5rem] lg:text-lg leading-normal lg:leading-relaxed;
+  }
+
+  .bedankt-gegevens {
+    @apply flex flex-wrap justify-center gap-2 my-1;
+
+    div {
+      @apply flex gap-1.5 px-3.5 py-1.5 rounded-full border-2 border-line bg-white text-sm;
+    }
+
+    dt {
+      @apply font-bold;
+    }
+
+    dd {
+      @apply m-0 font-extrabold;
+    }
+  }
+
+  .bedankt-knop {
+    @apply knop knop-donker min-h-[3.125rem] lg:min-h-[3.25rem];
+  }
+
+  .bedankt-slogan {
+    @apply hidden lg:block font-hand text-2xl;
+  }
+}

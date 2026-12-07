@@ -1,0 +1,47 @@
+.TekstAfbeelding {
+  @apply text-dark scroll-mt-24;
+
+  .tekst-afbeelding-inner {
+    @apply container grid lg:grid-cols-[minmax(0,0.85fr)_minmax(0,1.15fr)] lg:items-center gap-3.5 lg:gap-12 py-8 lg:py-[4.5rem];
+  }
+
+  .tekst-afbeelding-visual {
+    @apply order-2 lg:order-none;
+  }
+
+  .tekst-afbeelding-foto {
+    @apply w-full lg:max-w-[27.5rem] h-[13.75rem] lg:h-auto lg:aspect-[4/5] object-cover rounded-[1.625rem] lg:rounded-[2.25rem] border-2.5 lg:border-3 border-line lg:-rotate-2;
+  }
+
+  .tekst-afbeelding-tekst {
+    @apply contents lg:flex lg:flex-col lg:gap-[1.125rem];
+  }
+
+  .tekst-afbeelding-eyebrow {
+    @apply order-none font-hand text-xl lg:text-2xl text-primary-900;
+  }
+
+  .tekst-afbeelding-titel {
+    @apply order-1 -mt-2 lg:mt-0 font-header text-[2.125rem] lg:text-[3.25rem] font-extrabold leading-none;
+  }
+
+  .tekst-afbeelding-content {
+    @apply order-3 text-base lg:text-lg leading-relaxed;
+
+    p + p {
+      @apply mt-4;
+    }
+  }
+
+  .tekst-afbeelding-quote {
+    @apply order-4;
+
+    blockquote {
+      @apply font-hand text-2xl lg:text-[1.875rem] leading-tight;
+    }
+
+    figcaption {
+      @apply hidden lg:block mt-[1.125rem] font-extrabold;
+    }
+  }
+}

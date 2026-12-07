@@ -1,0 +1,19 @@
+.ShopKop {
+  @apply bg-primary-200 border-b-3 lg:border-t-3 border-line text-dark;
+
+  .shopkop-inner {
+    @apply container flex flex-col gap-1.5 lg:gap-2.5 py-[1.375rem] lg:py-10;
+  }
+
+  .Kruimelpad .kruimelpad-inner {
+    @apply px-0 pt-0;
+  }
+
+  .shopkop-titel {
+    @apply font-header text-[2.5rem] lg:text-[4rem] font-extrabold leading-none;
+  }
+
+  .shopkop-intro {
+    @apply max-w-[40rem] text-[0.9375rem] lg:text-lg leading-[1.45];
+  }
+}

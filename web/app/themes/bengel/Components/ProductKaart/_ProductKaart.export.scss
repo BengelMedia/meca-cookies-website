@@ -1,0 +1,96 @@
+.ProductKaart {
+  @apply relative flex flex-col gap-2 lg:gap-3 h-full p-2.5 lg:p-4 bg-light border-2 lg:border-2.5 border-line rounded-[1.375rem] lg:rounded-[1.75rem] text-dark;
+  transition: transform .2s ease, box-shadow .2s ease;
+
+  @media (hover: hover) {
+    &:hover {
+      transform: translateY(-4px) rotate(-.4deg);
+      box-shadow: 0 14px 0 -6px rgb(60 31 20 / .13);
+    }
+  }
+
+  .product-afbeelding {
+    @apply block overflow-hidden rounded-2xl lg:rounded-[1.25rem] bg-[var(--kleur)];
+
+    img {
+      @apply block w-full aspect-square object-cover;
+    }
+  }
+
+  .product-label {
+    @apply pointer-events-none absolute top-4 left-4 lg:top-6 lg:left-6 z-10 px-[0.5625rem] lg:px-[0.6875rem] py-1 lg:py-[0.3125rem] rounded-full bg-dark text-light text-[0.6875rem] lg:text-xs font-extrabold uppercase leading-none tracking-[.5px];
+  }
+
+  .product-content {
+    @apply flex flex-col gap-1 lg:px-1;
+  }
+
+  .product-naam {
+    @apply min-h-[2.375rem] lg:min-h-0 font-header text-[1.0625rem] lg:text-[1.375rem] font-bold leading-[1.1] lg:leading-tight;
+
+    a {
+      @apply no-underline;
+
+      &::after {
+        @apply absolute inset-0 z-[1] rounded-[1.375rem] lg:rounded-[1.75rem];
+        content: '';
+      }
+
+      &:focus-visible {
+        @apply outline-none;
+
+        &::after {
+          @apply outline outline-2 outline-offset-2 outline-dark;
+        }
+      }
+    }
+  }
+
+  .product-omschrijving {
+    @apply hidden lg:block text-[0.9375rem] leading-snug text-muted;
+  }
+
+  .product-footer {
+    @apply flex flex-wrap items-center justify-between gap-3 mt-auto lg:px-1;
+  }
+
+  .product-prijs {
+    @apply font-header text-xl lg:text-2xl font-extrabold;
+
+    del {
+      @apply block text-sm font-bold text-muted;
+    }
+
+    ins {
+      @apply no-underline;
+    }
+  }
+
+  .product-winkelwagen {
+    @apply relative z-[2] flex flex-none items-center justify-center gap-2 size-11 lg:w-auto lg:px-[1.125rem] rounded-full bg-primary text-white text-[0.9375rem] font-extrabold transition-transform;
+
+    &:hover {
+      @apply -translate-y-0.5 text-white;
+    }
+
+    &.loading {
+      @apply opacity-60 pointer-events-none;
+    }
+
+    &.added i::before {
+      content: "\f00c";
+    }
+  }
+
+  .product-winkelwagen-tekst {
+    @apply hidden lg:inline;
+  }
+
+  .added_to_cart {
+    @apply hidden;
+  }
+
+  &.is-niet-bestelbaar .product-afbeelding img {
+    @apply opacity-50 grayscale;
+  }
+}

@@ -1,0 +1,11 @@
+.WinkelmandLeeg {
+  @apply flex flex-col items-center gap-3 lg:gap-3.5 px-4 py-7 lg:p-10 rounded-[1.375rem] lg:rounded-[1.625rem] border-2 lg:border-2.5 border-dashed border-line bg-white text-center;
+
+  .winkelmand-leeg-titel {
+    @apply font-hand text-[1.625rem] lg:text-[1.875rem] leading-tight;
+  }
+
+  .winkelmand-leeg-knop {
+    @apply knop min-h-12 px-6 text-lg;
+  }
+}

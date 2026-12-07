@@ -1,0 +1,11 @@
+.ProductGalerij {
+  @apply relative p-5 lg:p-7 bg-[var(--kleur)] border-2.5 lg:border-3 border-line rounded-[2rem] lg:rounded-[2.5rem];
+
+  .productgalerij-afbeelding {
+    @apply block w-full aspect-square object-cover rounded-full;
+  }
+
+  .productgalerij-sticker {
+    @apply absolute top-3 right-3 lg:top-5 lg:right-5 px-3 lg:px-[1.125rem] py-1.5 lg:py-2.5 bg-secondary border-2 lg:border-2.5 border-line rounded-full font-hand text-[1.0625rem] lg:text-[1.375rem] leading-tight rotate-[8deg];
+  }
+}

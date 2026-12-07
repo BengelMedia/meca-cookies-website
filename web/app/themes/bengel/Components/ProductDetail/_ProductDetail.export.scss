@@ -1,0 +1,170 @@
+.ProductDetail {
+  @apply text-dark;
+
+  .product-detail-inner {
+    @apply container pb-6 lg:pb-[4.5rem];
+  }
+
+  .Kruimelpad .kruimelpad-inner {
+    @apply px-0;
+  }
+
+  .product {
+    @apply flex flex-col gap-[1.125rem] lg:gap-14 pt-4 lg:pt-10;
+  }
+
+  .product-detail-top {
+    @apply grid lg:grid-cols-2 items-start gap-[1.125rem] lg:gap-12;
+  }
+
+  .summary {
+    @apply flex flex-col gap-[1.125rem] lg:gap-[1.375rem] min-w-0;
+  }
+
+  .product-detail-categorie {
+    @apply -mb-3 lg:-mb-3.5 text-xs lg:text-sm font-extrabold uppercase tracking-[1px] text-muted;
+  }
+
+  .product_title {
+    @apply font-header text-4xl lg:text-[3.75rem] font-extrabold leading-none;
+  }
+
+  .woocommerce-product-details__short-description {
+    @apply -mt-2 lg:-mt-3 text-base lg:text-lg leading-normal lg:leading-[1.55];
+  }
+
+  .summary > .price {
+    @apply font-header text-[1.75rem] lg:text-[2rem] font-extrabold leading-none;
+  }
+
+  // Variaties
+  .variations {
+    @apply block w-full;
+
+    tbody,
+    tr,
+    td {
+      @apply block;
+    }
+
+    th {
+      @apply hidden;
+    }
+  }
+
+  .variatie-keuze select {
+    @apply sr-only;
+  }
+
+  .variatie-titel {
+    @apply mb-2 lg:mb-2.5 text-[0.9375rem] lg:text-base font-extrabold;
+  }
+
+  .variatie-knoppen {
+    @apply grid gap-2 lg:grid-cols-3 lg:gap-3;
+  }
+
+  .variatie-knop {
+    @apply grid grid-cols-[1fr_auto] items-center gap-x-2.5 min-h-[3.75rem] px-4 bg-white border-2.5 border-line rounded-[1.125rem] text-left text-dark transition-shadow;
+    @apply lg:flex lg:flex-col lg:items-start lg:gap-0.5 lg:min-h-[5.25rem] lg:py-3.5 lg:rounded-[1.25rem];
+
+    &.is-actief {
+      @apply bg-secondary;
+      box-shadow: 4px 4px 0 theme('colors.dark');
+    }
+
+    &:disabled {
+      @apply opacity-40 cursor-not-allowed;
+    }
+  }
+
+  .variatie-knop-naam {
+    @apply col-start-1 text-base font-extrabold;
+  }
+
+  .variatie-knop-prijs {
+    @apply col-start-2 row-start-1 row-span-2 font-header text-[1.375rem] lg:text-2xl font-extrabold leading-[1.1];
+  }
+
+  .variatie-knop-notitie {
+    @apply col-start-1 text-[0.8125rem] font-bold;
+  }
+
+  .single_variation {
+    @apply sr-only #{!important};
+  }
+
+  // Bestellen
+  form.cart:not(.variations_form),
+  .woocommerce-variation-add-to-cart {
+    @apply flex gap-2.5 lg:flex-wrap lg:gap-3.5 items-center;
+  }
+
+  .variations_form {
+    @apply flex flex-col gap-[1.125rem] lg:gap-[1.375rem];
+  }
+
+  .quantity {
+    @apply flex flex-none items-center bg-white border-2.5 border-line rounded-full overflow-hidden;
+
+    .qty {
+      @apply w-7 lg:w-9 p-0 bg-transparent border-0 text-center font-header text-xl lg:text-[1.375rem] font-extrabold;
+    }
+  }
+
+  .quantity .aantal-knop {
+    @apply w-11 lg:w-[3.25rem] h-[3.25rem] text-lg;
+  }
+
+  .single_add_to_cart_button {
+    @apply knop flex-1 lg:basis-56 justify-center lg:min-h-[3.625rem] px-5 lg:px-7 whitespace-nowrap text-lg lg:text-[1.3125rem];
+
+    &.disabled {
+      @apply opacity-50 cursor-not-allowed;
+    }
+  }
+
+  // Meldingen
+  .woocommerce-notices-wrapper:empty {
+    @apply hidden;
+  }
+
+  .woocommerce-message,
+  .woocommerce-error,
+  .woocommerce-info {
+    @apply px-3.5 lg:px-4 py-2.5 lg:py-3 border-2 border-line rounded-[0.875rem] lg:rounded-2xl text-[0.9375rem] lg:text-base font-extrabold;
+
+    a {
+      @apply inline-flex items-center gap-1.5 underline underline-offset-2;
+    }
+  }
+
+  .woocommerce-message {
+    @apply bg-mint;
+  }
+
+  .woocommerce-error {
+    @apply bg-primary-200 list-none m-0;
+  }
+
+  .woocommerce-info {
+    @apply bg-white;
+  }
+
+  // Tabs
+  .woocommerce-tabs {
+    @apply flex flex-col gap-4 lg:gap-5 p-4 lg:p-7 bg-white border-2 lg:border-2.5 border-line rounded-[1.375rem] lg:rounded-[2rem];
+  }
+
+  .wc-tabs {
+    @apply flex flex-wrap gap-2 lg:gap-2.5 m-0 p-0 list-none;
+
+    a {
+      @apply flex items-center min-h-11 px-4 lg:px-5 bg-light border-2 border-line rounded-full text-sm lg:text-[0.9375rem] font-extrabold text-dark;
+    }
+
+    .active a {
+      @apply bg-dark text-light;
+    }
+  }
+}

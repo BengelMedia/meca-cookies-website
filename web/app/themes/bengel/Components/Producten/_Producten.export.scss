@@ -1,0 +1,28 @@
+.Producten {
+  @apply bg-white border-y-3 border-line text-dark;
+
+  .producten-inner {
+    @apply container py-8 lg:py-[4.5rem];
+  }
+
+  .producten-header {
+    @apply flex flex-wrap items-end justify-between gap-2 lg:gap-4 mb-[1.125rem] lg:mb-9;
+  }
+
+  .producten-eyebrow {
+    @apply hidden lg:block mb-1.5 font-hand text-2xl text-primary-900;
+  }
+
+  .producten-titel {
+    @apply font-header text-[2.125rem] lg:text-[3.25rem] font-extrabold leading-none;
+  }
+
+  .producten-link {
+    @apply flex items-center gap-2 py-2.5 lg:py-0 text-[0.9375rem] lg:text-[1.0625rem] font-extrabold underline underline-offset-2;
+  }
+
+  .producten-lijst {
+    @apply grid grid-cols-2 md:grid-cols-3 xl:grid-cols-4 gap-3 lg:gap-6;
+  }
+}
+

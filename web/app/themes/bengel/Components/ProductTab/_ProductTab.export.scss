@@ -1,0 +1,11 @@
+.ProductTab {
+  @apply max-w-[47.5rem] text-[0.9375rem] lg:text-[1.0625rem] leading-[1.6];
+
+  p + p {
+    @apply mt-3;
+  }
+
+  strong {
+    @apply font-extrabold;
+  }
+}

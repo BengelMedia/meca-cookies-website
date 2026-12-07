@@ -40,10 +40,7 @@ $aantal = WC()->cart ? WC()->cart->get_cart_contents_count() : 0;
             </a>
 
             <?php if ($knop) { ?>
-                <a href="<?= esc_url($knop['url']) ?>" class="header-knop" <?php if ($knop['target']) { ?>target="<?= esc_attr($knop['target']) ?>"<?php } ?>>
-                    <?= $knop['title'] ?>
-                    <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
-                </a>
+                <?= meca_link($knop, 'header-knop') ?>
             <?php } ?>
         </div>
     </div>

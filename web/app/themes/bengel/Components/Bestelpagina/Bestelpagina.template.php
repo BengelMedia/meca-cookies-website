@@ -1,0 +1,33 @@
+<?php
+$klaar = is_wc_endpoint_url('order-received');
+$huidig = is_cart() ? 0 : ($klaar ? 2 : 1);
+$stappen = ['Winkelmand', 'Gegevens', 'Klaar!'];
+?>
+
+<section class="Bestelpagina">
+    <div class="bestelpagina-inner">
+        <div class="bestelpagina-balk">
+            <ol class="bestelpagina-stappen" aria-label="Bestelstappen">
+                <?php foreach ($stappen as $index => $stap) { ?>
+                    <li class="bestelpagina-stap<?= $index === $huidig ? ' is-actief' : ($index < $huidig ? ' is-klaar' : '') ?>" <?php if ($index === $huidig) { ?>aria-current="step"<?php } ?>>
+                        <span class="bestelpagina-stap-nummer" aria-hidden="true"><?= $index + 1 ?></span>
+                        <?= esc_html($stap) ?>
+                    </li>
+                <?php } ?>
+            </ol>
+
+            <?php if (!$klaar) { ?>
+                <a href="<?= esc_url(wc_get_page_permalink('shop')) ?>" class="bestelpagina-terug">
+                    <i class="fa-solid fa-arrow-left" aria-hidden="true"></i>
+                    Verder winkelen
+                </a>
+            <?php } ?>
+        </div>
+
+        <?php if (!$klaar) { ?>
+            <h1 class="bestelpagina-titel"><?php the_title(); ?></h1>
+        <?php } ?>
+
+        <?php the_content(); ?>
+    </div>
+</section>

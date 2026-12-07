@@ -54,7 +54,7 @@ $prijslabel = get_sub_field('prijslabel');
             <ul class="hero-kenmerken">
                 <?php foreach ($kenmerken as $kenmerk) { ?>
                     <li class="hero-kenmerk">
-                        <span class="hero-kenmerk-icoon"><?= $kenmerk['icoon'] ?></span>
+                        <?= $kenmerk['icoon'] ?>
                         <?= $kenmerk['tekst'] ?>
                     </li>
                 <?php } ?>

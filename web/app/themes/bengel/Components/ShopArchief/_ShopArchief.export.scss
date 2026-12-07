@@ -1,0 +1,100 @@
+.ShopArchief {
+  @apply text-dark;
+
+  .shop-inner {
+    @apply container pt-4 pb-6 lg:pt-10 lg:pb-[4.5rem];
+  }
+
+  .shop-layout {
+    @apply grid grid-cols-[minmax(0,1fr)] gap-y-3 lg:grid-cols-[15.5rem_minmax(0,1fr)] lg:grid-rows-[auto_1fr] lg:gap-x-8 lg:gap-y-5;
+  }
+
+  .ShopCategorieen {
+    @apply lg:col-start-1 lg:row-start-1;
+  }
+
+  .shop-content {
+    @apply min-w-0 lg:col-start-2 lg:row-start-1 lg:row-span-2;
+  }
+
+  .ShopTip {
+    @apply mt-3 lg:mt-0 lg:col-start-1 lg:row-start-2 lg:self-start;
+  }
+
+  .shop-toolbar {
+    @apply flex flex-wrap items-center justify-between gap-2 lg:gap-3 mb-3 lg:mb-5;
+  }
+
+  .woocommerce-notices-wrapper {
+    @apply w-full;
+
+    &:empty {
+      @apply hidden;
+    }
+  }
+
+  .shop-aantal {
+    @apply text-sm lg:text-base font-bold;
+  }
+
+  .woocommerce-ordering {
+    @apply flex items-center gap-1.5 lg:gap-2.5 text-sm lg:text-base font-bold;
+
+    &::before {
+      content: 'Sorteer';
+    }
+
+    select {
+      @apply min-h-11 px-2 lg:px-3 bg-white border-2 border-line rounded-xl font-primary text-sm lg:text-[0.9375rem] font-bold text-dark;
+    }
+  }
+
+  .shop-lijst {
+    @apply grid grid-cols-2 md:grid-cols-3 gap-3 lg:gap-[1.375rem] m-0 p-0 list-none;
+  }
+
+  .ProductKaart {
+    @apply gap-1.5 lg:gap-3 bg-white lg:rounded-[1.625rem] lg:p-3.5;
+  }
+
+  .product-afbeelding {
+    @apply lg:rounded-[1.125rem];
+  }
+
+  .product-naam {
+    @apply lg:text-[1.3125rem];
+  }
+
+  .product-omschrijving {
+    @apply block min-h-9 lg:min-h-0 text-[0.8125rem] lg:text-sm leading-[1.35] lg:leading-snug;
+  }
+
+  .product-prijs {
+    @apply text-[1.1875rem] lg:text-[1.4375rem];
+  }
+
+  .product-winkelwagen {
+    @apply lg:w-11 lg:px-0 text-lg;
+  }
+
+  .product-winkelwagen-tekst {
+    @apply sr-only;
+  }
+
+  .woocommerce-pagination ul {
+    @apply flex justify-center gap-2 mt-8 m-0 p-0 list-none;
+
+    a,
+    span {
+      @apply flex items-center justify-center size-11 border-2 border-line rounded-full bg-white font-bold;
+    }
+
+    .current {
+      @apply bg-primary-400;
+    }
+  }
+
+  .woocommerce-info {
+    @apply p-5 bg-white border-2.5 border-line rounded-3xl font-bold;
+  }
+}

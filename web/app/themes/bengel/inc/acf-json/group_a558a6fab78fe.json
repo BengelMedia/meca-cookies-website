@@ -1,0 +1,155 @@
+{
+    "key": "group_a558a6fab78fe",
+    "title": "Product",
+    "fields": [
+        {
+            "key": "field_8c955000268aa",
+            "label": "Label",
+            "name": "label",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "Label linksboven op de productkaart, bijv. \"Voordeel\" of \"Verrassing\"",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "50",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "",
+            "maxlength": "",
+            "placeholder": "",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_b4dc91c83d259",
+            "label": "Kleur",
+            "name": "kleur",
+            "aria-label": "",
+            "type": "select",
+            "instructions": "Achtergrondkleur achter de foto",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "50",
+                "class": "",
+                "id": ""
+            },
+            "choices": {
+                "roze": "Roze",
+                "mint": "Mint",
+                "geel": "Geel",
+                "blauw": "Blauw"
+            },
+            "default_value": "roze",
+            "return_format": "value",
+            "multiple": 0,
+            "allow_null": 0,
+            "ui": 1,
+            "ajax": 0,
+            "placeholder": ""
+        },
+        {
+            "key": "field_d4e8b12eb6509",
+            "label": "Sticker",
+            "name": "sticker",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "Gele handgeschreven sticker op de productfoto, bijv. \"De tijdloze favoriet!\"",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "",
+            "maxlength": "",
+            "placeholder": "",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_80b8e044361e5",
+            "label": "Ingrediënten",
+            "name": "ingredienten",
+            "aria-label": "",
+            "type": "textarea",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "",
+            "maxlength": "",
+            "rows": 3,
+            "placeholder": "",
+            "new_lines": ""
+        },
+        {
+            "key": "field_8d6711071c3a2",
+            "label": "Allergenen",
+            "name": "allergenen",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "Bijv. gluten, melk, ei",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "",
+            "maxlength": "",
+            "placeholder": "",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_3e7b9a51c0d42",
+            "label": "Cookies in box",
+            "name": "box_aantal",
+            "aria-label": "",
+            "type": "number",
+            "instructions": "Alleen voor boxen: hoeveel cookies de klant zelf kiest. Leeg laten voor losse producten.",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "",
+            "min": 1,
+            "max": "",
+            "placeholder": "",
+            "step": 1,
+            "prepend": "",
+            "append": "cookies"
+        }
+    ],
+    "location": [
+        [
+            {
+                "param": "post_type",
+                "operator": "==",
+                "value": "product"
+            }
+        ]
+    ],
+    "menu_order": 0,
+    "position": "normal",
+    "style": "default",
+    "label_placement": "top",
+    "instruction_placement": "label",
+    "hide_on_screen": "",
+    "active": true,
+    "description": "",
+    "show_in_rest": 0,
+    "modified": 1796311313
+}

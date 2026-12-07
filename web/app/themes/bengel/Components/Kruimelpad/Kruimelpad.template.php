@@ -1,9 +1,3 @@
-<?php
-if (!function_exists('woocommerce_breadcrumb')) {
-    return;
-}
-?>
-
 <div class="Kruimelpad">
     <div class="kruimelpad-inner">
         <?php woocommerce_breadcrumb([

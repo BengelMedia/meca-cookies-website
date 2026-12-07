@@ -1,0 +1,32 @@
+.ShopCategorieen {
+  @apply text-dark;
+  @apply lg:flex lg:flex-col lg:gap-3 lg:p-5 lg:bg-white lg:border-2.5 lg:border-line lg:rounded-3xl;
+
+  .shopcategorieen-titel {
+    @apply hidden lg:block font-header text-[1.375rem] font-bold leading-tight;
+  }
+
+  .shopcategorieen-lijst {
+    @apply flex gap-2 -mx-4 sm:-mx-6 px-4 sm:px-6 py-2 overflow-x-auto;
+    @apply lg:flex-col lg:gap-3 lg:m-0 lg:p-0 lg:overflow-visible;
+    scrollbar-width: none;
+  }
+
+  .shopcategorieen-item {
+    @apply flex flex-none items-center gap-1 min-h-11 px-4 bg-light border-2 border-line rounded-full text-sm font-extrabold whitespace-nowrap;
+    @apply lg:justify-between lg:px-3.5 lg:rounded-[0.875rem] lg:text-[0.9375rem];
+
+    &:hover {
+      @apply text-dark bg-primary-200;
+    }
+
+    &.is-actief {
+      @apply bg-primary-400;
+    }
+  }
+
+  .shopcategorieen-aantal::before {
+    @apply lg:hidden;
+    content: '· ';
+  }
+}

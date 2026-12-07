@@ -1,0 +1,82 @@
+.Aanbod {
+  @apply text-dark;
+
+  .aanbod-inner {
+    @apply container grid lg:grid-cols-[minmax(0,1.3fr)_minmax(0,1fr)] gap-4 lg:gap-6 py-8 lg:py-[4.5rem];
+  }
+
+  .aanbod-uitgelicht,
+  .aanbod-boxen {
+    @apply flex rounded-[1.375rem] lg:rounded-[2.25rem] border-2.5 lg:border-3 border-line p-5 lg:p-8;
+  }
+
+  .aanbod-uitgelicht {
+    @apply flex-row items-center gap-4 lg:gap-7 bg-primary-200;
+  }
+
+  .aanbod-uitgelicht-foto {
+    @apply flex-none size-[6.25rem] lg:size-[10.625rem] rounded-full object-cover border-2.5 lg:border-3 border-line bg-white -rotate-[8deg];
+  }
+
+  .aanbod-uitgelicht-tekst {
+    @apply flex flex-col items-start gap-1.5 lg:gap-2.5 min-w-0;
+  }
+
+  .aanbod-label {
+    @apply hidden lg:inline-block px-3 py-1 rounded-full bg-dark text-light text-[0.8125rem] font-extrabold uppercase tracking-wider;
+  }
+
+  .aanbod-titel {
+    @apply font-header text-[1.625rem] lg:text-[2.5rem] font-extrabold leading-none;
+  }
+
+  .aanbod-prijs {
+    @apply text-[0.9375rem] lg:text-lg;
+
+    strong {
+      @apply font-header font-extrabold lg:text-[1.625rem];
+    }
+
+    .aanbod-prijs-tekst {
+      @apply hidden lg:inline;
+    }
+  }
+
+  .aanbod-knop {
+    @apply flex items-center gap-2 py-2 text-[0.9375rem] font-extrabold;
+
+    @apply underline underline-offset-2;
+
+    @screen lg {
+      @apply knop knop-donker no-underline;
+    }
+  }
+
+  .aanbod-boxen {
+    @apply flex-col gap-4 bg-secondary;
+
+    .aanbod-knop {
+      @apply knop knop-donker justify-center no-underline lg:self-start;
+    }
+  }
+
+  .aanbod-boxen-lijst {
+    @apply flex flex-col gap-2.5;
+  }
+
+  .aanbod-box {
+    @apply flex items-center justify-between gap-3 px-[1.125rem] py-3 rounded-[1.125rem] border-2.5 border-line bg-light transition-transform;
+
+    &:hover {
+      @apply -translate-y-0.5 text-dark;
+    }
+  }
+
+  .aanbod-box-naam {
+    @apply font-extrabold text-base lg:text-[1.1875rem];
+  }
+
+  .aanbod-box-prijs {
+    @apply font-header font-extrabold text-xl lg:text-[1.625rem] whitespace-nowrap;
+  }
+}

@@ -1,0 +1,11 @@
+.ShopTip {
+  @apply flex flex-col gap-2 p-4 lg:p-5 bg-secondary border-2 lg:border-2.5 border-line rounded-[1.375rem] lg:rounded-3xl text-dark;
+
+  .shoptip-titel {
+    @apply font-hand text-xl lg:text-[1.375rem] leading-tight;
+  }
+
+  .shoptip-tekst {
+    @apply text-[0.9375rem] leading-normal;
+  }
+}

@@ -1,0 +1,75 @@
+.BoxSamenstellen {
+  @apply basis-full w-full min-w-0 m-0 p-4 lg:p-5 bg-white border-2 lg:border-2.5 border-line rounded-[1.125rem] lg:rounded-[1.375rem];
+
+  .box-titel {
+    @apply float-left w-full mb-1 p-0 font-header text-xl lg:text-[1.375rem] font-extrabold leading-tight;
+  }
+
+  .box-status {
+    @apply clear-both flex flex-wrap items-baseline justify-between gap-x-3 text-sm lg:text-[0.9375rem] font-bold;
+  }
+
+  .box-gekozen {
+    @apply font-extrabold;
+  }
+
+  .box-hint {
+    @apply text-muted;
+  }
+
+  &.is-vol .box-hint {
+    @apply text-dark;
+  }
+
+  .box-voortgang {
+    @apply h-2.5 mt-2 mb-3.5 lg:mb-4 bg-light border-2 border-line rounded-full overflow-hidden;
+
+    span {
+      @apply block h-full bg-primary-400 transition-[width] duration-200;
+    }
+  }
+
+  &.is-vol .box-voortgang span {
+    @apply bg-secondary;
+  }
+
+  .box-smaken {
+    @apply grid gap-2 sm:grid-cols-2 lg:gap-2.5 m-0 p-0 list-none;
+  }
+
+  .box-smaak {
+    @apply flex items-center gap-3 p-2 pr-2.5 bg-light border-2 border-line rounded-2xl transition-shadow;
+
+    &.is-gekozen {
+      box-shadow: 3px 3px 0 theme('colors.dark');
+    }
+  }
+
+  .box-smaak-afbeelding {
+    @apply flex-none size-12 rounded-xl overflow-hidden bg-[var(--kleur)];
+
+    img {
+      @apply block size-full object-cover;
+    }
+  }
+
+  .box-smaak-naam {
+    @apply flex-1 min-w-0 text-sm lg:text-[0.9375rem] font-extrabold leading-tight;
+  }
+
+  .box-smaak-aantal {
+    @apply flex flex-none items-center bg-white border-2 border-line rounded-full;
+
+    input {
+      @apply w-7 p-0 bg-transparent border-0 text-center font-header text-lg font-extrabold;
+    }
+  }
+
+  .aantal-knop {
+    @apply size-9 text-sm;
+  }
+}
+
+.ProductDetail form.cart:has(.BoxSamenstellen) {
+  @apply flex-wrap;
+}

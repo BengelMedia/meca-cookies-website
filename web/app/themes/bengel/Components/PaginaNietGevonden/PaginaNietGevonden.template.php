@@ -18,7 +18,7 @@ $button = $pagina['button'] ?? null;
         <?php } ?>
 
         <?php if ($button) { ?>
-            <a href="<?= esc_url($button['url']) ?>" class="pagina-niet-gevonden-knop" <?php if ($button['target']) { ?>target="<?= esc_attr($button['target']) ?>"<?php } ?>><?= esc_html($button['title']) ?></a>
+            <?= meca_link($button, 'pagina-niet-gevonden-knop') ?>
         <?php } ?>
     </div>
 </section>

@@ -1,0 +1,35 @@
+.VolgOns {
+  @apply text-dark;
+
+  .volg-ons-inner {
+    @apply container pb-8 lg:pb-[4.5rem];
+  }
+
+  .volg-ons-blok {
+    @apply flex flex-wrap items-center justify-between gap-4 lg:gap-6 p-5 lg:p-9 rounded-[1.375rem] lg:rounded-[2.25rem] border-2.5 lg:border-3 border-line bg-mint-400;
+  }
+
+  .volg-ons-tekst {
+    @apply flex flex-col gap-1.5 min-w-0 lg:flex-[1_1_22.5rem];
+
+    p {
+      @apply hidden lg:block text-[1.0625rem];
+    }
+  }
+
+  .volg-ons-titel {
+    @apply font-header text-[1.625rem] lg:text-[2.375rem] font-extrabold leading-none;
+  }
+
+  .volg-ons-socials {
+    @apply flex gap-3;
+  }
+
+  .volg-ons-social {
+    @apply flex items-center justify-center size-12 lg:size-14 rounded-full border-2 lg:border-2.5 border-line bg-white text-xl lg:text-2xl transition-transform;
+
+    &:hover {
+      @apply -translate-y-0.5 text-dark;
+    }
+  }
+}

@@ -1,9 +1,5 @@
 <?php
 
-function meca_tel_link( string $telefoon ): string {
-	return 'tel:' . preg_replace( '/[^0-9+]/', '', $telefoon );
-}
-
 function meca_relatieve_url( string $url ): string {
 	$home = untrailingslashit( home_url() );
 
@@ -18,6 +14,18 @@ function meca_relatieve_urls( $tekst ) {
 	$home = untrailingslashit( home_url() );
 
 	return str_replace( [ '="' . $home . '/', "='" . $home . '/', '="' . $home . '"' ], [ '="/', "='/", '="/"' ], $tekst );
+}
+
+function meca_kleur_klasse( int $product_id ): string {
+	$kleur = get_field( 'kleur', $product_id );
+
+	return $kleur ? ' is-' . esc_attr( $kleur ) : '';
+}
+
+function meca_link( array $link, string $klasse ): string {
+	$doel = $link['target'] ? ' target="' . esc_attr( $link['target'] ) . '" rel="noopener"' : '';
+
+	return '<a href="' . esc_url( $link['url'] ) . '" class="' . esc_attr( $klasse ) . '"' . $doel . '>' . esc_html( $link['title'] ) . '</a>';
 }
 
 function meca_winkelmand_aantal( int $aantal ): string {

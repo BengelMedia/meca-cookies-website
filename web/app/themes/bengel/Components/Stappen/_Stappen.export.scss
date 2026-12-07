@@ -1,0 +1,51 @@
+.Stappen {
+  @apply bg-sky border-y-3 border-line text-dark scroll-mt-24;
+
+  .stappen-inner {
+    @apply container flex flex-col gap-3.5 lg:gap-9 py-8 lg:py-[4.5rem];
+  }
+
+  .stappen-header {
+    @apply flex flex-col lg:items-center gap-1.5 lg:text-center;
+  }
+
+  .stappen-eyebrow {
+    @apply hidden lg:block font-hand text-2xl text-sky-900;
+  }
+
+  .stappen-titel {
+    @apply font-header text-[2.125rem] lg:text-[3.25rem] font-extrabold leading-none;
+  }
+
+  .stappen-lijst {
+    @apply grid lg:grid-cols-3 gap-3.5 lg:gap-6;
+  }
+
+  .stappen-stap {
+    @apply flex lg:flex-col items-start gap-3.5 lg:gap-2.5 p-4 lg:p-7 rounded-[1.375rem] lg:rounded-[1.75rem] border-2 lg:border-2.5 border-line bg-white;
+
+    &:nth-child(3n + 1) .stappen-nummer {
+      @apply bg-primary-400;
+    }
+
+    &:nth-child(3n + 2) .stappen-nummer {
+      @apply bg-secondary;
+    }
+
+    &:nth-child(3n + 3) .stappen-nummer {
+      @apply bg-mint-400;
+    }
+  }
+
+  .stappen-nummer {
+    @apply flex flex-none items-center justify-center size-11 lg:size-[3.25rem] rounded-full border-2 lg:border-2.5 border-line font-header text-[1.375rem] lg:text-[1.625rem] font-extrabold;
+  }
+
+  .stappen-stap-titel {
+    @apply font-header text-xl lg:text-2xl font-bold leading-tight;
+  }
+
+  .stappen-stap-tekst {
+    @apply mt-0.5 lg:mt-2.5 text-[0.9375rem] lg:text-base leading-normal;
+  }
+}
