@@ -13,7 +13,7 @@ document.addEventListener('DOMContentLoaded', () => {
     const kanBestellen = () => !origineel.disabled && !origineel.classList.contains('disabled');
 
     const werkBij = () => {
-        knop.textContent = kanBestellen() ? origineel.textContent?.trim() ?? '' : (box ? 'Kies je cookies' : 'Maak een keuze');
+        knop.textContent = kanBestellen() ? origineel.textContent?.trim() ?? '' : ((box ? balk.dataset.box : balk.dataset.keuze) ?? '');
     };
 
     knop.addEventListener('click', () => {

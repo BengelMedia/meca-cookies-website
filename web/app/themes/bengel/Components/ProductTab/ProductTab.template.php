@@ -16,16 +16,16 @@ $tab = ComponentData::data()->get('tab');
         $allergenen = get_field('allergenen', $product->get_id()); ?>
         <p>
             <?php if ($ingredienten) { ?>
-                <strong>Ingrediënten:</strong> <?= nl2br(esc_html($ingredienten)) ?>
+                <strong><?= esc_html(meca_tekst('productpagina', 'ingredienten')) ?>:</strong> <?= nl2br(esc_html($ingredienten)) ?>
             <?php } ?>
             <?php if ($ingredienten && $allergenen) { ?><br><?php } ?>
             <?php if ($allergenen) { ?>
-                <strong>Allergenen:</strong> <?= esc_html($allergenen) ?>
+                <strong><?= esc_html(meca_tekst('productpagina', 'allergenen')) ?>:</strong> <?= esc_html($allergenen) ?>
             <?php } ?>
         </p>
     <?php } ?>
 
     <?php if ($tab === 'bezorging') { ?>
-        <?= wpautop(esc_html(get_field('productpagina', 'options')['bezorging'] ?? '')) ?>
+        <?= wpautop(esc_html(meca_tekst('productpagina', 'bezorging'))) ?>
     <?php } ?>
 </div>

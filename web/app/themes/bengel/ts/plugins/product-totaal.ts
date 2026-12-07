@@ -18,7 +18,7 @@ document.addEventListener('DOMContentLoaded', () => {
     };
 
     const desktop = window.matchMedia('(min-width: 992px)');
-    const tekst = () => (desktop.matches ? knop.dataset.tekst ?? '' : 'In mandje');
+    const tekst = () => (desktop.matches ? knop.dataset.tekst ?? '' : data.dataset.mobiel ?? '');
     knop.dataset.tekst = knop.textContent?.trim() ?? '';
     let prijs = Number(data.dataset.prijs) || 0;
 

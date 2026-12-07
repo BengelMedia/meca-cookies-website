@@ -1,7 +1,7 @@
 <?php
 $klaar = is_wc_endpoint_url('order-received');
 $huidig = is_cart() ? 0 : ($klaar ? 2 : 1);
-$stappen = ['Winkelmand', 'Gegevens', 'Klaar!'];
+$stappen = [meca_tekst('winkelmand', 'stap_winkelmand'), meca_tekst('winkelmand', 'stap_gegevens'), meca_tekst('winkelmand', 'stap_klaar')];
 ?>
 
 <section class="Bestelpagina">
@@ -19,7 +19,7 @@ $stappen = ['Winkelmand', 'Gegevens', 'Klaar!'];
             <?php if (!$klaar) { ?>
                 <a href="<?= esc_url(wc_get_page_permalink('shop')) ?>" class="bestelpagina-terug">
                     <i class="fa-solid fa-arrow-left" aria-hidden="true"></i>
-                    Verder winkelen
+                    <?= esc_html(meca_tekst('winkelmand', 'verder_winkelen')) ?>
                 </a>
             <?php } ?>
         </div>

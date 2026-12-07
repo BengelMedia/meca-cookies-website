@@ -71,9 +71,9 @@ add_filter( 'woocommerce_product_tabs', function () {
 	global $product;
 
 	$tabs = [
-		'beschrijving' => [ 'Beschrijving', 10, $product->get_description() ],
-		'ingredienten' => [ 'Ingrediënten & allergenen', 20, get_field( 'ingredienten', $product->get_id() ) || get_field( 'allergenen', $product->get_id() ) ],
-		'bezorging'    => [ 'Bezorging', 30, get_field( 'productpagina', 'options' )['bezorging'] ?? '' ],
+		'beschrijving' => [ meca_tekst( 'productpagina', 'tab_beschrijving' ), 10, $product->get_description() ],
+		'ingredienten' => [ meca_tekst( 'productpagina', 'tab_ingredienten' ), 20, get_field( 'ingredienten', $product->get_id() ) || get_field( 'allergenen', $product->get_id() ) ],
+		'bezorging'    => [ meca_tekst( 'productpagina', 'tab_bezorging' ), 30, meca_tekst( 'productpagina', 'bezorging' ) ],
 	];
 
 	$product_tabs = [];
@@ -92,24 +92,25 @@ add_filter( 'woocommerce_product_tabs', function () {
 
 add_action( 'woocommerce_before_quantity_input_field', function () {
 	if ( is_product() || is_cart() ) {
-		echo '<button type="button" class="aantal-knop aantal-min" aria-label="Minder"><i class="fa-solid fa-minus" aria-hidden="true"></i></button>';
+		echo '<button type="button" class="aantal-knop aantal-min" aria-label="' . esc_attr( meca_tekst( 'productpagina', 'minder' ) ) . '"><i class="fa-solid fa-minus" aria-hidden="true"></i></button>';
 	}
 } );
 
 add_action( 'woocommerce_after_quantity_input_field', function () {
 	if ( is_product() || is_cart() ) {
-		echo '<button type="button" class="aantal-knop aantal-plus" aria-label="Meer"><i class="fa-solid fa-plus" aria-hidden="true"></i></button>';
+		echo '<button type="button" class="aantal-knop aantal-plus" aria-label="' . esc_attr( meca_tekst( 'productpagina', 'meer' ) ) . '"><i class="fa-solid fa-plus" aria-hidden="true"></i></button>';
 	}
 } );
 
-add_filter( 'woocommerce_product_single_add_to_cart_text', fn() => 'In winkelmand' );
+add_filter( 'woocommerce_product_single_add_to_cart_text', fn() => meca_tekst( 'productpagina', 'knop' ) );
 
 add_action( 'woocommerce_before_add_to_cart_button', function () {
 	global $product;
 	$prijs = $product instanceof WC_Product_Variable ? $product->get_variation_price( 'min', true ) : wc_get_price_to_display( $product );
 	printf(
-		'<span class="product-detail-prijs-data" data-prijs="%s" data-valuta="%s" data-decimalen="%d" data-scheiding="%s" data-duizendtal="%s" data-formaat="%s" hidden></span>',
+		'<span class="product-detail-prijs-data" data-prijs="%s" data-mobiel="%s" data-valuta="%s" data-decimalen="%d" data-scheiding="%s" data-duizendtal="%s" data-formaat="%s" hidden></span>',
 		esc_attr( $prijs ),
+		esc_attr( meca_tekst( 'productpagina', 'knop_mobiel' ) ),
 		esc_attr( html_entity_decode( get_woocommerce_currency_symbol() ) ),
 		wc_get_price_decimals(),
 		esc_attr( wc_get_price_decimal_separator() ),
@@ -119,7 +120,7 @@ add_action( 'woocommerce_before_add_to_cart_button', function () {
 } );
 
 add_filter( 'wc_add_to_cart_message_html', function (): string {
-	return 'Toegevoegd! <a href="' . esc_url( wc_get_cart_url() ) . '">Bekijk je winkelmand</a>';
+	return esc_html( meca_tekst( 'productpagina', 'toegevoegd' ) ) . ' <a href="' . esc_url( wc_get_cart_url() ) . '">' . esc_html( meca_tekst( 'productpagina', 'toegevoegd_link' ) ) . '</a>';
 } );
 
 add_filter( 'woocommerce_dropdown_variation_attribute_options_html', function ( string $html, array $args ): string {
@@ -157,12 +158,12 @@ add_filter( 'woocommerce_dropdown_variation_attribute_options_html', function ( 
 	}
 
 	$titel_id = 'variatie-titel-' . sanitize_title( $attribuut );
-	$uitvoer  = '<p class="variatie-titel" id="' . esc_attr( $titel_id ) . '">Kies je ' . esc_html( strtolower( wc_attribute_label( $attribuut, $product ) ) ) . '</p>';
+	$uitvoer  = '<p class="variatie-titel" id="' . esc_attr( $titel_id ) . '">' . esc_html( meca_tekst( 'productpagina', 'variatie_titel' ) ) . ' ' . esc_html( strtolower( wc_attribute_label( $attribuut, $product ) ) ) . '</p>';
 	$uitvoer .= '<div class="variatie-knoppen" role="radiogroup" aria-labelledby="' . esc_attr( $titel_id ) . '">';
 	foreach ( $knoppen as $waarde => [ $naam, $aantal ] ) {
 		$actief = $waarde === $gekozen;
 		$prijs  = $prijzen[ $waarde ] ?? null;
-		$notitie = $aantal > 1 && $prijs ? wc_price( $prijs / $aantal ) . ' per stuk' : 'Los';
+		$notitie = $aantal > 1 && $prijs ? wc_price( $prijs / $aantal ) . ' ' . esc_html( meca_tekst( 'productpagina', 'per_stuk' ) ) : esc_html( meca_tekst( 'productpagina', 'los' ) );
 
 		$uitvoer .= '<button type="button" class="variatie-knop' . ( $actief ? ' is-actief' : '' ) . '" role="radio" aria-checked="' . ( $actief ? 'true' : 'false' ) . '" data-waarde="' . esc_attr( $waarde ) . '">';
 		$uitvoer .= '<span class="variatie-knop-naam">' . esc_html( $naam ) . '</span>';

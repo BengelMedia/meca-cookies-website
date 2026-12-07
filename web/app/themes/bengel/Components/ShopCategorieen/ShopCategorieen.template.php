@@ -11,11 +11,11 @@ $totaal = (int) wp_count_posts('product')->publish;
 ?>
 
 <nav class="ShopCategorieen" aria-label="Productcategorieën">
-    <h2 class="shopcategorieen-titel">Categorie</h2>
+    <h2 class="shopcategorieen-titel"><?= esc_html(meca_tekst('shop', 'categorie_titel')) ?></h2>
 
     <div class="shopcategorieen-lijst">
         <a href="<?= esc_url(wc_get_page_permalink('shop')) ?>" class="shopcategorieen-item<?= $huidige ? '' : ' is-actief' ?>" <?= $huidige ? '' : 'aria-current="page"' ?>>
-            <span>Alles</span>
+            <span><?= esc_html(meca_tekst('shop', 'alles')) ?></span>
             <span class="shopcategorieen-aantal"><?= $totaal ?></span>
         </a>
 

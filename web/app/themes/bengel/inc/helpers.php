@@ -16,6 +16,13 @@ function meca_relatieve_urls( $tekst ) {
 	return str_replace( [ '="' . $home . '/', "='" . $home . '/', '="' . $home . '"' ], [ '="/', "='/", '="/"' ], $tekst );
 }
 
+function meca_tekst( string $groep, string $veld, array $waarden = [] ): string {
+	static $groepen = [];
+	$groepen[ $groep ] ??= get_field( $groep, 'options' ) ?: [];
+
+	return strtr( (string) ( $groepen[ $groep ][ $veld ] ?? '' ), $waarden );
+}
+
 function meca_kleur_klasse( int $product_id ): string {
 	$kleur = get_field( 'kleur', $product_id );
 

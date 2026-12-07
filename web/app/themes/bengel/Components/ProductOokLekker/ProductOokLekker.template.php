@@ -9,7 +9,7 @@ if (!$producten) {
 ?>
 
 <section class="ProductOokLekker">
-    <h2 class="productooklekker-titel">Ook lekker</h2>
+    <h2 class="productooklekker-titel"><?= esc_html(meca_tekst('productpagina', 'ook_lekker')) ?></h2>
 
     <div class="productooklekker-lijst">
         <?php foreach ($producten as $item) {

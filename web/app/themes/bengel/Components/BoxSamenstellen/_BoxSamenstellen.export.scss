@@ -9,10 +9,6 @@
     @apply clear-both flex flex-wrap items-baseline justify-between gap-x-3 text-sm lg:text-[0.9375rem] font-bold;
   }
 
-  .box-gekozen {
-    @apply font-extrabold;
-  }
-
   .box-hint {
     @apply text-muted;
   }

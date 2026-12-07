@@ -73,7 +73,7 @@ $naam_delen = explode(' ', $naam, 2);
             <span class="footer-copyright">© <?= date('Y') ?> <?= esc_html($footer_copyright) ?></span>
 
             <?php if ($privacy_url) { ?>
-                <a href="<?= esc_url($privacy_url) ?>" class="footer-privacy">Privacy</a>
+                <a href="<?= esc_url($privacy_url) ?>" class="footer-privacy"><?= esc_html(get_the_title((int) get_option('wp_page_for_privacy_policy'))) ?></a>
             <?php } ?>
 
             <?php if ($footer_slogan) { ?>

@@ -2,7 +2,8 @@ document.addEventListener('DOMContentLoaded', () => {
     document.querySelectorAll<HTMLElement>('.BoxSamenstellen').forEach((box) => {
         const aantal = Number(box.dataset.aantal) || 0;
         const velden = Array.from(box.querySelectorAll<HTMLInputElement>('.box-smaak input'));
-        const teller = box.querySelector<HTMLElement>('.box-gekozen');
+        const teller = box.querySelector<HTMLElement>('.box-teller');
+        const {teller: tellerTekst = '', over: overTekst = '', vol: volTekst = ''} = box.dataset;
         const hint = box.querySelector<HTMLElement>('.box-hint');
         const balk = box.querySelector<HTMLElement>('.box-voortgang span');
         const knop = box.closest('form')?.querySelector<HTMLButtonElement>('.single_add_to_cart_button');
@@ -16,9 +17,9 @@ document.addEventListener('DOMContentLoaded', () => {
             const vol = over === 0;
 
             box.classList.toggle('is-vol', vol);
-            if (teller) teller.textContent = String(gekozen);
+            if (teller) teller.textContent = tellerTekst.replace('{gekozen}', String(gekozen));
             if (balk) balk.style.width = `${Math.min(100, (gekozen / aantal) * 100)}%`;
-            if (hint) hint.textContent = vol ? 'Je box is vol!' : `Nog ${over} te kiezen`;
+            if (hint) hint.textContent = vol ? volTekst : overTekst.replace('{over}', String(over));
 
             velden.forEach((veld) => {
                 const smaak = veld.closest('.box-smaak');

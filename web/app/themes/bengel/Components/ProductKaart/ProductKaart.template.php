@@ -39,16 +39,16 @@ if ($product instanceof WC_Product_Variable) {
         <?php if ($product->is_in_stock()) {
             $box = meca_box_aantal($product);
             $ajax = $bestel->is_purchasable() && $bestel->is_in_stock() && ($bestel->supports('ajax_add_to_cart') || $bestel instanceof WC_Product_Variation) && !$box;
-            $tekst = $ajax ? 'In mandje' : ($box ? 'Stel samen' : 'Bekijk');
+            $tekst = $ajax ? meca_tekst('shop', 'kaart_knop') : ($box ? meca_tekst('box', 'kaart_knop') : meca_tekst('shop', 'kaart_bekijk'));
         ?>
             <a href="<?= esc_url($ajax ? add_query_arg('add-to-cart', $bestel->get_id(), $product->get_permalink()) : $product->get_permalink()) ?>"
                class="product-winkelwagen<?= $ajax ? ' add_to_cart_button ajax_add_to_cart' : '' ?>"
                data-product_id="<?= esc_attr($bestel->get_id()) ?>"
                data-quantity="1"
                rel="nofollow"
-               aria-label="<?= esc_attr(sprintf($ajax ? '%s in winkelmand' : 'Bekijk %s', $product->get_name())) ?>">
+               aria-label="<?= esc_attr($tekst . ': ' . $product->get_name()) ?>">
                 <i class="fa-solid fa-plus"></i>
-                <span class="product-winkelwagen-tekst"><?= $tekst ?></span>
+                <span class="product-winkelwagen-tekst"><?= esc_html($tekst) ?></span>
             </a>
         <?php } ?>
     </div>

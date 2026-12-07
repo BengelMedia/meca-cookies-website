@@ -22,7 +22,7 @@ add_filter( 'woocommerce_cart_item_class', function ( string $klasse, array $ite
 }, 10, 2 );
 
 add_filter( 'woocommerce_cart_item_remove_link', function ( string $link ): string {
-	return preg_replace( '/>\s*&times;\s*</', '><i class="fa-solid fa-xmark" aria-hidden="true"></i><span>Verwijder</span><', $link );
+	return preg_replace( '/>\s*&times;\s*</', '><i class="fa-solid fa-xmark" aria-hidden="true"></i><span>' . esc_html( meca_tekst( 'winkelmand', 'verwijder' ) ) . '</span><', $link );
 } );
 
 add_filter( 'woocommerce_cart_ready_to_calc_shipping', fn( $klaar ) => is_cart() ? false : $klaar );

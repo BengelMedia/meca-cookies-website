@@ -16,7 +16,7 @@ function meca_box_smaken(): array {
 	}
 
 	$smaken = wc_get_products( [
-		'category' => [ 'losse-cookies' ],
+		'category' => [ get_field( 'box', 'options' )['categorie']->slug ?? '' ],
 		'status'   => 'publish',
 		'limit'    => - 1,
 		'orderby'  => 'menu_order',
@@ -77,7 +77,7 @@ add_filter( 'woocommerce_add_to_cart_validation', function ( bool $geldig, int $
 
 	$gekozen = array_sum( meca_box_keuze_uit_verzoek() );
 	if ( $gekozen !== $aantal ) {
-		wc_add_notice( sprintf( 'Kies precies %d cookies voor je box. Je hebt er nu %d gekozen.', $aantal, $gekozen ), 'error' );
+		wc_add_notice( meca_tekst( 'box', 'fout', [ '{aantal}' => $aantal, '{gekozen}' => $gekozen ] ), 'error' );
 
 		return false;
 	}
@@ -97,7 +97,7 @@ add_filter( 'woocommerce_get_item_data', function ( array $gegevens, array $item
 	if ( ! empty( $item['box_smaken'] ) ) {
 		$regels     = meca_box_keuze_regels( $item['box_smaken'] );
 		$gegevens[] = [
-			'key'     => 'Smaken',
+			'key'     => meca_tekst( 'box', 'smaken' ),
 			'value'   => implode( ', ', $regels ),
 			'display' => esc_html( implode( "\n", $regels ) ),
 		];
@@ -108,7 +108,7 @@ add_filter( 'woocommerce_get_item_data', function ( array $gegevens, array $item
 
 add_action( 'woocommerce_checkout_create_order_line_item', function ( WC_Order_Item_Product $regel, string $sleutel, array $item ) {
 	if ( ! empty( $item['box_smaken'] ) ) {
-		$regel->add_meta_data( 'Smaken', implode( ', ', meca_box_keuze_regels( $item['box_smaken'] ) ) );
+		$regel->add_meta_data( meca_tekst( 'box', 'smaken' ), implode( ', ', meca_box_keuze_regels( $item['box_smaken'] ) ) );
 		$regel->add_meta_data( '_box_smaken', $item['box_smaken'] );
 	}
 }, 10, 3 );

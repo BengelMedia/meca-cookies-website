@@ -18,7 +18,7 @@ add_action( 'woocommerce_checkout_before_customer_details', function () {
 add_action( 'woocommerce_checkout_after_customer_details', function () {
 	$betaalmethodes = WC()->payment_gateways()->get_available_payment_gateways();
 	if ( $betaalmethodes ) {
-		echo '<fieldset class="afrekenen-betalen"><legend>Betalen</legend>';
+		echo '<fieldset class="afrekenen-betalen"><legend>' . esc_html( meca_tekst( 'afrekenen', 'betalen_titel' ) ) . '</legend>';
 		foreach ( $betaalmethodes as $betaalmethode ) {
 			echo '<p class="afrekenen-betalen-methode"><i class="fa-solid fa-circle-check" aria-hidden="true"></i>' . esc_html( $betaalmethode->get_title() ) . '</p>';
 			if ( $betaalmethode->get_description() ) {
@@ -39,10 +39,10 @@ add_action( 'woocommerce_checkout_after_order_review', function () {
 } );
 
 add_action( 'woocommerce_review_order_after_submit', function () {
-	echo '<a href="' . esc_url( wc_get_cart_url() ) . '" class="afrekenen-terug"><i class="fa-solid fa-arrow-left" aria-hidden="true"></i>Terug naar winkelmand</a>';
+	echo '<a href="' . esc_url( wc_get_cart_url() ) . '" class="afrekenen-terug"><i class="fa-solid fa-arrow-left" aria-hidden="true"></i>' . esc_html( meca_tekst( 'afrekenen', 'terug' ) ) . '</a>';
 } );
 
-add_filter( 'woocommerce_order_button_text', fn() => 'Bestelling plaatsen' );
+add_filter( 'woocommerce_order_button_text', fn() => meca_tekst( 'afrekenen', 'knop' ) );
 
 add_filter( 'woocommerce_checkout_cart_item_quantity', '__return_empty_string' );
 
@@ -50,7 +50,7 @@ add_filter( 'woocommerce_cart_item_name', function ( string $naam, array $item )
 	return is_checkout() ? '<span class="afrekenen-aantal">' . $item['quantity'] . '×</span> ' . $naam : $naam;
 }, 10, 2 );
 
-add_filter( 'woocommerce_shipping_package_name', fn() => 'Bezorging' );
+add_filter( 'woocommerce_shipping_package_name', fn() => meca_tekst( 'afrekenen', 'bezorging_titel' ) );
 
 add_filter( 'woocommerce_cart_shipping_method_full_label', function ( string $label ): string {
 	if ( ! is_checkout() ) {
@@ -61,31 +61,30 @@ add_filter( 'woocommerce_cart_shipping_method_full_label', function ( string $la
 	return $bezorging ? esc_html( $bezorging ) : $label;
 } );
 
-add_filter( 'woocommerce_shipping_may_be_available_html', fn() => '<span class="afrekenen-bezorging-melding">Vul je postcode in om te zien of we bij je bezorgen.</span>' );
+add_filter( 'woocommerce_shipping_may_be_available_html', fn() => '<span class="afrekenen-bezorging-melding">' . esc_html( meca_tekst( 'afrekenen', 'postcode_melding' ) ) . '</span>' );
 
 add_filter( 'woocommerce_no_shipping_available_html', function (): string {
-	return '<span class="afrekenen-bezorging-melding is-fout">' . esc_html( get_field( 'afrekenen', 'options' )['buiten_ede'] ?? '' ) . '</span>';
+	return '<span class="afrekenen-bezorging-melding is-fout">' . esc_html( meca_tekst( 'afrekenen', 'buiten_ede' ) ) . '</span>';
 } );
 
 add_filter( 'woocommerce_enable_order_notes_field', '__return_true' );
 
 function meca_veld_indeling( array $velden, string $voorvoegsel = '' ): array {
 	$indeling = [
-		'first_name' => [ 'Voornaam', 10, 'veld-half' ],
-		'last_name'  => [ 'Achternaam', 20, 'veld-half' ],
-		'address_1'  => [ 'Straat en huisnummer', 50, 'veld-lg-half' ],
-		'postcode'   => [ 'Postcode', 65, 'veld-half' ],
-		'city'       => [ 'Plaats', 70, 'veld-half' ],
-		'phone'      => [ 'Telefoonnummer', 80, 'veld-lg-half' ],
-		'email'      => [ 'E-mailadres', 90, 'veld-breed' ],
-		'country'    => [ 'Land', 100, 'veld-verborgen' ],
+		'first_name' => [ 10, 'veld-half' ],
+		'last_name'  => [ 20, 'veld-half' ],
+		'address_1'  => [ 50, 'veld-lg-half' ],
+		'postcode'   => [ 65, 'veld-half' ],
+		'city'       => [ 70, 'veld-half' ],
+		'phone'      => [ 80, 'veld-lg-half' ],
+		'email'      => [ 90, 'veld-breed' ],
+		'country'    => [ 100, 'veld-verborgen' ],
 	];
 
 	unset( $velden[ $voorvoegsel . 'company' ], $velden[ $voorvoegsel . 'address_2' ], $velden[ $voorvoegsel . 'state' ] );
 
-	foreach ( $indeling as $veld => [ $label, $volgorde, $breedte ] ) {
+	foreach ( $indeling as $veld => [ $volgorde, $breedte ] ) {
 		if ( isset( $velden[ $voorvoegsel . $veld ] ) ) {
-			$velden[ $voorvoegsel . $veld ]['label']       = $label;
 			$velden[ $voorvoegsel . $veld ]['priority']    = $volgorde;
 			$velden[ $voorvoegsel . $veld ]['placeholder'] = '';
 			$velden[ $voorvoegsel . $veld ]['class']       = [ $breedte ];
@@ -97,7 +96,7 @@ function meca_veld_indeling( array $velden, string $voorvoegsel = '' ): array {
 	}
 
 	if ( isset( $velden[ $voorvoegsel . 'city' ] ) ) {
-		$velden[ $voorvoegsel . 'city' ]['default'] = 'Ede';
+		$velden[ $voorvoegsel . 'city' ]['default'] = get_option( 'woocommerce_store_city' );
 	}
 
 	return $velden;
@@ -108,14 +107,14 @@ add_filter( 'woocommerce_billing_fields', fn( array $velden ) => meca_veld_indel
 
 add_filter( 'woocommerce_checkout_fields', function ( array $velden ): array {
 	if ( isset( $velden['order']['order_comments'] ) ) {
-		$velden['order']['order_comments']['label']       = 'Opmerking';
-		$velden['order']['order_comments']['placeholder'] = 'Bijv. een cadeautje? Laat het ons weten!';
+		$velden['order']['order_comments']['label']       = meca_tekst( 'afrekenen', 'opmerking_label' );
+		$velden['order']['order_comments']['placeholder'] = meca_tekst( 'afrekenen', 'opmerking_placeholder' );
 	}
 
 	return $velden;
 }, 20 );
 
-add_filter( 'woocommerce_endpoint_order-received_title', fn() => 'Bedankt voor je bestelling!' );
+add_filter( 'woocommerce_endpoint_order-received_title', fn() => meca_tekst( 'afrekenen', 'bedankt_titel' ) );
 
 add_action( 'woocommerce_before_thankyou', function ( int $bestelling ) {
 	$order = wc_get_order( $bestelling );
@@ -127,7 +126,7 @@ add_action( 'woocommerce_before_thankyou', function ( int $bestelling ) {
 add_filter( 'gettext_woocommerce', function ( string $vertaling, string $tekst ): string {
 	$eigen = match ( $tekst ) {
 		'%s is a required field.' => '%s is verplicht.',
-		'No shipping method has been selected. Please double check your address, or contact us if you need any help.' => get_field( 'afrekenen', 'options' )['buiten_ede'] ?? null,
+		'No shipping method has been selected. Please double check your address, or contact us if you need any help.' => meca_tekst( 'afrekenen', 'buiten_ede' ) ?: null,
 		'Please enter a valid email address.' => 'Vul een geldig e-mailadres in.',
 		'Please enter a valid phone number.' => 'Vul een geldig telefoonnummer in.',
 		'There was an error processing your order. Please check for any charges in your payment method and review your <a href="%s">order history</a> before placing the order again.' => 'Er ging iets mis bij het plaatsen van je bestelling. Probeer het nog eens.',
