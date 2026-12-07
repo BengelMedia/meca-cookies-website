@@ -1,6 +1,6 @@
 <?php
 
-if (defined('ABSPATH')) {
+if (!defined('ABSPATH')) {
     exit;
 }
 include_once "inc/inc.php";
