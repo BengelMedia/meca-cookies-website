@@ -7,7 +7,7 @@ $stappen = [meca_tekst('winkelmand', 'stap_winkelmand'), meca_tekst('winkelmand'
 <section class="Bestelpagina">
     <div class="bestelpagina-inner">
         <div class="bestelpagina-balk">
-            <ol class="bestelpagina-stappen" aria-label="Bestelstappen">
+            <ol class="bestelpagina-stappen" aria-label="<?= esc_attr(meca_tekst('schermlezer', 'bestelstappen')) ?>">
                 <?php foreach ($stappen as $index => $stap) { ?>
                     <li class="bestelpagina-stap<?= $index === $huidig ? ' is-actief' : ($index < $huidig ? ' is-klaar' : '') ?>" <?php if ($index === $huidig) { ?>aria-current="step"<?php } ?>>
                         <span class="bestelpagina-stap-nummer" aria-hidden="true"><?= $index + 1 ?></span>

@@ -10,7 +10,7 @@ $huidige = is_product_category() ? get_queried_object_id() : 0;
 $totaal = (int) wp_count_posts('product')->publish;
 ?>
 
-<nav class="ShopCategorieen" aria-label="Productcategorieën">
+<nav class="ShopCategorieen" aria-label="<?= esc_attr(meca_tekst('schermlezer', 'categorieen')) ?>">
     <h2 class="shopcategorieen-titel"><?= esc_html(meca_tekst('shop', 'categorie_titel')) ?></h2>
 
     <div class="shopcategorieen-lijst">

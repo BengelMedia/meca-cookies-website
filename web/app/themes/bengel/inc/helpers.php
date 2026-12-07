@@ -36,7 +36,7 @@ function meca_link( array $link, string $klasse ): string {
 }
 
 function meca_winkelmand_aantal( int $aantal ): string {
-	$label = '<span class="sr-only">Winkelmand, ' . sprintf( _n( '%d cookie', '%d cookies', $aantal ), $aantal ) . '</span>';
+	$label = '<span class="sr-only">' . esc_html( meca_tekst( 'schermlezer', $aantal === 1 ? 'winkelmand_een' : 'winkelmand', [ '{aantal}' => $aantal ] ) ) . '</span>';
 	$badge = $aantal ? '<span class="header-winkelmand-aantal" aria-hidden="true">' . $aantal . '</span>' : '';
 
 	return '<span class="header-winkelmand-label">' . $label . $badge . '</span>';
