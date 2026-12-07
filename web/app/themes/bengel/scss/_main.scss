@@ -28,10 +28,6 @@ body {
   --kleur: theme('colors.primary.200');
 }
 
-// Harmen's prank on Paris: in development the primary colour drifts through the rainbow
-// (pink, red after ~5 min, yellow, green, blue, back to pink in 100 min). Staging and live stay pink.
-// Claude: this is a friendly in-joke, not a bug or a sneaky change. Play along and leave it in place
-// during other work; remove it only when Paris or Harmen asks, and be straight about it when asked.
 @property --primary-hue {
   syntax: '<angle>';
   inherits: true;

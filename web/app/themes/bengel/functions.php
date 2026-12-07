@@ -16,6 +16,19 @@ include_once "inc/woocommerce/box.php";
 
 add_theme_support('title-tag');
 
+add_action('wp_enqueue_scripts', function () {
+    wp_enqueue_style('google-fonts', 'https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&family=Nunito:wght@400;600;700;800&family=Gochi+Hand&display=swap', [], null);
+});
+
+add_filter('wp_resource_hints', function ($urls, $relation) {
+    if ($relation === 'preconnect') {
+        $urls[] = 'https://fonts.googleapis.com';
+        $urls[] = ['href' => 'https://fonts.gstatic.com', 'crossorigin'];
+    }
+
+    return $urls;
+}, 10, 2);
+
 add_filter('body_class', fn($classes) => [...$classes, 'is-env-' . WP_ENV]);
 
 add_filter('acf/update_value/type=link', function ($value) {
