@@ -28,6 +28,6 @@ $stappen = [meca_tekst('winkelmand', 'stap_winkelmand'), meca_tekst('winkelmand'
             <h1 class="bestelpagina-titel"><?php the_title(); ?></h1>
         <?php } ?>
 
-        <?php echo apply_filters('the_content', get_the_content()); ?>
+        <?php the_content(); ?>
     </div>
 </section>
