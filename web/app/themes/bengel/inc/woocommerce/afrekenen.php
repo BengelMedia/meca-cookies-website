@@ -57,15 +57,6 @@ add_filter( 'woocommerce_cart_item_name', function ( string $naam, array $item )
 
 add_filter( 'woocommerce_shipping_package_name', fn() => meca_tekst( 'afrekenen', 'bezorging_titel' ) );
 
-add_filter( 'woocommerce_cart_shipping_method_full_label', function ( string $label ): string {
-	if ( ! is_checkout() ) {
-		return $label;
-	}
-	$bezorging = get_field( 'afrekenen', 'options' )['bezorging'] ?? '';
-
-	return $bezorging ? esc_html( $bezorging ) : $label;
-} );
-
 add_filter( 'woocommerce_shipping_may_be_available_html', fn() => '<span class="afrekenen-bezorging-melding">' . esc_html( meca_tekst( 'afrekenen', 'postcode_melding' ) ) . '</span>' );
 
 add_filter( 'woocommerce_no_shipping_available_html', function (): string {
@@ -128,15 +119,13 @@ add_action( 'woocommerce_before_thankyou', function ( int $bestelling ) {
 
 add_filter( 'gettext_woocommerce', function ( string $vertaling, string $tekst ): string {
 	$veld = match ( $tekst ) {
-		'%s is a required field.' => 'verplicht',
 		'No shipping method has been selected. Please double check your address, or contact us if you need any help.' => 'buiten_ede',
-		'Please enter a valid email address.' => 'ongeldig_email',
 		'Please enter a valid phone number.' => 'ongeldig_telefoon',
 		'There was an error processing your order. Please check for any charges in your payment method and review your <a href="%s">order history</a> before placing the order again.' => 'fout_bestellen',
 		default => null,
 	};
 
-	return $veld && is_checkout() ? ( meca_tekst( 'afrekenen', $veld, [ '{veld}' => '%s' ] ) ?: $vertaling ) : $vertaling;
+	return $veld && is_checkout() ? ( meca_tekst( 'afrekenen', $veld ) ?: $vertaling ) : $vertaling;
 }, 10, 2 );
 
 add_filter( 'gettext_with_context_woocommerce', function ( string $vertaling, string $tekst, string $context ): string {

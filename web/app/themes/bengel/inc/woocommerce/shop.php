@@ -34,7 +34,7 @@ add_action( 'woocommerce_before_shop_loop', function () {
 }, 5 );
 
 add_action( 'woocommerce_before_shop_loop', function () {
-	echo '<div class="shop-sorteer"><span>' . esc_html( meca_tekst( 'shop', 'sorteer' ) ) . '</span>';
+	echo '<div class="shop-sorteer"><span>' . esc_html__( 'Sort by', 'woocommerce' ) . '</span>';
 }, 29 );
 
 add_action( 'woocommerce_before_shop_loop', function () {

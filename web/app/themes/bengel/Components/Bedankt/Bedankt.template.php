@@ -28,15 +28,15 @@ if (!$bestelling instanceof WC_Order) {
 
     <dl class="bedankt-gegevens">
         <div>
-            <dt><?= esc_html($afrekenen['bestelnummer'] ?? '') ?></dt>
+            <dt><?= esc_html__('Order number', 'woocommerce') ?></dt>
             <dd><?= esc_html($bestelling->get_order_number()) ?></dd>
         </div>
         <div>
-            <dt><?= esc_html($afrekenen['totaal'] ?? '') ?></dt>
+            <dt><?= esc_html__('Total', 'woocommerce') ?></dt>
             <dd><?= wc_price($bestelling->get_total(), ['currency' => $bestelling->get_currency()]) ?></dd>
         </div>
         <div>
-            <dt><?= esc_html($afrekenen['betaalwijze'] ?? '') ?></dt>
+            <dt><?= esc_html__('Payment method', 'woocommerce') ?></dt>
             <dd><?= esc_html($bestelling->get_payment_method_title()) ?></dd>
         </div>
     </dl>

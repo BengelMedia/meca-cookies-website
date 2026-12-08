@@ -61,7 +61,8 @@
                 "id": ""
             },
             "placement": "top",
-            "endpoint": 0
+            "endpoint": 0,
+            "selected": 0
         },
         {
             "key": "field_c63fa2a590a34",
@@ -480,18 +481,18 @@
                     "placeholder": "Geen icoon",
                     "parent_repeater": "field_899f54846c254",
                     "choices": {
-                        "<i class=\"fa-solid fa-arrow-right\"></i>": "Pijl naar rechts",
-                        "<i class=\"fa-solid fa-cookie-bite\"></i>": "Cookie",
-                        "<i class=\"fa-solid fa-truck\"></i>": "Bezorgwagen",
-                        "<i class=\"fa-solid fa-leaf\"></i>": "Blad (ingrediënten)",
-                        "<i class=\"fa-solid fa-heart\"></i>": "Hart",
-                        "<i class=\"fa-solid fa-star\"></i>": "Ster",
-                        "<i class=\"fa-solid fa-clock\"></i>": "Klok",
-                        "<i class=\"fa-solid fa-gift\"></i>": "Cadeau",
-                        "<i class=\"fa-solid fa-envelope\"></i>": "E-mail",
-                        "<i class=\"fa-solid fa-phone\"></i>": "Telefoon",
-                        "<i class=\"fa-solid fa-location-dot\"></i>": "Locatie / adres",
-                        "<i class=\"fa-solid fa-check\"></i>": "Vinkje"
+                        "<i class=\"fa-solid fa-arrow-right\"><\/i>": "Pijl naar rechts",
+                        "<i class=\"fa-solid fa-cookie-bite\"><\/i>": "Cookie",
+                        "<i class=\"fa-solid fa-truck\"><\/i>": "Bezorgwagen",
+                        "<i class=\"fa-solid fa-leaf\"><\/i>": "Blad (ingrediënten)",
+                        "<i class=\"fa-solid fa-heart\"><\/i>": "Hart",
+                        "<i class=\"fa-solid fa-star\"><\/i>": "Ster",
+                        "<i class=\"fa-solid fa-clock\"><\/i>": "Klok",
+                        "<i class=\"fa-solid fa-gift\"><\/i>": "Cadeau",
+                        "<i class=\"fa-solid fa-envelope\"><\/i>": "E-mail",
+                        "<i class=\"fa-solid fa-phone\"><\/i>": "Telefoon",
+                        "<i class=\"fa-solid fa-location-dot\"><\/i>": "Locatie \/ adres",
+                        "<i class=\"fa-solid fa-check\"><\/i>": "Vinkje"
                     },
                     "allow_null": 1,
                     "multiple": 0,
@@ -689,66 +690,6 @@
                     "rows": 3,
                     "placeholder": "",
                     "new_lines": ""
-                },
-                {
-                    "key": "field_bdaf4dd8366bc",
-                    "label": "Categorieën: titel",
-                    "name": "categorie_titel",
-                    "aria-label": "",
-                    "type": "text",
-                    "instructions": "",
-                    "required": 0,
-                    "conditional_logic": 0,
-                    "wrapper": {
-                        "width": "50",
-                        "class": "",
-                        "id": ""
-                    },
-                    "default_value": "",
-                    "placeholder": "",
-                    "maxlength": "",
-                    "prepend": "",
-                    "append": ""
-                },
-                {
-                    "key": "field_e4ad2320172bd",
-                    "label": "Categorieën: alles",
-                    "name": "alles",
-                    "aria-label": "",
-                    "type": "text",
-                    "instructions": "",
-                    "required": 0,
-                    "conditional_logic": 0,
-                    "wrapper": {
-                        "width": "50",
-                        "class": "",
-                        "id": ""
-                    },
-                    "default_value": "",
-                    "placeholder": "",
-                    "maxlength": "",
-                    "prepend": "",
-                    "append": ""
-                },
-                {
-                    "key": "field_47a24ecd8c1c6",
-                    "label": "Sorteren: label",
-                    "name": "sorteer",
-                    "aria-label": "",
-                    "type": "text",
-                    "instructions": "",
-                    "required": 0,
-                    "conditional_logic": 0,
-                    "wrapper": {
-                        "width": "50",
-                        "class": "",
-                        "id": ""
-                    },
-                    "default_value": "",
-                    "placeholder": "",
-                    "maxlength": "",
-                    "prepend": "",
-                    "append": ""
                 },
                 {
                     "key": "field_e3882dcbff284",
@@ -1191,26 +1132,6 @@
                     "append": ""
                 },
                 {
-                    "key": "field_b7b2498dcbd4f",
-                    "label": "Tab beschrijving",
-                    "name": "tab_beschrijving",
-                    "aria-label": "",
-                    "type": "text",
-                    "instructions": "",
-                    "required": 0,
-                    "conditional_logic": 0,
-                    "wrapper": {
-                        "width": "50",
-                        "class": "",
-                        "id": ""
-                    },
-                    "default_value": "",
-                    "placeholder": "",
-                    "maxlength": "",
-                    "prepend": "",
-                    "append": ""
-                },
-                {
                     "key": "field_6b79850410e32",
                     "label": "Tab ingrediënten",
                     "name": "tab_ingredienten",
@@ -1327,7 +1248,8 @@
                 "id": ""
             },
             "placement": "top",
-            "endpoint": 0
+            "endpoint": 0,
+            "selected": 0
         },
         {
             "key": "field_6ba89baf43c12",
@@ -1345,46 +1267,6 @@
             },
             "layout": "block",
             "sub_fields": [
-                {
-                    "key": "field_7cee78f468eb7",
-                    "label": "Bezorging label",
-                    "name": "bezorging_label",
-                    "aria-label": "",
-                    "type": "text",
-                    "instructions": "Regel in het overzicht, bijv. \"Bezorging in Ede\"",
-                    "required": 0,
-                    "conditional_logic": 0,
-                    "wrapper": {
-                        "width": "",
-                        "class": "",
-                        "id": ""
-                    },
-                    "default_value": "",
-                    "maxlength": "",
-                    "placeholder": "",
-                    "prepend": "",
-                    "append": ""
-                },
-                {
-                    "key": "field_7eaf4cb68055b",
-                    "label": "Bezorging prijs",
-                    "name": "bezorging_prijs",
-                    "aria-label": "",
-                    "type": "text",
-                    "instructions": "Bijv. \"Gratis\"",
-                    "required": 0,
-                    "conditional_logic": 0,
-                    "wrapper": {
-                        "width": "",
-                        "class": "",
-                        "id": ""
-                    },
-                    "default_value": "",
-                    "maxlength": "",
-                    "placeholder": "",
-                    "prepend": "",
-                    "append": ""
-                },
                 {
                     "key": "field_39202d4528399",
                     "label": "Notitie",
@@ -1526,46 +1408,6 @@
                     "append": ""
                 },
                 {
-                    "key": "field_bea708ea45e6b",
-                    "label": "Verder winkelen",
-                    "name": "verder_winkelen",
-                    "aria-label": "",
-                    "type": "text",
-                    "instructions": "",
-                    "required": 0,
-                    "conditional_logic": 0,
-                    "wrapper": {
-                        "width": "50",
-                        "class": "",
-                        "id": ""
-                    },
-                    "default_value": "",
-                    "placeholder": "",
-                    "maxlength": "",
-                    "prepend": "",
-                    "append": ""
-                },
-                {
-                    "key": "field_fd32cd1a62432",
-                    "label": "Verwijderen",
-                    "name": "verwijder",
-                    "aria-label": "",
-                    "type": "text",
-                    "instructions": "",
-                    "required": 0,
-                    "conditional_logic": 0,
-                    "wrapper": {
-                        "width": "50",
-                        "class": "",
-                        "id": ""
-                    },
-                    "default_value": "",
-                    "placeholder": "",
-                    "maxlength": "",
-                    "prepend": "",
-                    "append": ""
-                },
-                {
                     "key": "field_264f78de68df1",
                     "label": "Overzicht: titel",
                     "name": "overzicht_titel",
@@ -1646,69 +1488,9 @@
                     "append": ""
                 },
                 {
-                    "key": "field_f8e19025522cc",
-                    "label": "Verwijderen: product",
-                    "name": "verwijder_product",
-                    "aria-label": "",
-                    "type": "text",
-                    "instructions": "",
-                    "required": 0,
-                    "conditional_logic": 0,
-                    "wrapper": {
-                        "width": "50",
-                        "class": "",
-                        "id": ""
-                    },
-                    "default_value": "",
-                    "placeholder": "",
-                    "maxlength": "",
-                    "prepend": "",
-                    "append": ""
-                },
-                {
                     "key": "field_c7ec57e1b1c67",
                     "label": "Melding: bijgewerkt",
                     "name": "bijgewerkt",
-                    "aria-label": "",
-                    "type": "text",
-                    "instructions": "",
-                    "required": 0,
-                    "conditional_logic": 0,
-                    "wrapper": {
-                        "width": "50",
-                        "class": "",
-                        "id": ""
-                    },
-                    "default_value": "",
-                    "placeholder": "",
-                    "maxlength": "",
-                    "prepend": "",
-                    "append": ""
-                },
-                {
-                    "key": "field_b74a05304f2d7",
-                    "label": "Melding: verwijderd",
-                    "name": "verwijderd",
-                    "aria-label": "",
-                    "type": "text",
-                    "instructions": "",
-                    "required": 0,
-                    "conditional_logic": 0,
-                    "wrapper": {
-                        "width": "50",
-                        "class": "",
-                        "id": ""
-                    },
-                    "default_value": "",
-                    "placeholder": "",
-                    "maxlength": "",
-                    "prepend": "",
-                    "append": ""
-                },
-                {
-                    "key": "field_9ee25e9e8cc8b",
-                    "label": "Ongedaan maken",
-                    "name": "ongedaan",
                     "aria-label": "",
                     "type": "text",
                     "instructions": "",
@@ -1761,26 +1543,6 @@
             },
             "layout": "block",
             "sub_fields": [
-                {
-                    "key": "field_b9631c92e62dd",
-                    "label": "Bezorging",
-                    "name": "bezorging",
-                    "aria-label": "",
-                    "type": "text",
-                    "instructions": "Vak boven de bestelknop, bijv. \"Bezorging: zaterdag, in Ede\"",
-                    "required": 0,
-                    "conditional_logic": 0,
-                    "wrapper": {
-                        "width": "",
-                        "class": "",
-                        "id": ""
-                    },
-                    "default_value": "",
-                    "maxlength": "",
-                    "placeholder": "",
-                    "prepend": "",
-                    "append": ""
-                },
                 {
                     "key": "field_6c4dfc77a0180",
                     "label": "Buiten Ede",
@@ -2026,106 +1788,6 @@
                     "key": "field_83cc04cec50bf",
                     "label": "Opmerking: placeholder",
                     "name": "opmerking_placeholder",
-                    "aria-label": "",
-                    "type": "text",
-                    "instructions": "",
-                    "required": 0,
-                    "conditional_logic": 0,
-                    "wrapper": {
-                        "width": "50",
-                        "class": "",
-                        "id": ""
-                    },
-                    "default_value": "",
-                    "placeholder": "",
-                    "maxlength": "",
-                    "prepend": "",
-                    "append": ""
-                },
-                {
-                    "key": "field_5028a0b858326",
-                    "label": "Bedankt: bestelnummer",
-                    "name": "bestelnummer",
-                    "aria-label": "",
-                    "type": "text",
-                    "instructions": "",
-                    "required": 0,
-                    "conditional_logic": 0,
-                    "wrapper": {
-                        "width": "50",
-                        "class": "",
-                        "id": ""
-                    },
-                    "default_value": "",
-                    "placeholder": "",
-                    "maxlength": "",
-                    "prepend": "",
-                    "append": ""
-                },
-                {
-                    "key": "field_19e63200ca1f7",
-                    "label": "Bedankt: totaal",
-                    "name": "totaal",
-                    "aria-label": "",
-                    "type": "text",
-                    "instructions": "",
-                    "required": 0,
-                    "conditional_logic": 0,
-                    "wrapper": {
-                        "width": "50",
-                        "class": "",
-                        "id": ""
-                    },
-                    "default_value": "",
-                    "placeholder": "",
-                    "maxlength": "",
-                    "prepend": "",
-                    "append": ""
-                },
-                {
-                    "key": "field_9d0d7f82cb2b1",
-                    "label": "Bedankt: betaalwijze",
-                    "name": "betaalwijze",
-                    "aria-label": "",
-                    "type": "text",
-                    "instructions": "",
-                    "required": 0,
-                    "conditional_logic": 0,
-                    "wrapper": {
-                        "width": "50",
-                        "class": "",
-                        "id": ""
-                    },
-                    "default_value": "",
-                    "placeholder": "",
-                    "maxlength": "",
-                    "prepend": "",
-                    "append": ""
-                },
-                {
-                    "key": "field_dd1a4491a8251",
-                    "label": "Fout: verplicht veld",
-                    "name": "verplicht",
-                    "aria-label": "",
-                    "type": "text",
-                    "instructions": "",
-                    "required": 0,
-                    "conditional_logic": 0,
-                    "wrapper": {
-                        "width": "50",
-                        "class": "",
-                        "id": ""
-                    },
-                    "default_value": "",
-                    "placeholder": "",
-                    "maxlength": "",
-                    "prepend": "",
-                    "append": ""
-                },
-                {
-                    "key": "field_95844e1bcc1d9",
-                    "label": "Fout: e-mailadres",
-                    "name": "ongeldig_email",
                     "aria-label": "",
                     "type": "text",
                     "instructions": "",
@@ -2440,26 +2102,6 @@
             "layout": "block",
             "sub_fields": [
                 {
-                    "key": "field_d5a83c944e6b7",
-                    "label": "Menuknop",
-                    "name": "menu",
-                    "aria-label": "",
-                    "type": "text",
-                    "instructions": "",
-                    "required": 0,
-                    "conditional_logic": 0,
-                    "wrapper": {
-                        "width": "50",
-                        "class": "",
-                        "id": ""
-                    },
-                    "default_value": "",
-                    "placeholder": "",
-                    "maxlength": "",
-                    "prepend": "",
-                    "append": ""
-                },
-                {
                     "key": "field_358fabc185eb7",
                     "label": "Hoofdmenu",
                     "name": "hoofdmenu",
@@ -2480,49 +2122,9 @@
                     "append": ""
                 },
                 {
-                    "key": "field_5bd7744260797",
-                    "label": "Kruimelpad",
-                    "name": "kruimelpad",
-                    "aria-label": "",
-                    "type": "text",
-                    "instructions": "",
-                    "required": 0,
-                    "conditional_logic": 0,
-                    "wrapper": {
-                        "width": "50",
-                        "class": "",
-                        "id": ""
-                    },
-                    "default_value": "",
-                    "placeholder": "",
-                    "maxlength": "",
-                    "prepend": "",
-                    "append": ""
-                },
-                {
                     "key": "field_f497693986236",
                     "label": "Bestelstappen",
                     "name": "bestelstappen",
-                    "aria-label": "",
-                    "type": "text",
-                    "instructions": "",
-                    "required": 0,
-                    "conditional_logic": 0,
-                    "wrapper": {
-                        "width": "50",
-                        "class": "",
-                        "id": ""
-                    },
-                    "default_value": "",
-                    "placeholder": "",
-                    "maxlength": "",
-                    "prepend": "",
-                    "append": ""
-                },
-                {
-                    "key": "field_f3bb08187d3a8",
-                    "label": "Productcategorieën",
-                    "name": "categorieen",
                     "aria-label": "",
                     "type": "text",
                     "instructions": "",
@@ -2601,7 +2203,8 @@
     "description": "",
     "show_in_rest": 0,
     "display_title": "",
-    "allow_ai_access": false,
+    "enable_acf_abilities": true,
     "ai_description": "",
-    "modified": 1796660295
+    "allow_ai_access": false,
+    "modified": 1796746900
 }

@@ -19,7 +19,7 @@ $stappen = [meca_tekst('winkelmand', 'stap_winkelmand'), meca_tekst('winkelmand'
             <?php if (!$klaar) { ?>
                 <a href="<?= esc_url(wc_get_page_permalink('shop')) ?>" class="bestelpagina-terug">
                     <i class="fa-solid fa-arrow-left" aria-hidden="true"></i>
-                    <?= esc_html(meca_tekst('winkelmand', 'verder_winkelen')) ?>
+                    <?= esc_html__('Continue shopping', 'woocommerce') ?>
                 </a>
             <?php } ?>
         </div>

@@ -15,7 +15,7 @@ $aantal = WC()->cart ? WC()->cart->get_cart_contents_count() : 0;
 
 <header class="HeaderComponent">
     <div class="header-inner">
-        <button type="button" class="header-rond header-toggle" aria-label="<?= esc_attr(meca_tekst('schermlezer', 'menu')) ?>" aria-expanded="false" aria-controls="header-menu">
+        <button type="button" class="header-rond header-toggle" aria-label="<?= esc_attr__('Menu') ?>" aria-expanded="false" aria-controls="header-menu">
             <i class="fa-solid fa-bars header-toggle-open" aria-hidden="true"></i>
             <i class="fa-solid fa-xmark header-toggle-close" aria-hidden="true"></i>
         </button>

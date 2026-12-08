@@ -22,15 +22,20 @@ add_filter( 'woocommerce_cart_item_class', function ( string $klasse, array $ite
 }, 10, 2 );
 
 add_filter( 'woocommerce_cart_item_remove_link', function ( string $link ): string {
-	return preg_replace( '/>\s*&times;\s*</', '><i class="fa-solid fa-xmark" aria-hidden="true"></i><span>' . esc_html( meca_tekst( 'winkelmand', 'verwijder' ) ) . '</span><', $link );
+	return preg_replace( '/>\s*&times;\s*</', '><i class="fa-solid fa-xmark" aria-hidden="true"></i><span>' . esc_html__( 'Remove', 'woocommerce' ) . '</span><', $link );
 } );
 
 add_filter( 'woocommerce_cart_ready_to_calc_shipping', fn( $klaar ) => is_cart() ? false : $klaar );
 
 add_action( 'woocommerce_cart_totals_before_order_total', function () {
-	$winkelmand = get_field( 'winkelmand', 'options' );
-	if ( ! empty( $winkelmand['bezorging_label'] ) ) {
-		echo '<tr class="winkelmand-bezorging"><th>' . esc_html( $winkelmand['bezorging_label'] ) . '</th><td>' . esc_html( $winkelmand['bezorging_prijs'] ) . '</td></tr>';
+	foreach ( WC_Shipping_Zones::get_zones() as $zone ) {
+		foreach ( $zone['shipping_methods'] as $methode ) {
+			if ( $methode->is_enabled() ) {
+				echo '<tr class="winkelmand-bezorging"><th>' . esc_html( meca_tekst( 'afrekenen', 'bezorging_titel' ) ) . '</th><td>' . esc_html( $methode->get_title() ) . '</td></tr>';
+
+				return;
+			}
+		}
 	}
 } );
 
@@ -58,10 +63,7 @@ add_filter( 'gettext_woocommerce', function ( string $vertaling, string $tekst )
 		'Proceed to checkout' => 'knop_afrekenen',
 		'Update cart' => 'bijwerken',
 		'Remove this item' => 'verwijder_label',
-		'Remove %s from cart' => 'verwijder_product',
 		'Cart updated.' => 'bijgewerkt',
-		'%s removed.' => 'verwijderd',
-		'Undo?' => 'ongedaan',
 		default => null,
 	};
 

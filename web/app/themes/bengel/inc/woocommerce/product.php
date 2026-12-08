@@ -63,7 +63,7 @@ add_filter( 'woocommerce_product_tabs', function () {
 	global $product;
 
 	$tabs = [
-		'beschrijving' => [ meca_tekst( 'productpagina', 'tab_beschrijving' ), 10, $product->get_description() ],
+		'beschrijving' => [ __( 'Description', 'woocommerce' ), 10, $product->get_description() ],
 		'ingredienten' => [ meca_tekst( 'productpagina', 'tab_ingredienten' ), 20, get_field( 'ingredienten', $product->get_id() ) || get_field( 'allergenen', $product->get_id() ) ],
 		'bezorging'    => [ meca_tekst( 'productpagina', 'tab_bezorging' ), 30, meca_tekst( 'productpagina', 'bezorging' ) ],
 	];

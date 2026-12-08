@@ -121,3 +121,27 @@ add_filter( 'woocommerce_order_again_cart_item_data', function ( array $data, WC
 
 	return $data;
 }, 10, 2 );
+
+add_action( 'woocommerce_update_product', function ( int $product_id ): void {
+	$hoeveelheid = get_field( 'box_variatie', $product_id );
+	if ( ! $hoeveelheid instanceof WP_Term ) {
+		return;
+	}
+
+	$box       = wc_get_product( $product_id );
+	$variaties = get_posts( [
+		'post_type'   => 'product_variation',
+		'post_status' => 'any',
+		'numberposts' => - 1,
+		'fields'      => 'ids',
+		'meta_key'    => 'attribute_' . $hoeveelheid->taxonomy,
+		'meta_value'  => $hoeveelheid->slug,
+	] );
+
+	foreach ( $variaties as $variatie_id ) {
+		$variatie = wc_get_product( $variatie_id );
+		$variatie->set_regular_price( $box->get_regular_price() );
+		$variatie->set_sale_price( $box->get_sale_price() );
+		$variatie->save();
+	}
+} );

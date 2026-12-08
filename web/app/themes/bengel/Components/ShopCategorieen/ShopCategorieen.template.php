@@ -10,12 +10,12 @@ $huidige = is_product_category() ? get_queried_object_id() : 0;
 $totaal = (int) wp_count_posts('product')->publish;
 ?>
 
-<nav class="ShopCategorieen" aria-label="<?= esc_attr(meca_tekst('schermlezer', 'categorieen')) ?>">
-    <h2 class="shopcategorieen-titel"><?= esc_html(meca_tekst('shop', 'categorie_titel')) ?></h2>
+<nav class="ShopCategorieen" aria-label="<?= esc_attr__('Product categories', 'woocommerce') ?>">
+    <h2 class="shopcategorieen-titel"><?= esc_html__('Categories', 'woocommerce') ?></h2>
 
     <div class="shopcategorieen-lijst">
         <a href="<?= esc_url(wc_get_page_permalink('shop')) ?>" class="shopcategorieen-item<?= $huidige ? '' : ' is-actief' ?>" <?= $huidige ? '' : 'aria-current="page"' ?>>
-            <span><?= esc_html(meca_tekst('shop', 'alles')) ?></span>
+            <span><?= esc_html__('All products', 'woocommerce') ?></span>
             <span class="shopcategorieen-aantal"><?= $totaal ?></span>
         </a>
 
