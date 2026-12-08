@@ -18,7 +18,9 @@ function meca_relatieve_urls( $tekst ) {
 
 function meca_tekst( string $groep, string $veld, array $waarden = [] ): string {
 	static $groepen = [];
-	$groepen[ $groep ] ??= get_field( $groep, 'options' ) ?: [];
+	if ( empty( $groepen[ $groep ] ) ) {
+		$groepen[ $groep ] = get_field( $groep, 'options' ) ?: [];
+	}
 
 	return strtr( (string) ( $groepen[ $groep ][ $veld ] ?? '' ), $waarden );
 }

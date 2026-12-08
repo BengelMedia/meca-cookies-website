@@ -49,10 +49,6 @@
     @apply mb-3 lg:mb-7 font-header text-4xl lg:text-6xl font-extrabold leading-none;
   }
 
-  .return-to-shop {
-    @apply hidden;
-  }
-
   .woocommerce-notices-wrapper:not(:empty) {
     @apply mb-3.5 lg:mb-5;
   }
@@ -69,6 +65,16 @@
 
   .woocommerce-error {
     @apply block bg-primary-200;
+  }
+
+  .cart_totals,
+  .afrekenen-overzicht {
+    @apply flex flex-col p-[1.125rem] lg:p-[1.625rem] rounded-3xl lg:rounded-[1.875rem] border-2.5 lg:border-3 border-line bg-secondary;
+  }
+
+  .cart_totals h2,
+  #order_review_heading {
+    @apply hidden lg:block font-header text-[1.75rem] font-extrabold leading-tight;
   }
 }
 
@@ -209,11 +215,7 @@
   }
 
   .cart_totals {
-    @apply flex flex-col gap-2.5 lg:gap-3.5 p-[1.125rem] lg:p-[1.625rem] rounded-3xl lg:rounded-[1.875rem] border-2.5 lg:border-3 border-line bg-secondary;
-
-    h2 {
-      @apply hidden lg:block font-header text-[1.75rem] font-extrabold leading-tight;
-    }
+    @apply gap-2.5 lg:gap-3.5;
 
     .shop_table {
       @apply block w-full;
@@ -364,11 +366,7 @@
   }
 
   .afrekenen-overzicht {
-    @apply flex flex-col gap-2 lg:gap-3 p-[1.125rem] lg:p-[1.625rem] rounded-3xl lg:rounded-[1.875rem] border-2.5 lg:border-3 border-line bg-secondary lg:sticky lg:top-28;
-  }
-
-  #order_review_heading {
-    @apply hidden lg:block font-header text-[1.75rem] font-extrabold leading-tight;
+    @apply gap-2 lg:gap-3 lg:sticky lg:top-28;
   }
 
   .woocommerce-checkout-review-order-table {
@@ -449,10 +447,6 @@
       ul {
         @apply m-0 p-0 list-none;
       }
-
-      .woocommerce-shipping-destination {
-        @apply hidden;
-      }
     }
   }
 
@@ -486,17 +480,11 @@
 }
 
 .woocommerce-order {
-  > .woocommerce-thankyou-order-received,
-  > .woocommerce-order-overview,
-  > p:not(.woocommerce-notice) {
-    @apply hidden;
-  }
-
   .woocommerce-thankyou-order-failed-actions {
     @apply flex gap-3 mt-3;
 
     .button {
-      @apply knop min-h-12 px-6 text-lg;
+      @apply knop knop-klein;
     }
   }
 }

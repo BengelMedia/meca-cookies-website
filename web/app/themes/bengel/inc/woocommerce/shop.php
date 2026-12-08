@@ -6,8 +6,6 @@ add_filter( 'woocommerce_catalog_orderby', fn() => [
 	'price-desc' => meca_tekst( 'shop', 'sorteer_prijs_af' ),
 ] );
 
-add_filter( 'loop_shop_per_page', fn() => 24 );
-
 add_action( 'wp', function () {
 	remove_action( 'woocommerce_shop_loop_header', 'woocommerce_product_taxonomy_archive_header', 10 );
 	remove_action( 'woocommerce_archive_description', 'woocommerce_taxonomy_archive_description', 10 );

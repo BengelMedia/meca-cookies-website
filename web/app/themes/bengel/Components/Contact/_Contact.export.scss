@@ -1,0 +1,112 @@
+.Contact {
+  @apply text-dark;
+
+  .contact-inner {
+    @apply container grid lg:grid-cols-[minmax(0,0.85fr)_minmax(0,1.15fr)] lg:items-start gap-6 lg:gap-12 pt-4 pb-12 lg:pt-8 lg:pb-[4.5rem];
+  }
+
+  .contact-tekst {
+    @apply flex flex-col gap-2.5 lg:gap-[1.125rem];
+  }
+
+  .contact-eyebrow {
+    @apply font-hand text-xl lg:text-2xl text-primary-900;
+  }
+
+  .contact-titel {
+    @apply font-header text-[2.125rem] lg:text-[3.25rem] font-extrabold leading-none;
+  }
+
+  .contact-content {
+    @apply text-base lg:text-lg leading-relaxed;
+
+    p + p {
+      @apply mt-4;
+    }
+
+    a {
+      @apply text-primary underline;
+    }
+  }
+
+  .contact-formulier {
+    @apply p-5 lg:p-8 rounded-[1.375rem] lg:rounded-[1.75rem] border-2 lg:border-2.5 border-line bg-white;
+  }
+}
+
+.gform_wrapper {
+  .gform_heading,
+  .gform_validation_container {
+    @apply hidden;
+  }
+
+  .gform_fields {
+    @apply grid grid-cols-2 gap-4;
+  }
+
+  .gfield {
+    @apply flex flex-col gap-1.5 col-span-2 m-0 p-0 border-0;
+  }
+
+  .gfield--width-half {
+    @apply sm:col-span-1;
+  }
+
+  .gfield_label {
+    @apply text-[0.9375rem] font-extrabold;
+  }
+
+  .gfield_required {
+    @apply ml-1 text-primary;
+  }
+
+  input:not([type="checkbox"]):not([type="radio"]):not([type="hidden"]),
+  select,
+  textarea {
+    @apply w-full min-h-12 px-3.5 rounded-[0.875rem] border-2 border-line bg-white font-primary text-base font-semibold text-dark;
+
+    &:focus {
+      @apply outline outline-[3px] outline-offset-1 outline-sky-400;
+    }
+  }
+
+  textarea {
+    @apply h-40 py-3 resize-y;
+  }
+
+  .gfield_error {
+    input:not([type="checkbox"]):not([type="radio"]):not([type="hidden"]),
+    select,
+    textarea {
+      @apply border-primary bg-primary-200/40;
+    }
+  }
+
+  .validation_message {
+    @apply text-sm font-bold text-primary-900;
+  }
+
+  .gform_validation_errors {
+    @apply mb-4 p-4 rounded-[0.875rem] border-2 border-primary bg-primary-200/40 text-sm font-bold text-primary-900;
+
+    &:focus {
+      @apply outline-none;
+    }
+  }
+
+  .gform_footer {
+    @apply flex items-center gap-3 mt-6;
+  }
+
+  .gform_button_pijl {
+    @apply w-5 h-5;
+  }
+
+  .gform_ajax_spinner {
+    @apply w-5 h-5;
+  }
+}
+
+.gform_confirmation_message {
+  @apply font-header text-xl font-bold;
+}

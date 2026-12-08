@@ -53,17 +53,17 @@ add_filter( 'woocommerce_cart_totals_order_total_html', function ( string $html 
 } );
 
 add_filter( 'gettext_woocommerce', function ( string $vertaling, string $tekst ): string {
-	$eigen = match ( $tekst ) {
-		'Cart totals' => 'Overzicht',
-		'Proceed to checkout' => 'Verder naar gegevens',
-		'Update cart' => 'Bijwerken',
-		'Remove this item' => 'Verwijder dit product',
-		'Remove %s from cart' => '%s verwijderen',
-		'Cart updated.' => 'Je winkelmand is bijgewerkt.',
-		'%s removed.' => '%s is verwijderd.',
-		'Undo?' => 'Ongedaan maken',
+	$veld = match ( $tekst ) {
+		'Cart totals' => 'overzicht_titel',
+		'Proceed to checkout' => 'knop_afrekenen',
+		'Update cart' => 'bijwerken',
+		'Remove this item' => 'verwijder_label',
+		'Remove %s from cart' => 'verwijder_product',
+		'Cart updated.' => 'bijgewerkt',
+		'%s removed.' => 'verwijderd',
+		'Undo?' => 'ongedaan',
 		default => null,
 	};
 
-	return $eigen !== null && is_cart() ? $eigen : $vertaling;
+	return $veld && is_cart() ? ( meca_tekst( 'winkelmand', $veld, [ '{product}' => '%s' ] ) ?: $vertaling ) : $vertaling;
 }, 10, 2 );

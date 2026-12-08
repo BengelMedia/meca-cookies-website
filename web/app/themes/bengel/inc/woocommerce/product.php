@@ -44,14 +44,6 @@ add_action( 'woocommerce_after_single_product_summary', function () {
 
 add_action( 'woocommerce_single_product_summary', function () {
 	global $product;
-	$categorieen = wc_get_product_terms( $product->get_id(), 'product_cat', [ 'fields' => 'names' ] );
-	if ( $categorieen ) {
-		echo '<span class="product-detail-categorie">' . esc_html( $categorieen[0] ) . '</span>';
-	}
-}, 4 );
-
-add_action( 'woocommerce_single_product_summary', function () {
-	global $product;
 	if ( ! $product instanceof WC_Product_Variable ) {
 		woocommerce_template_single_price();
 	}

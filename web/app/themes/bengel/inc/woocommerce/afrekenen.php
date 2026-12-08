@@ -9,6 +9,11 @@ add_action( 'wp_enqueue_scripts', function () {
 
 add_action( 'wp', function () {
 	remove_action( 'woocommerce_thankyou', 'woocommerce_order_details_table', 10 );
+
+	$rembours = WC()->payment_gateways()->payment_gateways()['cod'] ?? null;
+	if ( $rembours ) {
+		remove_action( 'woocommerce_thankyou_cod', [ $rembours, 'thankyou_page' ] );
+	}
 } );
 
 add_action( 'woocommerce_checkout_before_customer_details', function () {
@@ -67,8 +72,6 @@ add_filter( 'woocommerce_no_shipping_available_html', function (): string {
 	return '<span class="afrekenen-bezorging-melding is-fout">' . esc_html( meca_tekst( 'afrekenen', 'buiten_ede' ) ) . '</span>';
 } );
 
-add_filter( 'woocommerce_enable_order_notes_field', '__return_true' );
-
 function meca_veld_indeling( array $velden, string $voorvoegsel = '' ): array {
 	$indeling = [
 		'first_name' => [ 10, 'veld-half' ],
@@ -124,16 +127,16 @@ add_action( 'woocommerce_before_thankyou', function ( int $bestelling ) {
 } );
 
 add_filter( 'gettext_woocommerce', function ( string $vertaling, string $tekst ): string {
-	$eigen = match ( $tekst ) {
-		'%s is a required field.' => '%s is verplicht.',
-		'No shipping method has been selected. Please double check your address, or contact us if you need any help.' => meca_tekst( 'afrekenen', 'buiten_ede' ) ?: null,
-		'Please enter a valid email address.' => 'Vul een geldig e-mailadres in.',
-		'Please enter a valid phone number.' => 'Vul een geldig telefoonnummer in.',
-		'There was an error processing your order. Please check for any charges in your payment method and review your <a href="%s">order history</a> before placing the order again.' => 'Er ging iets mis bij het plaatsen van je bestelling. Probeer het nog eens.',
+	$veld = match ( $tekst ) {
+		'%s is a required field.' => 'verplicht',
+		'No shipping method has been selected. Please double check your address, or contact us if you need any help.' => 'buiten_ede',
+		'Please enter a valid email address.' => 'ongeldig_email',
+		'Please enter a valid phone number.' => 'ongeldig_telefoon',
+		'There was an error processing your order. Please check for any charges in your payment method and review your <a href="%s">order history</a> before placing the order again.' => 'fout_bestellen',
 		default => null,
 	};
 
-	return $eigen !== null && is_checkout() ? $eigen : $vertaling;
+	return $veld && is_checkout() ? ( meca_tekst( 'afrekenen', $veld, [ '{veld}' => '%s' ] ) ?: $vertaling ) : $vertaling;
 }, 10, 2 );
 
 add_filter( 'gettext_with_context_woocommerce', function ( string $vertaling, string $tekst, string $context ): string {

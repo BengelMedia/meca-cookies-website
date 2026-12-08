@@ -29,8 +29,6 @@ add_filter('wp_resource_hints', function ($urls, $relation) {
     return $urls;
 }, 10, 2);
 
-add_filter('body_class', fn($classes) => [...$classes, 'is-env-' . WP_ENV]);
-
 add_filter('acf/update_value/type=link', function ($value) {
     if (is_array($value) && !empty($value['url'])) {
         $value['url'] = meca_relatieve_url($value['url']);

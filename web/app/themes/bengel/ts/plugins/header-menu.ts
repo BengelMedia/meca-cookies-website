@@ -11,8 +11,18 @@ document.addEventListener('DOMContentLoaded', () => {
         header.classList.toggle('is-scrolled', window.scrollY > 0 && header.getBoundingClientRect().top <= 0);
     };
 
+    let gepland = false;
     zetSchaduw();
-    window.addEventListener('scroll', zetSchaduw, {passive: true});
+    window.addEventListener('scroll', () => {
+        if (gepland) {
+            return;
+        }
+        gepland = true;
+        requestAnimationFrame(() => {
+            zetSchaduw();
+            gepland = false;
+        });
+    }, {passive: true});
 
     const closeMenu = () => {
         header.classList.remove('is-open');

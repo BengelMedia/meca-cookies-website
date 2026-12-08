@@ -80,18 +80,18 @@
                                         "id": ""
                                     },
                                     "choices": {
-                                        "<i class=\"fa-solid fa-arrow-right\"></i>": "Pijl naar rechts",
-                                        "<i class=\"fa-solid fa-cookie-bite\"></i>": "Cookie",
-                                        "<i class=\"fa-solid fa-truck\"></i>": "Bezorgwagen",
-                                        "<i class=\"fa-solid fa-leaf\"></i>": "Blad (ingrediënten)",
-                                        "<i class=\"fa-solid fa-heart\"></i>": "Hart",
-                                        "<i class=\"fa-solid fa-star\"></i>": "Ster",
-                                        "<i class=\"fa-solid fa-clock\"></i>": "Klok",
-                                        "<i class=\"fa-solid fa-gift\"></i>": "Cadeau",
-                                        "<i class=\"fa-solid fa-envelope\"></i>": "E-mail",
-                                        "<i class=\"fa-solid fa-phone\"></i>": "Telefoon",
-                                        "<i class=\"fa-solid fa-location-dot\"></i>": "Locatie / adres",
-                                        "<i class=\"fa-solid fa-check\"></i>": "Vinkje"
+                                        "<i class=\"fa-solid fa-arrow-right\"><\/i>": "Pijl naar rechts",
+                                        "<i class=\"fa-solid fa-cookie-bite\"><\/i>": "Cookie",
+                                        "<i class=\"fa-solid fa-truck\"><\/i>": "Bezorgwagen",
+                                        "<i class=\"fa-solid fa-leaf\"><\/i>": "Blad (ingrediënten)",
+                                        "<i class=\"fa-solid fa-heart\"><\/i>": "Hart",
+                                        "<i class=\"fa-solid fa-star\"><\/i>": "Ster",
+                                        "<i class=\"fa-solid fa-clock\"><\/i>": "Klok",
+                                        "<i class=\"fa-solid fa-gift\"><\/i>": "Cadeau",
+                                        "<i class=\"fa-solid fa-envelope\"><\/i>": "E-mail",
+                                        "<i class=\"fa-solid fa-phone\"><\/i>": "Telefoon",
+                                        "<i class=\"fa-solid fa-location-dot\"><\/i>": "Locatie \/ adres",
+                                        "<i class=\"fa-solid fa-check\"><\/i>": "Vinkje"
                                     },
                                     "default_value": false,
                                     "return_format": "value",
@@ -100,7 +100,9 @@
                                     "ui": 1,
                                     "ajax": 0,
                                     "placeholder": "Geen icoon",
-                                    "parent_repeater": "field_f465c6c85fd92"
+                                    "parent_repeater": "field_f465c6c85fd92",
+                                    "create_options": 0,
+                                    "save_options": 0
                                 },
                                 {
                                     "key": "field_014c088af2486",
@@ -157,18 +159,18 @@
                                         "id": ""
                                     },
                                     "choices": {
-                                        "<i class=\"fa-solid fa-arrow-right\"></i>": "Pijl naar rechts",
-                                        "<i class=\"fa-solid fa-cookie-bite\"></i>": "Cookie",
-                                        "<i class=\"fa-solid fa-truck\"></i>": "Bezorgwagen",
-                                        "<i class=\"fa-solid fa-leaf\"></i>": "Blad (ingrediënten)",
-                                        "<i class=\"fa-solid fa-heart\"></i>": "Hart",
-                                        "<i class=\"fa-solid fa-star\"></i>": "Ster",
-                                        "<i class=\"fa-solid fa-clock\"></i>": "Klok",
-                                        "<i class=\"fa-solid fa-gift\"></i>": "Cadeau",
-                                        "<i class=\"fa-solid fa-envelope\"></i>": "E-mail",
-                                        "<i class=\"fa-solid fa-phone\"></i>": "Telefoon",
-                                        "<i class=\"fa-solid fa-location-dot\"></i>": "Locatie / adres",
-                                        "<i class=\"fa-solid fa-check\"></i>": "Vinkje"
+                                        "<i class=\"fa-solid fa-arrow-right\"><\/i>": "Pijl naar rechts",
+                                        "<i class=\"fa-solid fa-cookie-bite\"><\/i>": "Cookie",
+                                        "<i class=\"fa-solid fa-truck\"><\/i>": "Bezorgwagen",
+                                        "<i class=\"fa-solid fa-leaf\"><\/i>": "Blad (ingrediënten)",
+                                        "<i class=\"fa-solid fa-heart\"><\/i>": "Hart",
+                                        "<i class=\"fa-solid fa-star\"><\/i>": "Ster",
+                                        "<i class=\"fa-solid fa-clock\"><\/i>": "Klok",
+                                        "<i class=\"fa-solid fa-gift\"><\/i>": "Cadeau",
+                                        "<i class=\"fa-solid fa-envelope\"><\/i>": "E-mail",
+                                        "<i class=\"fa-solid fa-phone\"><\/i>": "Telefoon",
+                                        "<i class=\"fa-solid fa-location-dot\"><\/i>": "Locatie \/ adres",
+                                        "<i class=\"fa-solid fa-check\"><\/i>": "Vinkje"
                                     },
                                     "default_value": false,
                                     "return_format": "value",
@@ -177,7 +179,9 @@
                                     "ui": 1,
                                     "ajax": 0,
                                     "placeholder": "",
-                                    "parent_repeater": "field_599c12d0ac228"
+                                    "parent_repeater": "field_599c12d0ac228",
+                                    "create_options": 0,
+                                    "save_options": 0
                                 },
                                 {
                                     "key": "field_f4543f99ab6ef",
@@ -270,8 +274,7 @@
                             "maxlength": "",
                             "placeholder": "",
                             "prepend": "",
-                            "append": "",
-                            "parent_layout": "layout_0a776676019cf"
+                            "append": ""
                         },
                         {
                             "key": "field_301b23392f3e0",
@@ -291,8 +294,7 @@
                             "maxlength": "",
                             "placeholder": "",
                             "prepend": "",
-                            "append": "",
-                            "parent_layout": "layout_0a776676019cf"
+                            "append": ""
                         },
                         {
                             "key": "field_32b81297e49b6",
@@ -308,8 +310,7 @@
                                 "class": "",
                                 "id": ""
                             },
-                            "return_format": "array",
-                            "parent_layout": "layout_0a776676019cf"
+                            "return_format": "array"
                         },
                         {
                             "key": "field_f78fbdc06bd8a",
@@ -342,8 +343,7 @@
                             "taxonomy": [],
                             "min": 0,
                             "max": 0,
-                            "bidirectional_target": [],
-                            "parent_layout": "layout_0a776676019cf"
+                            "bidirectional_target": []
                         }
                     ],
                     "min": "",
@@ -495,8 +495,7 @@
                                     },
                                     "return_format": "array"
                                 }
-                            ],
-                            "parent_layout": "layout_1c5546ecbd3c7"
+                            ]
                         },
                         {
                             "key": "field_dde3ee9bd7ac6",
@@ -583,8 +582,7 @@
                                     },
                                     "return_format": "array"
                                 }
-                            ],
-                            "parent_layout": "layout_1c5546ecbd3c7"
+                            ]
                         }
                     ],
                     "min": "",
@@ -602,7 +600,7 @@
                             "name": "anker",
                             "aria-label": "",
                             "type": "text",
-                            "instructions": "Id voor links in het menu, bijv. \"bestellen\" voor /#bestellen",
+                            "instructions": "Id voor links in het menu, bijv. \"bestellen\" voor \/#bestellen",
                             "required": 0,
                             "conditional_logic": 0,
                             "wrapper": {
@@ -614,8 +612,7 @@
                             "maxlength": "",
                             "placeholder": "",
                             "prepend": "",
-                            "append": "",
-                            "parent_layout": "layout_7b740c608c1ae"
+                            "append": ""
                         },
                         {
                             "key": "field_0973f25bcf09c",
@@ -635,8 +632,7 @@
                             "maxlength": "",
                             "placeholder": "",
                             "prepend": "",
-                            "append": "",
-                            "parent_layout": "layout_7b740c608c1ae"
+                            "append": ""
                         },
                         {
                             "key": "field_b560028dadb49",
@@ -656,8 +652,7 @@
                             "maxlength": "",
                             "placeholder": "",
                             "prepend": "",
-                            "append": "",
-                            "parent_layout": "layout_7b740c608c1ae"
+                            "append": ""
                         },
                         {
                             "key": "field_b3ee063f37101",
@@ -723,8 +718,7 @@
                                     "new_lines": "",
                                     "parent_repeater": "field_b3ee063f37101"
                                 }
-                            ],
-                            "parent_layout": "layout_7b740c608c1ae"
+                            ]
                         }
                     ],
                     "min": "",
@@ -742,7 +736,7 @@
                             "name": "anker",
                             "aria-label": "",
                             "type": "text",
-                            "instructions": "Id voor links in het menu, bijv. \"bestellen\" voor /#bestellen",
+                            "instructions": "Id voor links in het menu, bijv. \"bestellen\" voor \/#bestellen",
                             "required": 0,
                             "conditional_logic": 0,
                             "wrapper": {
@@ -754,8 +748,7 @@
                             "maxlength": "",
                             "placeholder": "",
                             "prepend": "",
-                            "append": "",
-                            "parent_layout": "layout_23606105ff264"
+                            "append": ""
                         },
                         {
                             "key": "field_eed3b12c420a6",
@@ -780,8 +773,7 @@
                             "max_width": "",
                             "max_height": "",
                             "max_size": "",
-                            "mime_types": "",
-                            "parent_layout": "layout_23606105ff264"
+                            "mime_types": ""
                         },
                         {
                             "key": "field_5d12cee8de3f6",
@@ -801,8 +793,7 @@
                             "maxlength": "",
                             "placeholder": "",
                             "prepend": "",
-                            "append": "",
-                            "parent_layout": "layout_23606105ff264"
+                            "append": ""
                         },
                         {
                             "key": "field_5cb9b1743f1ae",
@@ -822,8 +813,7 @@
                             "maxlength": "",
                             "placeholder": "",
                             "prepend": "",
-                            "append": "",
-                            "parent_layout": "layout_23606105ff264"
+                            "append": ""
                         },
                         {
                             "key": "field_9f8a965bcb6d2",
@@ -843,8 +833,7 @@
                             "tabs": "all",
                             "toolbar": "basic",
                             "media_upload": 0,
-                            "delay": 0,
-                            "parent_layout": "layout_23606105ff264"
+                            "delay": 0
                         },
                         {
                             "key": "field_5a4b7e1dd700c",
@@ -864,8 +853,7 @@
                             "maxlength": "",
                             "placeholder": "",
                             "prepend": "",
-                            "append": "",
-                            "parent_layout": "layout_23606105ff264"
+                            "append": ""
                         },
                         {
                             "key": "field_82417d4a6ce1e",
@@ -885,8 +873,7 @@
                             "maxlength": "",
                             "placeholder": "",
                             "prepend": "",
-                            "append": "",
-                            "parent_layout": "layout_23606105ff264"
+                            "append": ""
                         }
                     ],
                     "min": "",
@@ -916,8 +903,7 @@
                             "maxlength": "",
                             "placeholder": "",
                             "prepend": "",
-                            "append": "",
-                            "parent_layout": "layout_1a4329887ffff"
+                            "append": ""
                         },
                         {
                             "key": "field_5d9280df485cc",
@@ -937,8 +923,102 @@
                             "maxlength": "",
                             "placeholder": "",
                             "prepend": "",
-                            "append": "",
-                            "parent_layout": "layout_1a4329887ffff"
+                            "append": ""
+                        }
+                    ],
+                    "min": "",
+                    "max": ""
+                },
+                "layout_3b545b6c0e69c": {
+                    "key": "layout_3b545b6c0e69c",
+                    "name": "contact",
+                    "label": "Contact",
+                    "display": "block",
+                    "sub_fields": [
+                        {
+                            "key": "field_e615da32f4795",
+                            "label": "Eyebrow",
+                            "name": "eyebrow",
+                            "aria-label": "",
+                            "type": "text",
+                            "instructions": "",
+                            "required": 0,
+                            "conditional_logic": 0,
+                            "wrapper": {
+                                "width": "",
+                                "class": "",
+                                "id": ""
+                            },
+                            "default_value": "",
+                            "maxlength": "",
+                            "placeholder": "",
+                            "prepend": "",
+                            "append": ""
+                        },
+                        {
+                            "key": "field_cceb347dcf741",
+                            "label": "Titel",
+                            "name": "titel",
+                            "aria-label": "",
+                            "type": "text",
+                            "instructions": "",
+                            "required": 0,
+                            "conditional_logic": 0,
+                            "wrapper": {
+                                "width": "",
+                                "class": "",
+                                "id": ""
+                            },
+                            "default_value": "",
+                            "maxlength": "",
+                            "placeholder": "",
+                            "prepend": "",
+                            "append": ""
+                        },
+                        {
+                            "key": "field_b7c8bd49fafd7",
+                            "label": "Tekst",
+                            "name": "tekst",
+                            "aria-label": "",
+                            "type": "wysiwyg",
+                            "instructions": "",
+                            "required": 0,
+                            "conditional_logic": 0,
+                            "wrapper": {
+                                "width": "",
+                                "class": "",
+                                "id": ""
+                            },
+                            "default_value": "",
+                            "tabs": "all",
+                            "toolbar": "basic",
+                            "media_upload": 0,
+                            "delay": 0
+                        },
+                        {
+                            "key": "field_505fc61e4084a",
+                            "label": "Formulier",
+                            "name": "formulier",
+                            "aria-label": "",
+                            "type": "select",
+                            "instructions": "Gravity Forms-formulier dat op de pagina staat.",
+                            "required": 0,
+                            "conditional_logic": 0,
+                            "wrapper": {
+                                "width": "",
+                                "class": "",
+                                "id": ""
+                            },
+                            "choices": [],
+                            "default_value": false,
+                            "return_format": "value",
+                            "multiple": 0,
+                            "allow_null": 0,
+                            "ui": 0,
+                            "ajax": 0,
+                            "placeholder": "",
+                            "create_options": 0,
+                            "save_options": 0
                         }
                     ],
                     "min": "",
@@ -969,7 +1049,8 @@
     "description": "",
     "show_in_rest": 0,
     "display_title": "",
-    "allow_ai_access": false,
+    "enable_acf_abilities": true,
     "ai_description": "",
-    "modified": 1796285885
+    "allow_ai_access": false,
+    "modified": 1796720141
 }

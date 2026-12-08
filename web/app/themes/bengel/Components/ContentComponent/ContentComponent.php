@@ -33,6 +33,7 @@ final class ContentComponent extends Component {
 			'stappen' => Stappen::class,
 			'tekst_afbeelding' => TekstAfbeelding::class,
 			'volg_ons' => VolgOns::class,
+			'contact' => Contact::class,
 			default => null,
 		};
 

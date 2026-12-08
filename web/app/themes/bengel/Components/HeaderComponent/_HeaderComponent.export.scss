@@ -68,7 +68,7 @@
   }
 
   .header-knop {
-    @apply knop hidden lg:inline-flex min-h-12 px-6 text-lg;
+    @apply knop knop-klein hidden lg:inline-flex;
   }
 
   .header-toggle {
