@@ -11,8 +11,26 @@ document.addEventListener('DOMContentLoaded', () => {
         header.classList.toggle('is-scrolled', window.scrollY > 0 && header.getBoundingClientRect().top <= 0);
     };
 
+    const vasteActief = header.querySelector('.header-menu .current-menu-item');
+    const ankers = [...header.querySelectorAll<HTMLAnchorElement>('.header-menu a[href*="#"]')]
+        .filter((link) => link.pathname === location.pathname && link.hash && document.getElementById(link.hash.slice(1)));
+
+    const zetActief = () => {
+        if (!ankers.length) {
+            return;
+        }
+        const lijn = header.offsetHeight + 1;
+        const actief = ankers.find((link) => {
+            const sectie = document.getElementById(link.hash.slice(1))!.getBoundingClientRect();
+            return sectie.top <= lijn && sectie.bottom > lijn;
+        });
+        ankers.forEach((link) => link.parentElement?.classList.toggle('current-menu-item', link === actief));
+        vasteActief?.classList.toggle('current-menu-item', !actief);
+    };
+
     let gepland = false;
     zetSchaduw();
+    zetActief();
     window.addEventListener('scroll', () => {
         if (gepland) {
             return;
@@ -20,6 +38,7 @@ document.addEventListener('DOMContentLoaded', () => {
         gepland = true;
         requestAnimationFrame(() => {
             zetSchaduw();
+            zetActief();
             gepland = false;
         });
     }, {passive: true});
