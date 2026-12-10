@@ -7,7 +7,6 @@ $contact_titel = get_field('contact_titel', 'options');
 $contact_footer = get_field('contact_footer', 'options');
 $privacy_url = get_privacy_policy_url();
 $maker_tekst = get_field('footer_maker_tekst', 'options');
-$maker_logo = get_field('footer_maker_logo', 'options');
 $maker_link = get_field('footer_maker_link', 'options');
 $footer_menus = [
     'footer-menu' => get_field('footer_titel_menu', 'options'),
@@ -80,17 +79,13 @@ $naam_delen = explode(' ', $naam, 2);
                 <span class="footer-slogan"><?= esc_html($footer_slogan) ?></span>
             <?php } ?>
 
-            <?php if ($maker_logo) { ?>
-                <?php if ($maker_link) { ?>
-                    <a href="<?= esc_url($maker_link['url']) ?>" class="footer-maker" <?php if ($maker_link['target']) { ?>target="<?= esc_attr($maker_link['target']) ?>" rel="noopener"<?php } ?>>
-                <?php } else { ?>
-                    <div class="footer-maker">
-                <?php } ?>
+            <?php if ($maker_link) { ?>
+                <a href="<?= esc_url($maker_link['url']) ?>" class="footer-maker" <?php if ($maker_link['target']) { ?>target="<?= esc_attr($maker_link['target']) ?>" rel="noopener"<?php } ?>>
                     <?php if ($maker_tekst) { ?>
                         <span><?= esc_html($maker_tekst) ?></span>
                     <?php } ?>
-                    <?= wp_get_attachment_image($maker_logo['ID'], 'full', false, ['class' => 'footer-maker-logo']) ?>
-                <?= $maker_link ? '</a>' : '</div>' ?>
+                    <img src="<?= esc_url(get_theme_file_uri('assets/images/bengelmedia-logo.png')) ?>" alt="<?= esc_attr($maker_link['title']) ?>" width="200" height="94" class="footer-maker-logo" loading="lazy">
+                </a>
             <?php } ?>
         </div>
     </div>
