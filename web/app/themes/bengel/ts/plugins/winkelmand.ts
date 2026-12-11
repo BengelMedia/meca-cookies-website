@@ -7,6 +7,10 @@ document.addEventListener('DOMContentLoaded', () => {
 
     jQuery(document.body).on('updated_cart_totals', () => jQuery(document.body).trigger('wc_fragment_refresh'));
 
+    if (document.querySelector('.WinkelmandLeeg')) {
+        jQuery(document.body).on('added_to_cart', () => window.location.assign(window.location.pathname));
+    }
+
     let wacht: number | undefined;
     document.addEventListener('change', (event) => {
         if (!(event.target as HTMLElement).closest('.woocommerce-cart-form input.qty')) {

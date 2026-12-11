@@ -1323,6 +1323,60 @@
                     "append": ""
                 },
                 {
+                    "key": "field_5d1e8a3c7b240",
+                    "label": "Leeg: titel producten",
+                    "name": "leeg_producten_titel",
+                    "aria-label": "",
+                    "type": "text",
+                    "instructions": "",
+                    "required": 0,
+                    "conditional_logic": 0,
+                    "wrapper": {
+                        "width": "",
+                        "class": "",
+                        "id": ""
+                    },
+                    "default_value": "",
+                    "maxlength": "",
+                    "placeholder": "",
+                    "prepend": "",
+                    "append": ""
+                },
+                {
+                    "key": "field_5d1e8a3c7b241",
+                    "label": "Leeg: producten",
+                    "name": "leeg_producten",
+                    "aria-label": "",
+                    "type": "relationship",
+                    "instructions": "Producten die je ziet als de winkelmand leeg is, bijv. bestsellers of voordeelboxen.",
+                    "required": 0,
+                    "conditional_logic": 0,
+                    "wrapper": {
+                        "width": "",
+                        "class": "",
+                        "id": ""
+                    },
+                    "post_type": [
+                        "product"
+                    ],
+                    "post_status": [
+                        "publish"
+                    ],
+                    "taxonomy": "",
+                    "filters": [
+                        "search",
+                        "taxonomy"
+                    ],
+                    "return_format": "id",
+                    "min": "",
+                    "max": 4,
+                    "elements": [
+                        "featured_image"
+                    ],
+                    "bidirectional": 0,
+                    "bidirectional_target": []
+                },
+                {
                     "key": "field_2b5f0c00a68c3",
                     "label": "Stap 1",
                     "name": "stap_winkelmand",
@@ -2181,5 +2235,5 @@
     "enable_acf_abilities": true,
     "ai_description": "",
     "allow_ai_access": false,
-    "modified": 1796911137
+    "modified": 1796991347
 }
